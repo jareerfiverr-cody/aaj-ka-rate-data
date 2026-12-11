@@ -1,0 +1,4883 @@
+{
+ "1": {
+  "desc": "Wheat Flour Bag",
+  "unit": "20 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 3546.67,
+    "avg": 3585.52,
+    "max": 3600.0
+   },
+   "Rawalpindi": {
+    "min": 2200.0,
+    "avg": 3106.12,
+    "max": 3533.33
+   },
+   "Gujranwala": {
+    "min": 2200.0,
+    "avg": 2940.76,
+    "max": 3400.0
+   },
+   "Sialkot": {
+    "min": 2200.0,
+    "avg": 2824.28,
+    "max": 3200.0
+   },
+   "Lahore": {
+    "min": 2200.0,
+    "avg": 2551.02,
+    "max": 3467.0
+   },
+   "Faisalabad": {
+    "min": 2200.0,
+    "avg": 2824.28,
+    "max": 3200.0
+   },
+   "Sargodha": {
+    "min": 2200.0,
+    "avg": 2526.74,
+    "max": 3333.0
+   },
+   "Multan": {
+    "min": 2200.0,
+    "avg": 2474.74,
+    "max": 3266.66
+   },
+   "Bahawalpur": {
+    "min": 3300.0,
+    "avg": 3300.0,
+    "max": 3300.0
+   },
+   "Karachi": {
+    "min": 3350.0,
+    "avg": 3426.81,
+    "max": 3600.0
+   },
+   "Hyderabad": {
+    "min": 3500.0,
+    "avg": 3534.7,
+    "max": 3600.0
+   },
+   "Sukkur": {
+    "min": 3360.0,
+    "avg": 3360.0,
+    "max": 3360.0
+   },
+   "Larkana": {
+    "min": 3300.0,
+    "avg": 3300.0,
+    "max": 3300.0
+   },
+   "Peshawar": {
+    "min": 2520.0,
+    "avg": 3200.48,
+    "max": 3550.0
+   },
+   "Bannu": {
+    "min": 3600.0,
+    "avg": 3600.0,
+    "max": 3600.0
+   },
+   "Quetta": {
+    "min": 3300.0,
+    "avg": 3314.99,
+    "max": 3330.0
+   },
+   "Khuzdar": {
+    "min": 3200.0,
+    "avg": 3200.0,
+    "max": 3200.0
+   }
+  },
+  "national": 3100.19,
+  "prev_week": 2968.92,
+  "last_year": 2149.93,
+  "chg_week_pct": 4.42,
+  "chg_year_pct": 44.2
+ },
+ "2": {
+  "desc": "Rice Basmati Broken (Average Quality)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 260.0,
+    "avg": 274.83,
+    "max": 290.0
+   },
+   "Rawalpindi": {
+    "min": 260.0,
+    "avg": 271.87,
+    "max": 290.0
+   },
+   "Gujranwala": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Sialkot": {
+    "min": 160.0,
+    "avg": 160.0,
+    "max": 160.0
+   },
+   "Lahore": {
+    "min": 220.0,
+    "avg": 228.47,
+    "max": 240.0
+   },
+   "Faisalabad": {
+    "min": 220.0,
+    "avg": 233.14,
+    "max": 240.0
+   },
+   "Sargodha": {
+    "min": 160.0,
+    "avg": 160.0,
+    "max": 160.0
+   },
+   "Multan": {
+    "min": 180.0,
+    "avg": 193.1,
+    "max": 200.0
+   },
+   "Bahawalpur": {
+    "min": 210.0,
+    "avg": 210.0,
+    "max": 210.0
+   },
+   "Karachi": {
+    "min": 270.0,
+    "avg": 283.54,
+    "max": 300.0
+   },
+   "Hyderabad": {
+    "min": 200.0,
+    "avg": 213.12,
+    "max": 220.0
+   },
+   "Sukkur": {
+    "min": 200.0,
+    "avg": 200.0,
+    "max": 200.0
+   },
+   "Larkana": {
+    "min": 230.0,
+    "avg": 236.62,
+    "max": 240.0
+   },
+   "Peshawar": {
+    "min": 220.0,
+    "avg": 222.18,
+    "max": 230.0
+   },
+   "Bannu": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Quetta": {
+    "min": 300.0,
+    "avg": 309.93,
+    "max": 320.0
+   },
+   "Khuzdar": {
+    "min": 240.0,
+    "avg": 246.62,
+    "max": 250.0
+   }
+  },
+  "national": 216.53,
+  "prev_week": 216.11,
+  "last_year": 215.78,
+  "chg_week_pct": 0.19,
+  "chg_year_pct": 0.35
+ },
+ "3": {
+  "desc": "Rice IRRI-6/9 (Sindh/Punjab)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 160.0,
+    "avg": 178.64,
+    "max": 200.0
+   },
+   "Rawalpindi": {
+    "min": 150.0,
+    "avg": 164.27,
+    "max": 180.0
+   },
+   "Faisalabad": {
+    "min": 160.0,
+    "avg": 160.0,
+    "max": 160.0
+   },
+   "Sargodha": {
+    "min": 180.0,
+    "avg": 186.61,
+    "max": 190.0
+   },
+   "Multan": {
+    "min": 130.0,
+    "avg": 140.92,
+    "max": 150.0
+   },
+   "Bahawalpur": {
+    "min": 190.0,
+    "avg": 196.61,
+    "max": 200.0
+   },
+   "Karachi": {
+    "min": 160.0,
+    "avg": 175.45,
+    "max": 190.0
+   },
+   "Hyderabad": {
+    "min": 120.0,
+    "avg": 123.24,
+    "max": 130.0
+   },
+   "Sukkur": {
+    "min": 130.0,
+    "avg": 133.25,
+    "max": 140.0
+   },
+   "Larkana": {
+    "min": 110.0,
+    "avg": 116.57,
+    "max": 120.0
+   },
+   "Peshawar": {
+    "min": 130.0,
+    "avg": 134.35,
+    "max": 140.0
+   },
+   "Bannu": {
+    "min": 160.0,
+    "avg": 166.6,
+    "max": 170.0
+   },
+   "Quetta": {
+    "min": 150.0,
+    "avg": 159.87,
+    "max": 170.0
+   },
+   "Khuzdar": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   }
+  },
+  "national": 154.4,
+  "prev_week": 154.4,
+  "last_year": 156.75,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": -1.5
+ },
+ "4": {
+  "desc": "Bread plain (Small Size)",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Rawalpindi": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Gujranwala": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Sialkot": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Lahore": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Faisalabad": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Sargodha": {
+    "min": 100.0,
+    "avg": 100.0,
+    "max": 100.0
+   },
+   "Multan": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Bahawalpur": {
+    "min": 110.0,
+    "avg": 113.24,
+    "max": 120.0
+   },
+   "Karachi": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Hyderabad": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Sukkur": {
+    "min": 130.0,
+    "avg": 134.91,
+    "max": 140.0
+   },
+   "Larkana": {
+    "min": 110.0,
+    "avg": 116.57,
+    "max": 120.0
+   },
+   "Peshawar": {
+    "min": 120.0,
+    "avg": 120.0,
+    "max": 120.0
+   },
+   "Bannu": {
+    "min": 100.0,
+    "avg": 100.0,
+    "max": 100.0
+   },
+   "Quetta": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Khuzdar": {
+    "min": 120.0,
+    "avg": 120.0,
+    "max": 120.0
+   }
+  },
+  "national": 124.41,
+  "prev_week": 124.41,
+  "last_year": 110.73,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 12.35
+ },
+ "5": {
+  "desc": "Beef with Bone (Average Quality)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 1450.0,
+    "avg": 1491.13,
+    "max": 1550.0
+   },
+   "Rawalpindi": {
+    "min": 1450.0,
+    "avg": 1515.94,
+    "max": 1600.0
+   },
+   "Gujranwala": {
+    "min": 1200.0,
+    "avg": 1200.0,
+    "max": 1200.0
+   },
+   "Sialkot": {
+    "min": 1300.0,
+    "avg": 1300.0,
+    "max": 1300.0
+   },
+   "Lahore": {
+    "min": 1200.0,
+    "avg": 1295.92,
+    "max": 1400.0
+   },
+   "Faisalabad": {
+    "min": 1400.0,
+    "avg": 1432.57,
+    "max": 1500.0
+   },
+   "Sargodha": {
+    "min": 1200.0,
+    "avg": 1200.0,
+    "max": 1200.0
+   },
+   "Multan": {
+    "min": 1250.0,
+    "avg": 1299.79,
+    "max": 1350.0
+   },
+   "Bahawalpur": {
+    "min": 1100.0,
+    "avg": 1116.42,
+    "max": 1150.0
+   },
+   "Karachi": {
+    "min": 1400.0,
+    "avg": 1470.13,
+    "max": 1600.0
+   },
+   "Hyderabad": {
+    "min": 1250.0,
+    "avg": 1291.53,
+    "max": 1300.0
+   },
+   "Sukkur": {
+    "min": 1200.0,
+    "avg": 1200.0,
+    "max": 1200.0
+   },
+   "Larkana": {
+    "min": 1200.0,
+    "avg": 1265.77,
+    "max": 1300.0
+   },
+   "Peshawar": {
+    "min": 1100.0,
+    "avg": 1274.41,
+    "max": 1400.0
+   },
+   "Bannu": {
+    "min": 1000.0,
+    "avg": 1032.28,
+    "max": 1100.0
+   },
+   "Quetta": {
+    "min": 1200.0,
+    "avg": 1274.1,
+    "max": 1350.0
+   },
+   "Khuzdar": {
+    "min": 1300.0,
+    "avg": 1300.0,
+    "max": 1300.0
+   }
+  },
+  "national": 1285.66,
+  "prev_week": 1285.66,
+  "last_year": 1157.17,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 11.1
+ },
+ "6": {
+  "desc": "Mutton (Average Quality)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 2800.0,
+    "avg": 2853.49,
+    "max": 3000.0
+   },
+   "Rawalpindi": {
+    "min": 2750.0,
+    "avg": 2803.07,
+    "max": 2850.0
+   },
+   "Gujranwala": {
+    "min": 2600.0,
+    "avg": 2600.0,
+    "max": 2600.0
+   },
+   "Sialkot": {
+    "min": 2500.0,
+    "avg": 2500.0,
+    "max": 2500.0
+   },
+   "Lahore": {
+    "min": 2900.0,
+    "avg": 2928.23,
+    "max": 3000.0
+   },
+   "Faisalabad": {
+    "min": 2400.0,
+    "avg": 2464.9,
+    "max": 2600.0
+   },
+   "Sargodha": {
+    "min": 2200.0,
+    "avg": 2233.21,
+    "max": 2250.0
+   },
+   "Multan": {
+    "min": 2500.0,
+    "avg": 2555.29,
+    "max": 2600.0
+   },
+   "Bahawalpur": {
+    "min": 2200.0,
+    "avg": 2266.17,
+    "max": 2300.0
+   },
+   "Karachi": {
+    "min": 2400.0,
+    "avg": 2585.94,
+    "max": 3000.0
+   },
+   "Hyderabad": {
+    "min": 2350.0,
+    "avg": 2412.23,
+    "max": 2500.0
+   },
+   "Sukkur": {
+    "min": 2000.0,
+    "avg": 2000.0,
+    "max": 2000.0
+   },
+   "Larkana": {
+    "min": 2000.0,
+    "avg": 2131.2,
+    "max": 2200.0
+   },
+   "Peshawar": {
+    "min": 2100.0,
+    "avg": 2347.75,
+    "max": 2600.0
+   },
+   "Bannu": {
+    "min": 1800.0,
+    "avg": 1800.0,
+    "max": 1800.0
+   },
+   "Quetta": {
+    "min": 2200.0,
+    "avg": 2348.05,
+    "max": 2500.0
+   },
+   "Khuzdar": {
+    "min": 2200.0,
+    "avg": 2395.71,
+    "max": 2500.0
+   }
+  },
+  "national": 2407.54,
+  "prev_week": 2406.48,
+  "last_year": 2100.83,
+  "chg_week_pct": 0.04,
+  "chg_year_pct": 14.6
+ },
+ "7": {
+  "desc": "Chicken Farm Broiler (Live)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 445.0,
+    "avg": 463.81,
+    "max": 500.0
+   },
+   "Rawalpindi": {
+    "min": 455.0,
+    "avg": 461.97,
+    "max": 470.0
+   },
+   "Gujranwala": {
+    "min": 434.0,
+    "avg": 434.0,
+    "max": 434.0
+   },
+   "Sialkot": {
+    "min": 433.0,
+    "avg": 433.0,
+    "max": 433.0
+   },
+   "Lahore": {
+    "min": 423.0,
+    "avg": 423.0,
+    "max": 423.0
+   },
+   "Faisalabad": {
+    "min": 455.0,
+    "avg": 455.0,
+    "max": 455.0
+   },
+   "Sargodha": {
+    "min": 445.0,
+    "avg": 446.66,
+    "max": 450.0
+   },
+   "Multan": {
+    "min": 425.0,
+    "avg": 425.0,
+    "max": 425.0
+   },
+   "Bahawalpur": {
+    "min": 400.0,
+    "avg": 400.0,
+    "max": 400.0
+   },
+   "Karachi": {
+    "min": 430.0,
+    "avg": 441.45,
+    "max": 460.0
+   },
+   "Hyderabad": {
+    "min": 420.0,
+    "avg": 425.39,
+    "max": 430.0
+   },
+   "Sukkur": {
+    "min": 440.0,
+    "avg": 440.0,
+    "max": 440.0
+   },
+   "Larkana": {
+    "min": 450.0,
+    "avg": 453.31,
+    "max": 460.0
+   },
+   "Peshawar": {
+    "min": 465.0,
+    "avg": 465.0,
+    "max": 465.0
+   },
+   "Bannu": {
+    "min": 450.0,
+    "avg": 450.0,
+    "max": 450.0
+   },
+   "Quetta": {
+    "min": 440.0,
+    "avg": 451.61,
+    "max": 460.0
+   },
+   "Khuzdar": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   }
+  },
+  "national": 447.23,
+  "prev_week": 434.17,
+  "last_year": 359.65,
+  "chg_week_pct": 3.01,
+  "chg_year_pct": 24.35
+ },
+ "8": {
+  "desc": "Milk fresh (Un-boiled)",
+  "unit": "1 Ltr",
+  "cities": {
+   "Islamabad": {
+    "min": 240.0,
+    "avg": 256.56,
+    "max": 270.0
+   },
+   "Rawalpindi": {
+    "min": 220.0,
+    "avg": 244.34,
+    "max": 260.0
+   },
+   "Gujranwala": {
+    "min": 220.0,
+    "avg": 220.0,
+    "max": 220.0
+   },
+   "Sialkot": {
+    "min": 230.0,
+    "avg": 243.15,
+    "max": 250.0
+   },
+   "Lahore": {
+    "min": 210.0,
+    "avg": 218.02,
+    "max": 230.0
+   },
+   "Faisalabad": {
+    "min": 200.0,
+    "avg": 206.46,
+    "max": 220.0
+   },
+   "Sargodha": {
+    "min": 170.0,
+    "avg": 176.6,
+    "max": 180.0
+   },
+   "Multan": {
+    "min": 200.0,
+    "avg": 209.95,
+    "max": 220.0
+   },
+   "Bahawalpur": {
+    "min": 180.0,
+    "avg": 186.43,
+    "max": 200.0
+   },
+   "Karachi": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   },
+   "Hyderabad": {
+    "min": 230.0,
+    "avg": 230.0,
+    "max": 230.0
+   },
+   "Sukkur": {
+    "min": 200.0,
+    "avg": 200.0,
+    "max": 200.0
+   },
+   "Larkana": {
+    "min": 240.0,
+    "avg": 243.29,
+    "max": 250.0
+   },
+   "Peshawar": {
+    "min": 250.0,
+    "avg": 267.58,
+    "max": 280.0
+   },
+   "Bannu": {
+    "min": 180.0,
+    "avg": 193.1,
+    "max": 200.0
+   },
+   "Quetta": {
+    "min": 220.0,
+    "avg": 220.0,
+    "max": 220.0
+   },
+   "Khuzdar": {
+    "min": 220.0,
+    "avg": 226.47,
+    "max": 240.0
+   }
+  },
+  "national": 221.11,
+  "prev_week": 221.05,
+  "last_year": 202.93,
+  "chg_week_pct": 0.03,
+  "chg_year_pct": 8.96
+ },
+ "9": {
+  "desc": "Curd (Dahi) Loose",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 280.0,
+    "avg": 281.61,
+    "max": 300.0
+   },
+   "Rawalpindi": {
+    "min": 250.0,
+    "avg": 271.7,
+    "max": 300.0
+   },
+   "Gujranwala": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   },
+   "Sialkot": {
+    "min": 240.0,
+    "avg": 253.15,
+    "max": 260.0
+   },
+   "Lahore": {
+    "min": 250.0,
+    "avg": 258.99,
+    "max": 270.0
+   },
+   "Faisalabad": {
+    "min": 240.0,
+    "avg": 243.29,
+    "max": 250.0
+   },
+   "Sargodha": {
+    "min": 230.0,
+    "avg": 233.29,
+    "max": 240.0
+   },
+   "Multan": {
+    "min": 250.0,
+    "avg": 255.51,
+    "max": 260.0
+   },
+   "Bahawalpur": {
+    "min": 220.0,
+    "avg": 220.0,
+    "max": 220.0
+   },
+   "Karachi": {
+    "min": 360.0,
+    "avg": 364.06,
+    "max": 400.0
+   },
+   "Hyderabad": {
+    "min": 320.0,
+    "avg": 326.53,
+    "max": 340.0
+   },
+   "Sukkur": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   },
+   "Larkana": {
+    "min": 280.0,
+    "avg": 286.51,
+    "max": 300.0
+   },
+   "Peshawar": {
+    "min": 270.0,
+    "avg": 283.18,
+    "max": 300.0
+   },
+   "Bannu": {
+    "min": 200.0,
+    "avg": 213.12,
+    "max": 220.0
+   },
+   "Quetta": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   },
+   "Khuzdar": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   }
+  },
+  "national": 259.42,
+  "prev_week": 259.3,
+  "last_year": 238.55,
+  "chg_week_pct": 0.05,
+  "chg_year_pct": 8.75
+ },
+ "10": {
+  "desc": "Powdered Milk NIDO 390 gm Polybag",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Rawalpindi": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Gujranwala": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Sialkot": {
+    "min": 1180.0,
+    "avg": 1180.0,
+    "max": 1180.0
+   },
+   "Lahore": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Faisalabad": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Sargodha": {
+    "min": 1150.0,
+    "avg": 1153.32,
+    "max": 1160.0
+   },
+   "Multan": {
+    "min": 1144.0,
+    "avg": 1144.0,
+    "max": 1144.0
+   },
+   "Bahawalpur": {
+    "min": 1130.0,
+    "avg": 1130.0,
+    "max": 1130.0
+   },
+   "Karachi": {
+    "min": 1120.0,
+    "avg": 1145.7,
+    "max": 1160.0
+   },
+   "Hyderabad": {
+    "min": 1190.0,
+    "avg": 1196.66,
+    "max": 1200.0
+   },
+   "Sukkur": {
+    "min": 1150.0,
+    "avg": 1150.0,
+    "max": 1150.0
+   },
+   "Larkana": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Peshawar": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Bannu": {
+    "min": 1100.0,
+    "avg": 1100.0,
+    "max": 1100.0
+   },
+   "Quetta": {
+    "min": 1175.0,
+    "avg": 1177.5,
+    "max": 1180.0
+   },
+   "Khuzdar": {
+    "min": 1170.0,
+    "avg": 1170.0,
+    "max": 1170.0
+   }
+  },
+  "national": 1131.69,
+  "prev_week": 1131.69,
+  "last_year": 1119.52,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 1.09
+ },
+ "11": {
+  "desc": "Eggs Hen (Farm)",
+  "unit": "1 Dozen",
+  "cities": {
+   "Islamabad": {
+    "min": 295.0,
+    "avg": 297.07,
+    "max": 300.0
+   },
+   "Rawalpindi": {
+    "min": 295.0,
+    "avg": 296.33,
+    "max": 300.0
+   },
+   "Gujranwala": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Sialkot": {
+    "min": 280.0,
+    "avg": 280.0,
+    "max": 280.0
+   },
+   "Lahore": {
+    "min": 294.0,
+    "avg": 294.0,
+    "max": 294.0
+   },
+   "Faisalabad": {
+    "min": 294.0,
+    "avg": 294.0,
+    "max": 294.0
+   },
+   "Sargodha": {
+    "min": 294.0,
+    "avg": 294.0,
+    "max": 294.0
+   },
+   "Multan": {
+    "min": 270.0,
+    "avg": 278.79,
+    "max": 290.0
+   },
+   "Bahawalpur": {
+    "min": 285.0,
+    "avg": 286.66,
+    "max": 290.0
+   },
+   "Karachi": {
+    "min": 295.0,
+    "avg": 299.67,
+    "max": 310.0
+   },
+   "Hyderabad": {
+    "min": 280.0,
+    "avg": 295.73,
+    "max": 300.0
+   },
+   "Sukkur": {
+    "min": 320.0,
+    "avg": 320.0,
+    "max": 320.0
+   },
+   "Larkana": {
+    "min": 280.0,
+    "avg": 293.18,
+    "max": 300.0
+   },
+   "Peshawar": {
+    "min": 280.0,
+    "avg": 307.49,
+    "max": 320.0
+   },
+   "Bannu": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Quetta": {
+    "min": 280.0,
+    "avg": 286.57,
+    "max": 300.0
+   },
+   "Khuzdar": {
+    "min": 330.0,
+    "avg": 330.0,
+    "max": 330.0
+   }
+  },
+  "national": 297.01,
+  "prev_week": 272.89,
+  "last_year": 354.01,
+  "chg_week_pct": 8.84,
+  "chg_year_pct": -16.1
+ },
+ "12": {
+  "desc": "Mustard Oil (Average Quality)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 660.0,
+    "avg": 686.46,
+    "max": 720.0
+   },
+   "Rawalpindi": {
+    "min": 650.0,
+    "avg": 667.27,
+    "max": 680.0
+   },
+   "Gujranwala": {
+    "min": 540.0,
+    "avg": 543.31,
+    "max": 550.0
+   },
+   "Sialkot": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   },
+   "Lahore": {
+    "min": 570.0,
+    "avg": 585.2,
+    "max": 600.0
+   },
+   "Faisalabad": {
+    "min": 580.0,
+    "avg": 580.0,
+    "max": 580.0
+   },
+   "Sargodha": {
+    "min": 500.0,
+    "avg": 500.0,
+    "max": 500.0
+   },
+   "Multan": {
+    "min": 570.0,
+    "avg": 576.65,
+    "max": 580.0
+   },
+   "Bahawalpur": {
+    "min": 570.0,
+    "avg": 570.0,
+    "max": 570.0
+   },
+   "Karachi": {
+    "min": 520.0,
+    "avg": 577.25,
+    "max": 660.0
+   },
+   "Hyderabad": {
+    "min": 500.0,
+    "avg": 508.24,
+    "max": 520.0
+   },
+   "Sukkur": {
+    "min": 480.0,
+    "avg": 480.0,
+    "max": 480.0
+   },
+   "Larkana": {
+    "min": 600.0,
+    "avg": 600.0,
+    "max": 600.0
+   },
+   "Peshawar": {
+    "min": 600.0,
+    "avg": 638.65,
+    "max": 650.0
+   },
+   "Bannu": {
+    "min": 500.0,
+    "avg": 500.0,
+    "max": 500.0
+   },
+   "Quetta": {
+    "min": 590.0,
+    "avg": 604.9,
+    "max": 620.0
+   },
+   "Khuzdar": {
+    "min": 600.0,
+    "avg": 600.0,
+    "max": 600.0
+   }
+  },
+  "national": 571.84,
+  "prev_week": 571.48,
+  "last_year": 540.89,
+  "chg_week_pct": 0.06,
+  "chg_year_pct": 5.72
+ },
+ "13": {
+  "desc": "Cooking Oil DALDA or Other Similar Brand (SN), 5 Litre Tin",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 3115.0,
+    "avg": 3115.0,
+    "max": 3115.0
+   },
+   "Rawalpindi": {
+    "min": 3115.0,
+    "avg": 3115.0,
+    "max": 3115.0
+   },
+   "Gujranwala": {
+    "min": 3115.0,
+    "avg": 3115.0,
+    "max": 3115.0
+   },
+   "Sialkot": {
+    "min": 3101.0,
+    "avg": 3101.0,
+    "max": 3101.0
+   },
+   "Lahore": {
+    "min": 3115.0,
+    "avg": 3115.0,
+    "max": 3115.0
+   },
+   "Faisalabad": {
+    "min": 3115.0,
+    "avg": 3115.0,
+    "max": 3115.0
+   },
+   "Sargodha": {
+    "min": 3090.0,
+    "avg": 3090.0,
+    "max": 3090.0
+   },
+   "Multan": {
+    "min": 3090.0,
+    "avg": 3090.0,
+    "max": 3090.0
+   },
+   "Bahawalpur": {
+    "min": 3109.0,
+    "avg": 3109.0,
+    "max": 3109.0
+   },
+   "Karachi": {
+    "min": 3090.0,
+    "avg": 3111.2,
+    "max": 3115.0
+   },
+   "Hyderabad": {
+    "min": 3090.0,
+    "avg": 3090.0,
+    "max": 3090.0
+   },
+   "Sukkur": {
+    "min": 3090.0,
+    "avg": 3090.0,
+    "max": 3090.0
+   },
+   "Larkana": {
+    "min": 3110.0,
+    "avg": 3110.0,
+    "max": 3110.0
+   },
+   "Peshawar": {
+    "min": 3090.0,
+    "avg": 3090.0,
+    "max": 3090.0
+   },
+   "Bannu": {
+    "min": 3100.0,
+    "avg": 3100.0,
+    "max": 3100.0
+   },
+   "Quetta": {
+    "min": 3115.0,
+    "avg": 3115.0,
+    "max": 3115.0
+   },
+   "Khuzdar": {
+    "min": 3090.0,
+    "avg": 3090.0,
+    "max": 3090.0
+   }
+  },
+  "national": 3103.58,
+  "prev_week": 3101.17,
+  "last_year": 2932.01,
+  "chg_week_pct": 0.08,
+  "chg_year_pct": 5.85
+ },
+ "14": {
+  "desc": "Vegetable Ghee DALDA/HABIB 2.5 kg Tin",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Rawalpindi": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Gujranwala": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Sialkot": {
+    "min": 1599.16,
+    "avg": 1599.16,
+    "max": 1599.16
+   },
+   "Lahore": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Faisalabad": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Sargodha": {
+    "min": 1580.0,
+    "avg": 1580.0,
+    "max": 1580.0
+   },
+   "Multan": {
+    "min": 1580.0,
+    "avg": 1580.0,
+    "max": 1580.0
+   },
+   "Bahawalpur": {
+    "min": 1620.0,
+    "avg": 1620.0,
+    "max": 1620.0
+   },
+   "Karachi": {
+    "min": 1580.0,
+    "avg": 1600.43,
+    "max": 1605.0
+   },
+   "Hyderabad": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Sukkur": {
+    "min": 1580.0,
+    "avg": 1580.0,
+    "max": 1580.0
+   },
+   "Larkana": {
+    "min": 1580.0,
+    "avg": 1580.0,
+    "max": 1580.0
+   },
+   "Peshawar": {
+    "min": 1580.0,
+    "avg": 1580.0,
+    "max": 1580.0
+   },
+   "Bannu": {
+    "min": 1550.0,
+    "avg": 1550.0,
+    "max": 1550.0
+   },
+   "Quetta": {
+    "min": 1605.0,
+    "avg": 1605.0,
+    "max": 1605.0
+   },
+   "Khuzdar": {
+    "min": 1580.0,
+    "avg": 1580.0,
+    "max": 1580.0
+   }
+  },
+  "national": 1593.12,
+  "prev_week": 1584.55,
+  "last_year": 1492.75,
+  "chg_week_pct": 0.54,
+  "chg_year_pct": 6.72
+ },
+ "15": {
+  "desc": "Vegetable Ghee DALDA/HABIB or Other superior Quality 1 kg Pouch",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 630.0,
+    "avg": 630.0,
+    "max": 630.0
+   },
+   "Rawalpindi": {
+    "min": 630.0,
+    "avg": 630.0,
+    "max": 630.0
+   },
+   "Gujranwala": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Sialkot": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Lahore": {
+    "min": 630.0,
+    "avg": 630.0,
+    "max": 630.0
+   },
+   "Faisalabad": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Sargodha": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Multan": {
+    "min": 630.0,
+    "avg": 630.0,
+    "max": 630.0
+   },
+   "Bahawalpur": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Karachi": {
+    "min": 615.0,
+    "avg": 627.41,
+    "max": 630.0
+   },
+   "Hyderabad": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Sukkur": {
+    "min": 610.0,
+    "avg": 610.0,
+    "max": 610.0
+   },
+   "Larkana": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Peshawar": {
+    "min": 625.0,
+    "avg": 625.0,
+    "max": 625.0
+   },
+   "Bannu": {
+    "min": 600.0,
+    "avg": 600.0,
+    "max": 600.0
+   },
+   "Quetta": {
+    "min": 630.0,
+    "avg": 630.0,
+    "max": 630.0
+   },
+   "Khuzdar": {
+    "min": 630.0,
+    "avg": 630.0,
+    "max": 630.0
+   }
+  },
+  "national": 624.51,
+  "prev_week": 621.73,
+  "last_year": 583.54,
+  "chg_week_pct": 0.45,
+  "chg_year_pct": 7.02
+ },
+ "16": {
+  "desc": "Bananas (Kela) Local",
+  "unit": "1 Dozen",
+  "cities": {
+   "Islamabad": {
+    "min": 200.0,
+    "avg": 224.08,
+    "max": 260.0
+   },
+   "Rawalpindi": {
+    "min": 180.0,
+    "avg": 193.21,
+    "max": 200.0
+   },
+   "Gujranwala": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Sialkot": {
+    "min": 100.0,
+    "avg": 114.47,
+    "max": 150.0
+   },
+   "Lahore": {
+    "min": 140.0,
+    "avg": 153.82,
+    "max": 180.0
+   },
+   "Faisalabad": {
+    "min": 100.0,
+    "avg": 109.14,
+    "max": 130.0
+   },
+   "Sargodha": {
+    "min": 120.0,
+    "avg": 120.0,
+    "max": 120.0
+   },
+   "Multan": {
+    "min": 150.0,
+    "avg": 165.01,
+    "max": 180.0
+   },
+   "Bahawalpur": {
+    "min": 100.0,
+    "avg": 121.64,
+    "max": 150.0
+   },
+   "Karachi": {
+    "min": 80.0,
+    "avg": 113.82,
+    "max": 150.0
+   },
+   "Hyderabad": {
+    "min": 80.0,
+    "avg": 90.42,
+    "max": 100.0
+   },
+   "Sukkur": {
+    "min": 100.0,
+    "avg": 100.0,
+    "max": 100.0
+   },
+   "Larkana": {
+    "min": 80.0,
+    "avg": 92.83,
+    "max": 100.0
+   },
+   "Peshawar": {
+    "min": 120.0,
+    "avg": 139.42,
+    "max": 150.0
+   },
+   "Bannu": {
+    "min": 120.0,
+    "avg": 126.58,
+    "max": 130.0
+   },
+   "Quetta": {
+    "min": 80.0,
+    "avg": 87.89,
+    "max": 100.0
+   },
+   "Khuzdar": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   }
+  },
+  "national": 126.97,
+  "prev_week": 124.8,
+  "last_year": 130.06,
+  "chg_week_pct": 1.74,
+  "chg_year_pct": -2.38
+ },
+ "17": {
+  "desc": "Pulse Masoor (Washed)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 290.0,
+    "avg": 313.78,
+    "max": 340.0
+   },
+   "Rawalpindi": {
+    "min": 300.0,
+    "avg": 309.89,
+    "max": 320.0
+   },
+   "Gujranwala": {
+    "min": 230.0,
+    "avg": 230.0,
+    "max": 230.0
+   },
+   "Sialkot": {
+    "min": 260.0,
+    "avg": 260.0,
+    "max": 260.0
+   },
+   "Lahore": {
+    "min": 240.0,
+    "avg": 245.19,
+    "max": 250.0
+   },
+   "Faisalabad": {
+    "min": 230.0,
+    "avg": 249.1,
+    "max": 280.0
+   },
+   "Sargodha": {
+    "min": 250.0,
+    "avg": 253.29,
+    "max": 260.0
+   },
+   "Multan": {
+    "min": 290.0,
+    "avg": 295.51,
+    "max": 300.0
+   },
+   "Bahawalpur": {
+    "min": 240.0,
+    "avg": 243.29,
+    "max": 250.0
+   },
+   "Karachi": {
+    "min": 260.0,
+    "avg": 278.78,
+    "max": 320.0
+   },
+   "Hyderabad": {
+    "min": 240.0,
+    "avg": 251.54,
+    "max": 260.0
+   },
+   "Sukkur": {
+    "min": 260.0,
+    "avg": 260.0,
+    "max": 260.0
+   },
+   "Larkana": {
+    "min": 280.0,
+    "avg": 280.0,
+    "max": 280.0
+   },
+   "Peshawar": {
+    "min": 250.0,
+    "avg": 264.19,
+    "max": 280.0
+   },
+   "Bannu": {
+    "min": 270.0,
+    "avg": 270.0,
+    "max": 270.0
+   },
+   "Quetta": {
+    "min": 300.0,
+    "avg": 309.93,
+    "max": 320.0
+   },
+   "Khuzdar": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   }
+  },
+  "national": 270.26,
+  "prev_week": 270.1,
+  "last_year": 290.28,
+  "chg_week_pct": 0.06,
+  "chg_year_pct": -6.9
+ },
+ "18": {
+  "desc": "Pulse Moong (Washed)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 370.0,
+    "avg": 396.27,
+    "max": 430.0
+   },
+   "Rawalpindi": {
+    "min": 340.0,
+    "avg": 359.58,
+    "max": 370.0
+   },
+   "Gujranwala": {
+    "min": 280.0,
+    "avg": 280.0,
+    "max": 280.0
+   },
+   "Sialkot": {
+    "min": 370.0,
+    "avg": 370.0,
+    "max": 370.0
+   },
+   "Lahore": {
+    "min": 300.0,
+    "avg": 308.97,
+    "max": 320.0
+   },
+   "Faisalabad": {
+    "min": 340.0,
+    "avg": 346.54,
+    "max": 360.0
+   },
+   "Sargodha": {
+    "min": 330.0,
+    "avg": 333.3,
+    "max": 340.0
+   },
+   "Multan": {
+    "min": 380.0,
+    "avg": 391.01,
+    "max": 400.0
+   },
+   "Bahawalpur": {
+    "min": 290.0,
+    "avg": 296.63,
+    "max": 300.0
+   },
+   "Karachi": {
+    "min": 320.0,
+    "avg": 357.02,
+    "max": 400.0
+   },
+   "Hyderabad": {
+    "min": 300.0,
+    "avg": 313.19,
+    "max": 320.0
+   },
+   "Sukkur": {
+    "min": 400.0,
+    "avg": 400.0,
+    "max": 400.0
+   },
+   "Larkana": {
+    "min": 400.0,
+    "avg": 412.91,
+    "max": 440.0
+   },
+   "Peshawar": {
+    "min": 320.0,
+    "avg": 335.32,
+    "max": 350.0
+   },
+   "Bannu": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Quetta": {
+    "min": 410.0,
+    "avg": 419.95,
+    "max": 430.0
+   },
+   "Khuzdar": {
+    "min": 380.0,
+    "avg": 393.22,
+    "max": 400.0
+   }
+  },
+  "national": 351.13,
+  "prev_week": 353.03,
+  "last_year": 372.8,
+  "chg_week_pct": -0.54,
+  "chg_year_pct": -5.81
+ },
+ "19": {
+  "desc": "Pulse Mash (Washed)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 480.0,
+    "avg": 514.68,
+    "max": 540.0
+   },
+   "Rawalpindi": {
+    "min": 480.0,
+    "avg": 499.23,
+    "max": 520.0
+   },
+   "Gujranwala": {
+    "min": 480.0,
+    "avg": 480.0,
+    "max": 480.0
+   },
+   "Sialkot": {
+    "min": 500.0,
+    "avg": 500.0,
+    "max": 500.0
+   },
+   "Lahore": {
+    "min": 470.0,
+    "avg": 485.17,
+    "max": 500.0
+   },
+   "Faisalabad": {
+    "min": 440.0,
+    "avg": 453.23,
+    "max": 460.0
+   },
+   "Sargodha": {
+    "min": 480.0,
+    "avg": 480.0,
+    "max": 480.0
+   },
+   "Multan": {
+    "min": 490.0,
+    "avg": 508.79,
+    "max": 520.0
+   },
+   "Bahawalpur": {
+    "min": 390.0,
+    "avg": 396.56,
+    "max": 410.0
+   },
+   "Karachi": {
+    "min": 440.0,
+    "avg": 468.74,
+    "max": 520.0
+   },
+   "Hyderabad": {
+    "min": 440.0,
+    "avg": 443.31,
+    "max": 450.0
+   },
+   "Sukkur": {
+    "min": 420.0,
+    "avg": 420.0,
+    "max": 420.0
+   },
+   "Larkana": {
+    "min": 480.0,
+    "avg": 486.58,
+    "max": 500.0
+   },
+   "Peshawar": {
+    "min": 470.0,
+    "avg": 486.44,
+    "max": 500.0
+   },
+   "Bannu": {
+    "min": 460.0,
+    "avg": 460.0,
+    "max": 460.0
+   },
+   "Quetta": {
+    "min": 490.0,
+    "avg": 499.96,
+    "max": 510.0
+   },
+   "Khuzdar": {
+    "min": 480.0,
+    "avg": 486.58,
+    "max": 500.0
+   }
+  },
+  "national": 473.62,
+  "prev_week": 472.5,
+  "last_year": 442.66,
+  "chg_week_pct": 0.24,
+  "chg_year_pct": 6.99
+ },
+ "20": {
+  "desc": "Pulse Gram",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 300.0,
+    "avg": 328.8,
+    "max": 360.0
+   },
+   "Rawalpindi": {
+    "min": 300.0,
+    "avg": 313.28,
+    "max": 320.0
+   },
+   "Gujranwala": {
+    "min": 280.0,
+    "avg": 280.0,
+    "max": 280.0
+   },
+   "Sialkot": {
+    "min": 290.0,
+    "avg": 290.0,
+    "max": 290.0
+   },
+   "Lahore": {
+    "min": 250.0,
+    "avg": 263.48,
+    "max": 280.0
+   },
+   "Faisalabad": {
+    "min": 250.0,
+    "avg": 253.29,
+    "max": 260.0
+   },
+   "Sargodha": {
+    "min": 280.0,
+    "avg": 280.0,
+    "max": 280.0
+   },
+   "Multan": {
+    "min": 320.0,
+    "avg": 323.3,
+    "max": 330.0
+   },
+   "Bahawalpur": {
+    "min": 260.0,
+    "avg": 266.5,
+    "max": 280.0
+   },
+   "Karachi": {
+    "min": 300.0,
+    "avg": 318.56,
+    "max": 340.0
+   },
+   "Hyderabad": {
+    "min": 290.0,
+    "avg": 304.02,
+    "max": 320.0
+   },
+   "Sukkur": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Larkana": {
+    "min": 280.0,
+    "avg": 293.18,
+    "max": 300.0
+   },
+   "Peshawar": {
+    "min": 340.0,
+    "avg": 352.1,
+    "max": 370.0
+   },
+   "Bannu": {
+    "min": 320.0,
+    "avg": 320.0,
+    "max": 320.0
+   },
+   "Quetta": {
+    "min": 330.0,
+    "avg": 339.94,
+    "max": 350.0
+   },
+   "Khuzdar": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   }
+  },
+  "national": 300.36,
+  "prev_week": 300.24,
+  "last_year": 278.86,
+  "chg_week_pct": 0.04,
+  "chg_year_pct": 7.71
+ },
+ "21": {
+  "desc": "Potatoes",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 70.0,
+    "avg": 88.62,
+    "max": 120.0
+   },
+   "Rawalpindi": {
+    "min": 55.0,
+    "avg": 85.6,
+    "max": 120.0
+   },
+   "Gujranwala": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   },
+   "Sialkot": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   },
+   "Lahore": {
+    "min": 60.0,
+    "avg": 80.26,
+    "max": 130.0
+   },
+   "Faisalabad": {
+    "min": 50.0,
+    "avg": 50.0,
+    "max": 50.0
+   },
+   "Sargodha": {
+    "min": 40.0,
+    "avg": 54.29,
+    "max": 100.0
+   },
+   "Multan": {
+    "min": 60.0,
+    "avg": 75.6,
+    "max": 120.0
+   },
+   "Bahawalpur": {
+    "min": 30.0,
+    "avg": 39.15,
+    "max": 50.0
+   },
+   "Karachi": {
+    "min": 40.0,
+    "avg": 68.21,
+    "max": 80.0
+   },
+   "Hyderabad": {
+    "min": 30.0,
+    "avg": 38.62,
+    "max": 40.0
+   },
+   "Sukkur": {
+    "min": 50.0,
+    "avg": 50.0,
+    "max": 50.0
+   },
+   "Larkana": {
+    "min": 30.0,
+    "avg": 33.25,
+    "max": 35.0
+   },
+   "Peshawar": {
+    "min": 50.0,
+    "avg": 55.33,
+    "max": 60.0
+   },
+   "Bannu": {
+    "min": 30.0,
+    "avg": 33.02,
+    "max": 40.0
+   },
+   "Quetta": {
+    "min": 50.0,
+    "avg": 57.1,
+    "max": 70.0
+   },
+   "Khuzdar": {
+    "min": 80.0,
+    "avg": 80.0,
+    "max": 80.0
+   }
+  },
+  "national": 57.72,
+  "prev_week": 53.41,
+  "last_year": 79.21,
+  "chg_week_pct": 8.07,
+  "chg_year_pct": -27.13
+ },
+ "22": {
+  "desc": "Onions",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 190.0,
+    "avg": 207.98,
+    "max": 230.0
+   },
+   "Rawalpindi": {
+    "min": 190.0,
+    "avg": 203.15,
+    "max": 220.0
+   },
+   "Gujranwala": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Sialkot": {
+    "min": 200.0,
+    "avg": 200.0,
+    "max": 200.0
+   },
+   "Lahore": {
+    "min": 180.0,
+    "avg": 189.83,
+    "max": 210.0
+   },
+   "Faisalabad": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Sargodha": {
+    "min": 170.0,
+    "avg": 170.0,
+    "max": 170.0
+   },
+   "Multan": {
+    "min": 150.0,
+    "avg": 157.52,
+    "max": 180.0
+   },
+   "Bahawalpur": {
+    "min": 130.0,
+    "avg": 133.25,
+    "max": 140.0
+   },
+   "Karachi": {
+    "min": 140.0,
+    "avg": 159.16,
+    "max": 180.0
+   },
+   "Hyderabad": {
+    "min": 130.0,
+    "avg": 145.53,
+    "max": 160.0
+   },
+   "Sukkur": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Larkana": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Peshawar": {
+    "min": 160.0,
+    "avg": 179.5,
+    "max": 200.0
+   },
+   "Bannu": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Quetta": {
+    "min": 130.0,
+    "avg": 144.68,
+    "max": 160.0
+   },
+   "Khuzdar": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   }
+  },
+  "national": 168.02,
+  "prev_week": 184.99,
+  "last_year": 135.45,
+  "chg_week_pct": -9.17,
+  "chg_year_pct": 24.05
+ },
+ "23": {
+  "desc": "Tomatoes",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 180.0,
+    "avg": 207.81,
+    "max": 230.0
+   },
+   "Rawalpindi": {
+    "min": 180.0,
+    "avg": 191.06,
+    "max": 210.0
+   },
+   "Gujranwala": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Sialkot": {
+    "min": 200.0,
+    "avg": 200.0,
+    "max": 200.0
+   },
+   "Lahore": {
+    "min": 170.0,
+    "avg": 178.8,
+    "max": 200.0
+   },
+   "Faisalabad": {
+    "min": 160.0,
+    "avg": 166.41,
+    "max": 180.0
+   },
+   "Sargodha": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Multan": {
+    "min": 140.0,
+    "avg": 147.57,
+    "max": 160.0
+   },
+   "Bahawalpur": {
+    "min": 120.0,
+    "avg": 120.0,
+    "max": 120.0
+   },
+   "Karachi": {
+    "min": 100.0,
+    "avg": 122.83,
+    "max": 150.0
+   },
+   "Hyderabad": {
+    "min": 100.0,
+    "avg": 103.91,
+    "max": 120.0
+   },
+   "Sukkur": {
+    "min": 100.0,
+    "avg": 100.0,
+    "max": 100.0
+   },
+   "Larkana": {
+    "min": 110.0,
+    "avg": 116.57,
+    "max": 120.0
+   },
+   "Peshawar": {
+    "min": 150.0,
+    "avg": 173.92,
+    "max": 200.0
+   },
+   "Bannu": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Quetta": {
+    "min": 150.0,
+    "avg": 164.72,
+    "max": 180.0
+   },
+   "Khuzdar": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   }
+  },
+  "national": 150.84,
+  "prev_week": 217.18,
+  "last_year": 190.59,
+  "chg_week_pct": -30.55,
+  "chg_year_pct": -20.86
+ },
+ "24": {
+  "desc": "Sugar Refined",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 140.0,
+    "avg": 142.06,
+    "max": 145.0
+   },
+   "Rawalpindi": {
+    "min": 140.0,
+    "avg": 142.31,
+    "max": 145.0
+   },
+   "Gujranwala": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Sialkot": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Lahore": {
+    "min": 145.0,
+    "avg": 145.23,
+    "max": 150.0
+   },
+   "Faisalabad": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Sargodha": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Multan": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Bahawalpur": {
+    "min": 140.0,
+    "avg": 141.65,
+    "max": 145.0
+   },
+   "Karachi": {
+    "min": 135.0,
+    "avg": 140.55,
+    "max": 150.0
+   },
+   "Hyderabad": {
+    "min": 135.0,
+    "avg": 136.9,
+    "max": 140.0
+   },
+   "Sukkur": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Larkana": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Peshawar": {
+    "min": 140.0,
+    "avg": 143.26,
+    "max": 150.0
+   },
+   "Bannu": {
+    "min": 135.0,
+    "avg": 135.0,
+    "max": 135.0
+   },
+   "Quetta": {
+    "min": 138.0,
+    "avg": 139.49,
+    "max": 142.0
+   },
+   "Khuzdar": {
+    "min": 140.0,
+    "avg": 141.65,
+    "max": 145.0
+   }
+  },
+  "national": 139.85,
+  "prev_week": 139.95,
+  "last_year": 189.61,
+  "chg_week_pct": -0.07,
+  "chg_year_pct": -26.24
+ },
+ "25": {
+  "desc": "Gur (Average Quality)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 250.0,
+    "avg": 267.97,
+    "max": 290.0
+   },
+   "Rawalpindi": {
+    "min": 250.0,
+    "avg": 255.93,
+    "max": 270.0
+   },
+   "Gujranwala": {
+    "min": 220.0,
+    "avg": 220.0,
+    "max": 220.0
+   },
+   "Sialkot": {
+    "min": 200.0,
+    "avg": 203.28,
+    "max": 210.0
+   },
+   "Lahore": {
+    "min": 230.0,
+    "avg": 238.02,
+    "max": 250.0
+   },
+   "Faisalabad": {
+    "min": 220.0,
+    "avg": 226.47,
+    "max": 240.0
+   },
+   "Sargodha": {
+    "min": 200.0,
+    "avg": 200.0,
+    "max": 200.0
+   },
+   "Multan": {
+    "min": 230.0,
+    "avg": 241.04,
+    "max": 250.0
+   },
+   "Bahawalpur": {
+    "min": 160.0,
+    "avg": 169.8,
+    "max": 180.0
+   },
+   "Karachi": {
+    "min": 240.0,
+    "avg": 262.53,
+    "max": 280.0
+   },
+   "Hyderabad": {
+    "min": 220.0,
+    "avg": 237.42,
+    "max": 240.0
+   },
+   "Sukkur": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Larkana": {
+    "min": 180.0,
+    "avg": 180.0,
+    "max": 180.0
+   },
+   "Peshawar": {
+    "min": 250.0,
+    "avg": 258.74,
+    "max": 270.0
+   },
+   "Bannu": {
+    "min": 230.0,
+    "avg": 230.0,
+    "max": 230.0
+   },
+   "Quetta": {
+    "min": 250.0,
+    "avg": 264.83,
+    "max": 280.0
+   },
+   "Khuzdar": {
+    "min": 240.0,
+    "avg": 246.62,
+    "max": 250.0
+   }
+  },
+  "national": 226.2,
+  "prev_week": 226.38,
+  "last_year": 241.98,
+  "chg_week_pct": -0.08,
+  "chg_year_pct": -6.52
+ },
+ "26": {
+  "desc": "Salt Powdered (NATIONAL/SHAN) 800 gm Packet",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Rawalpindi": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Gujranwala": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Sialkot": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Lahore": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Faisalabad": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Sargodha": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Multan": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Bahawalpur": {
+    "min": 60.0,
+    "avg": 63.16,
+    "max": 70.0
+   },
+   "Karachi": {
+    "min": 60.0,
+    "avg": 67.01,
+    "max": 80.0
+   },
+   "Hyderabad": {
+    "min": 60.0,
+    "avg": 63.16,
+    "max": 70.0
+   },
+   "Sukkur": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Larkana": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   },
+   "Peshawar": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Bannu": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Quetta": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   },
+   "Khuzdar": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   }
+  },
+  "national": 62.43,
+  "prev_week": 62.43,
+  "last_year": 70.17,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": -11.03
+ },
+ "27": {
+  "desc": "Chilies Powder NATIONAL 200 gm Packet",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Rawalpindi": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Gujranwala": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Sialkot": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Lahore": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Faisalabad": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Sargodha": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Multan": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Bahawalpur": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Karachi": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Hyderabad": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Sukkur": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Larkana": {
+    "min": 320.0,
+    "avg": 320.0,
+    "max": 320.0
+   },
+   "Peshawar": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Bannu": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Quetta": {
+    "min": 380.0,
+    "avg": 380.0,
+    "max": 380.0
+   },
+   "Khuzdar": {
+    "min": 320.0,
+    "avg": 320.0,
+    "max": 320.0
+   }
+  },
+  "national": 372.39,
+  "prev_week": 372.39,
+  "last_year": 322.29,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 15.55
+ },
+ "28": {
+  "desc": "Garlic (Lehsun)",
+  "unit": "1 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 350.0,
+    "avg": 518.1,
+    "max": 700.0
+   },
+   "Rawalpindi": {
+    "min": 340.0,
+    "avg": 474.47,
+    "max": 570.0
+   },
+   "Gujranwala": {
+    "min": 500.0,
+    "avg": 516.14,
+    "max": 550.0
+   },
+   "Sialkot": {
+    "min": 200.0,
+    "avg": 327.98,
+    "max": 420.0
+   },
+   "Lahore": {
+    "min": 300.0,
+    "avg": 391.95,
+    "max": 590.0
+   },
+   "Faisalabad": {
+    "min": 350.0,
+    "avg": 365.93,
+    "max": 400.0
+   },
+   "Sargodha": {
+    "min": 500.0,
+    "avg": 500.0,
+    "max": 500.0
+   },
+   "Multan": {
+    "min": 450.0,
+    "avg": 482.74,
+    "max": 520.0
+   },
+   "Bahawalpur": {
+    "min": 300.0,
+    "avg": 337.37,
+    "max": 400.0
+   },
+   "Karachi": {
+    "min": 320.0,
+    "avg": 415.11,
+    "max": 560.0
+   },
+   "Hyderabad": {
+    "min": 280.0,
+    "avg": 289.83,
+    "max": 300.0
+   },
+   "Sukkur": {
+    "min": 300.0,
+    "avg": 363.42,
+    "max": 400.0
+   },
+   "Larkana": {
+    "min": 300.0,
+    "avg": 338.77,
+    "max": 360.0
+   },
+   "Peshawar": {
+    "min": 250.0,
+    "avg": 474.31,
+    "max": 600.0
+   },
+   "Bannu": {
+    "min": 450.0,
+    "avg": 450.0,
+    "max": 450.0
+   },
+   "Quetta": {
+    "min": 380.0,
+    "avg": 394.88,
+    "max": 410.0
+   },
+   "Khuzdar": {
+    "min": 600.0,
+    "avg": 600.0,
+    "max": 600.0
+   }
+  },
+  "national": 418.07,
+  "prev_week": 415.51,
+  "last_year": 421.36,
+  "chg_week_pct": 0.62,
+  "chg_year_pct": -0.78
+ },
+ "29": {
+  "desc": "Tea Lipton Yellow Label 190 gm Packet",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Rawalpindi": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Gujranwala": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Sialkot": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Lahore": {
+    "min": 469.4,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Faisalabad": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Sargodha": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Multan": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Bahawalpur": {
+    "min": 447.0,
+    "avg": 447.0,
+    "max": 447.0
+   },
+   "Karachi": {
+    "min": 469.41,
+    "avg": 469.42,
+    "max": 469.42
+   },
+   "Hyderabad": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Sukkur": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Larkana": {
+    "min": 469.41,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Peshawar": {
+    "min": 469.4,
+    "avg": 469.41,
+    "max": 469.41
+   },
+   "Bannu": {
+    "min": 447.0,
+    "avg": 447.0,
+    "max": 447.0
+   },
+   "Quetta": {
+    "min": 469.0,
+    "avg": 469.0,
+    "max": 469.0
+   },
+   "Khuzdar": {
+    "min": 447.0,
+    "avg": 447.05,
+    "max": 447.1
+   }
+  },
+  "national": 465.35,
+  "prev_week": 465.35,
+  "last_year": 447.06,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 4.09
+ },
+ "30": {
+  "desc": "Cooked Beef at Average Hotel",
+  "unit": "Per Plate",
+  "cities": {
+   "Islamabad": {
+    "min": 350.0,
+    "avg": 354.07,
+    "max": 380.0
+   },
+   "Rawalpindi": {
+    "min": 300.0,
+    "avg": 339.27,
+    "max": 400.0
+   },
+   "Gujranwala": {
+    "min": 450.0,
+    "avg": 450.0,
+    "max": 450.0
+   },
+   "Sialkot": {
+    "min": 370.0,
+    "avg": 370.0,
+    "max": 370.0
+   },
+   "Lahore": {
+    "min": 300.0,
+    "avg": 317.94,
+    "max": 330.0
+   },
+   "Faisalabad": {
+    "min": 300.0,
+    "avg": 332.47,
+    "max": 350.0
+   },
+   "Sargodha": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Multan": {
+    "min": 300.0,
+    "avg": 325.91,
+    "max": 350.0
+   },
+   "Bahawalpur": {
+    "min": 300.0,
+    "avg": 309.68,
+    "max": 330.0
+   },
+   "Karachi": {
+    "min": 300.0,
+    "avg": 373.12,
+    "max": 450.0
+   },
+   "Hyderabad": {
+    "min": 320.0,
+    "avg": 329.7,
+    "max": 350.0
+   },
+   "Sukkur": {
+    "min": 200.0,
+    "avg": 200.0,
+    "max": 200.0
+   },
+   "Larkana": {
+    "min": 250.0,
+    "avg": 282.31,
+    "max": 300.0
+   },
+   "Peshawar": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Bannu": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Quetta": {
+    "min": 370.0,
+    "avg": 384.88,
+    "max": 400.0
+   },
+   "Khuzdar": {
+    "min": 330.0,
+    "avg": 343.2,
+    "max": 350.0
+   }
+  },
+  "national": 325.93,
+  "prev_week": 324.44,
+  "last_year": 315.49,
+  "chg_week_pct": 0.46,
+  "chg_year_pct": 3.31
+ },
+ "31": {
+  "desc": "Cooked Daal at Average Hotel",
+  "unit": "Per Plate",
+  "cities": {
+   "Islamabad": {
+    "min": 220.0,
+    "avg": 241.4,
+    "max": 260.0
+   },
+   "Rawalpindi": {
+    "min": 200.0,
+    "avg": 220.86,
+    "max": 250.0
+   },
+   "Gujranwala": {
+    "min": 160.0,
+    "avg": 160.0,
+    "max": 160.0
+   },
+   "Sialkot": {
+    "min": 220.0,
+    "avg": 226.62,
+    "max": 230.0
+   },
+   "Lahore": {
+    "min": 180.0,
+    "avg": 194.6,
+    "max": 210.0
+   },
+   "Faisalabad": {
+    "min": 180.0,
+    "avg": 193.1,
+    "max": 200.0
+   },
+   "Sargodha": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Multan": {
+    "min": 150.0,
+    "avg": 157.72,
+    "max": 160.0
+   },
+   "Bahawalpur": {
+    "min": 170.0,
+    "avg": 173.27,
+    "max": 180.0
+   },
+   "Karachi": {
+    "min": 170.0,
+    "avg": 190.93,
+    "max": 200.0
+   },
+   "Hyderabad": {
+    "min": 170.0,
+    "avg": 177.45,
+    "max": 180.0
+   },
+   "Sukkur": {
+    "min": 160.0,
+    "avg": 160.0,
+    "max": 160.0
+   },
+   "Larkana": {
+    "min": 150.0,
+    "avg": 169.39,
+    "max": 180.0
+   },
+   "Peshawar": {
+    "min": 150.0,
+    "avg": 151.08,
+    "max": 160.0
+   },
+   "Bannu": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Quetta": {
+    "min": 180.0,
+    "avg": 194.76,
+    "max": 210.0
+   },
+   "Khuzdar": {
+    "min": 180.0,
+    "avg": 193.1,
+    "max": 200.0
+   }
+  },
+  "national": 179.16,
+  "prev_week": 178.73,
+  "last_year": 167.79,
+  "chg_week_pct": 0.24,
+  "chg_year_pct": 6.78
+ },
+ "32": {
+  "desc": "Tea Prepared Ordinary",
+  "unit": "Per Cup",
+  "cities": {
+   "Islamabad": {
+    "min": 70.0,
+    "avg": 73.19,
+    "max": 80.0
+   },
+   "Rawalpindi": {
+    "min": 70.0,
+    "avg": 71.89,
+    "max": 80.0
+   },
+   "Gujranwala": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   },
+   "Sialkot": {
+    "min": 60.0,
+    "avg": 60.0,
+    "max": 60.0
+   },
+   "Lahore": {
+    "min": 70.0,
+    "avg": 72.72,
+    "max": 80.0
+   },
+   "Faisalabad": {
+    "min": 60.0,
+    "avg": 66.49,
+    "max": 70.0
+   },
+   "Sargodha": {
+    "min": 60.0,
+    "avg": 66.49,
+    "max": 70.0
+   },
+   "Multan": {
+    "min": 80.0,
+    "avg": 80.0,
+    "max": 80.0
+   },
+   "Bahawalpur": {
+    "min": 50.0,
+    "avg": 50.0,
+    "max": 50.0
+   },
+   "Karachi": {
+    "min": 70.0,
+    "avg": 70.85,
+    "max": 80.0
+   },
+   "Hyderabad": {
+    "min": 70.0,
+    "avg": 74.83,
+    "max": 80.0
+   },
+   "Sukkur": {
+    "min": 70.0,
+    "avg": 70.0,
+    "max": 70.0
+   },
+   "Larkana": {
+    "min": 70.0,
+    "avg": 76.52,
+    "max": 80.0
+   },
+   "Peshawar": {
+    "min": 50.0,
+    "avg": 56.46,
+    "max": 60.0
+   },
+   "Bannu": {
+    "min": 50.0,
+    "avg": 56.46,
+    "max": 60.0
+   },
+   "Quetta": {
+    "min": 90.0,
+    "avg": 90.0,
+    "max": 90.0
+   },
+   "Khuzdar": {
+    "min": 50.0,
+    "avg": 50.0,
+    "max": 50.0
+   }
+  },
+  "national": 67.18,
+  "prev_week": 66.98,
+  "last_year": 62.65,
+  "chg_week_pct": 0.3,
+  "chg_year_pct": 7.23
+ },
+ "33": {
+  "desc": "Cigarettes Capstan 20'S Packet",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Rawalpindi": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Gujranwala": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Sialkot": {
+    "min": 260.0,
+    "avg": 260.0,
+    "max": 260.0
+   },
+   "Lahore": {
+    "min": 270.0,
+    "avg": 270.0,
+    "max": 270.0
+   },
+   "Faisalabad": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Sargodha": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Multan": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Bahawalpur": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   },
+   "Karachi": {
+    "min": 250.0,
+    "avg": 254.5,
+    "max": 260.0
+   },
+   "Hyderabad": {
+    "min": 250.0,
+    "avg": 253.29,
+    "max": 260.0
+   },
+   "Sukkur": {
+    "min": 260.0,
+    "avg": 260.0,
+    "max": 260.0
+   },
+   "Larkana": {
+    "min": 240.0,
+    "avg": 240.0,
+    "max": 240.0
+   },
+   "Peshawar": {
+    "min": 270.0,
+    "avg": 270.0,
+    "max": 270.0
+   },
+   "Bannu": {
+    "min": 260.0,
+    "avg": 260.0,
+    "max": 260.0
+   },
+   "Quetta": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Khuzdar": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   }
+  },
+  "national": 253.27,
+  "prev_week": 253.27,
+  "last_year": 243.2,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 4.14
+ },
+ "34": {
+  "desc": "Long Cloth 57\" Gul Ahmed/Al Karam",
+  "unit": "1 mtr",
+  "cities": {
+   "Islamabad": {
+    "min": 750.0,
+    "avg": 773.97,
+    "max": 800.0
+   },
+   "Rawalpindi": {
+    "min": 730.0,
+    "avg": 775.66,
+    "max": 800.0
+   },
+   "Gujranwala": {
+    "min": 700.0,
+    "avg": 700.0,
+    "max": 700.0
+   },
+   "Sialkot": {
+    "min": 700.0,
+    "avg": 700.0,
+    "max": 700.0
+   },
+   "Lahore": {
+    "min": 850.0,
+    "avg": 850.0,
+    "max": 850.0
+   },
+   "Faisalabad": {
+    "min": 650.0,
+    "avg": 659.85,
+    "max": 680.0
+   },
+   "Sargodha": {
+    "min": 700.0,
+    "avg": 700.0,
+    "max": 700.0
+   },
+   "Multan": {
+    "min": 800.0,
+    "avg": 800.0,
+    "max": 800.0
+   },
+   "Bahawalpur": {
+    "min": 780.0,
+    "avg": 793.28,
+    "max": 800.0
+   },
+   "Karachi": {
+    "min": 700.0,
+    "avg": 758.34,
+    "max": 800.0
+   },
+   "Hyderabad": {
+    "min": 600.0,
+    "avg": 606.59,
+    "max": 620.0
+   },
+   "Sukkur": {
+    "min": 500.0,
+    "avg": 500.0,
+    "max": 500.0
+   },
+   "Larkana": {
+    "min": 600.0,
+    "avg": 646.33,
+    "max": 750.0
+   },
+   "Peshawar": {
+    "min": 800.0,
+    "avg": 800.0,
+    "max": 800.0
+   },
+   "Bannu": {
+    "min": 700.0,
+    "avg": 700.0,
+    "max": 700.0
+   },
+   "Quetta": {
+    "min": 700.0,
+    "avg": 773.52,
+    "max": 850.0
+   },
+   "Khuzdar": {
+    "min": 400.0,
+    "avg": 400.0,
+    "max": 400.0
+   }
+  },
+  "national": 691.45,
+  "prev_week": 691.45,
+  "last_year": 660.47,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 4.69
+ },
+ "35": {
+  "desc": "Shirting (Average Quality)",
+  "unit": "1 mtr",
+  "cities": {
+   "Islamabad": {
+    "min": 730.0,
+    "avg": 766.02,
+    "max": 820.0
+   },
+   "Rawalpindi": {
+    "min": 680.0,
+    "avg": 744.02,
+    "max": 800.0
+   },
+   "Gujranwala": {
+    "min": 600.0,
+    "avg": 600.0,
+    "max": 600.0
+   },
+   "Sialkot": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   },
+   "Lahore": {
+    "min": 430.0,
+    "avg": 464.01,
+    "max": 490.0
+   },
+   "Faisalabad": {
+    "min": 850.0,
+    "avg": 866.35,
+    "max": 900.0
+   },
+   "Sargodha": {
+    "min": 800.0,
+    "avg": 800.0,
+    "max": 800.0
+   },
+   "Multan": {
+    "min": 480.0,
+    "avg": 520.7,
+    "max": 535.0
+   },
+   "Bahawalpur": {
+    "min": 580.0,
+    "avg": 586.59,
+    "max": 600.0
+   },
+   "Karachi": {
+    "min": 600.0,
+    "avg": 719.31,
+    "max": 800.0
+   },
+   "Hyderabad": {
+    "min": 580.0,
+    "avg": 603.23,
+    "max": 620.0
+   },
+   "Sukkur": {
+    "min": 350.0,
+    "avg": 350.0,
+    "max": 350.0
+   },
+   "Larkana": {
+    "min": 450.0,
+    "avg": 482.74,
+    "max": 500.0
+   },
+   "Peshawar": {
+    "min": 800.0,
+    "avg": 800.0,
+    "max": 800.0
+   },
+   "Bannu": {
+    "min": 450.0,
+    "avg": 476.22,
+    "max": 500.0
+   },
+   "Quetta": {
+    "min": 250.0,
+    "avg": 306.37,
+    "max": 350.0
+   },
+   "Khuzdar": {
+    "min": 350.0,
+    "avg": 372.77,
+    "max": 400.0
+   }
+  },
+  "national": 563.89,
+  "prev_week": 559.63,
+  "last_year": 506.07,
+  "chg_week_pct": 0.76,
+  "chg_year_pct": 11.43
+ },
+ "36": {
+  "desc": "Lawn Printed Gul Ahmed/Al Karam",
+  "unit": "1 mtr",
+  "cities": {
+   "Islamabad": {
+    "min": 630.0,
+    "avg": 662.12,
+    "max": 700.0
+   },
+   "Rawalpindi": {
+    "min": 580.0,
+    "avg": 634.78,
+    "max": 670.0
+   },
+   "Gujranwala": {
+    "min": 748.0,
+    "avg": 748.0,
+    "max": 748.0
+   },
+   "Sialkot": {
+    "min": 700.0,
+    "avg": 700.0,
+    "max": 700.0
+   },
+   "Lahore": {
+    "min": 805.0,
+    "avg": 830.51,
+    "max": 850.0
+   },
+   "Faisalabad": {
+    "min": 650.0,
+    "avg": 666.26,
+    "max": 700.0
+   },
+   "Sargodha": {
+    "min": 714.0,
+    "avg": 714.0,
+    "max": 714.0
+   },
+   "Multan": {
+    "min": 793.93,
+    "avg": 793.93,
+    "max": 793.93
+   },
+   "Bahawalpur": {
+    "min": 816.66,
+    "avg": 818.89,
+    "max": 820.0
+   },
+   "Karachi": {
+    "min": 700.0,
+    "avg": 725.33,
+    "max": 750.0
+   },
+   "Hyderabad": {
+    "min": 580.0,
+    "avg": 599.94,
+    "max": 620.0
+   },
+   "Sukkur": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   },
+   "Larkana": {
+    "min": 600.0,
+    "avg": 632.89,
+    "max": 650.0
+   },
+   "Peshawar": {
+    "min": 850.0,
+    "avg": 888.64,
+    "max": 900.0
+   },
+   "Bannu": {
+    "min": 650.0,
+    "avg": 650.0,
+    "max": 650.0
+   },
+   "Quetta": {
+    "min": 700.0,
+    "avg": 773.52,
+    "max": 850.0
+   },
+   "Khuzdar": {
+    "min": 400.0,
+    "avg": 400.0,
+    "max": 400.0
+   }
+  },
+  "national": 682.96,
+  "prev_week": 682.96,
+  "last_year": 662.54,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 3.08
+ },
+ "37": {
+  "desc": "Georgette (Average Quality)",
+  "unit": "1 mtr",
+  "cities": {
+   "Islamabad": {
+    "min": 450.0,
+    "avg": 478.06,
+    "max": 540.0
+   },
+   "Rawalpindi": {
+    "min": 420.0,
+    "avg": 472.49,
+    "max": 550.0
+   },
+   "Gujranwala": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Sialkot": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Lahore": {
+    "min": 400.0,
+    "avg": 424.98,
+    "max": 450.0
+   },
+   "Faisalabad": {
+    "min": 350.0,
+    "avg": 350.0,
+    "max": 350.0
+   },
+   "Sargodha": {
+    "min": 400.0,
+    "avg": 400.0,
+    "max": 400.0
+   },
+   "Multan": {
+    "min": 300.0,
+    "avg": 327.54,
+    "max": 350.0
+   },
+   "Bahawalpur": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Karachi": {
+    "min": 350.0,
+    "avg": 389.48,
+    "max": 450.0
+   },
+   "Hyderabad": {
+    "min": 300.0,
+    "avg": 319.58,
+    "max": 340.0
+   },
+   "Sukkur": {
+    "min": 200.0,
+    "avg": 206.46,
+    "max": 220.0
+   },
+   "Larkana": {
+    "min": 350.0,
+    "avg": 382.59,
+    "max": 400.0
+   },
+   "Peshawar": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Bannu": {
+    "min": 250.0,
+    "avg": 250.0,
+    "max": 250.0
+   },
+   "Quetta": {
+    "min": 220.0,
+    "avg": 239.44,
+    "max": 260.0
+   },
+   "Khuzdar": {
+    "min": 250.0,
+    "avg": 282.31,
+    "max": 300.0
+   }
+  },
+  "national": 324.62,
+  "prev_week": 320.14,
+  "last_year": 306.83,
+  "chg_week_pct": 1.4,
+  "chg_year_pct": 5.8
+ },
+ "38": {
+  "desc": "Gents Sandal Bata",
+  "unit": "Pair",
+  "cities": {
+   "Islamabad": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Rawalpindi": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Gujranwala": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Sialkot": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Lahore": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Faisalabad": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Sargodha": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Multan": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Bahawalpur": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Karachi": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Hyderabad": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Sukkur": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Larkana": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Peshawar": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Bannu": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Quetta": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   },
+   "Khuzdar": {
+    "min": 2499.0,
+    "avg": 2499.0,
+    "max": 2499.0
+   }
+  },
+  "national": 2499.0,
+  "prev_week": 2499.0,
+  "last_year": 2499.0,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 0.0
+ },
+ "39": {
+  "desc": "Gents Sponge Chappal Bata",
+  "unit": "Pair",
+  "cities": {
+   "Islamabad": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Rawalpindi": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Gujranwala": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Sialkot": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Lahore": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Faisalabad": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Sargodha": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Multan": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Bahawalpur": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Karachi": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Hyderabad": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Sukkur": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Larkana": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Peshawar": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Bannu": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Quetta": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   },
+   "Khuzdar": {
+    "min": 699.0,
+    "avg": 699.0,
+    "max": 699.0
+   }
+  },
+  "national": 699.0,
+  "prev_week": 699.0,
+  "last_year": 599.0,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 16.69
+ },
+ "40": {
+  "desc": "Ladies Sandal Bata",
+  "unit": "Pair",
+  "cities": {
+   "Islamabad": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Rawalpindi": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Gujranwala": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Sialkot": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Lahore": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Faisalabad": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Sargodha": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Multan": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Bahawalpur": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Karachi": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Hyderabad": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Sukkur": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Larkana": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Peshawar": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Bannu": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Quetta": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   },
+   "Khuzdar": {
+    "min": 1499.0,
+    "avg": 1499.0,
+    "max": 1499.0
+   }
+  },
+  "national": 1499.0,
+  "prev_week": 1499.0,
+  "last_year": 1399.0,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 7.15
+ },
+ "41": {
+  "desc": "Electricity Charges for Q1*",
+  "unit": "Per Unit",
+  "cities": {
+   "Islamabad": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Rawalpindi": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Gujranwala": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Sialkot": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Lahore": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Faisalabad": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Sargodha": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Multan": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Bahawalpur": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Karachi": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Hyderabad": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Sukkur": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Larkana": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Peshawar": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Bannu": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Quetta": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   },
+   "Khuzdar": {
+    "min": 7.36,
+    "avg": 7.36,
+    "max": 7.36
+   }
+  },
+  "national": 7.36,
+  "prev_week": 7.36,
+  "last_year": 5.4,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 36.3
+ },
+ "42": {
+  "desc": "Gas Charges for Q1",
+  "unit": "MMBTU",
+  "cities": {
+   "Islamabad": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Rawalpindi": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Gujranwala": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Sialkot": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Lahore": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Faisalabad": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Sargodha": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Multan": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Bahawalpur": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Karachi": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Hyderabad": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Sukkur": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Larkana": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Peshawar": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Bannu": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Quetta": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   },
+   "Khuzdar": {
+    "min": 2566.5,
+    "avg": 2566.5,
+    "max": 2566.5
+   }
+  },
+  "national": 2566.5,
+  "prev_week": 2566.5,
+  "last_year": 2566.5,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 0.0
+ },
+ "43": {
+  "desc": "Firewood Whole",
+  "unit": "40 Kg",
+  "cities": {
+   "Islamabad": {
+    "min": 2000.0,
+    "avg": 2289.99,
+    "max": 2500.0
+   },
+   "Rawalpindi": {
+    "min": 1600.0,
+    "avg": 1850.24,
+    "max": 2050.0
+   },
+   "Gujranwala": {
+    "min": 1900.0,
+    "avg": 1932.77,
+    "max": 2000.0
+   },
+   "Sialkot": {
+    "min": 1600.0,
+    "avg": 1600.0,
+    "max": 1600.0
+   },
+   "Lahore": {
+    "min": 1900.0,
+    "avg": 1999.45,
+    "max": 2050.0
+   },
+   "Faisalabad": {
+    "min": 1800.0,
+    "avg": 1800.0,
+    "max": 1800.0
+   },
+   "Sargodha": {
+    "min": 1500.0,
+    "avg": 1516.48,
+    "max": 1550.0
+   },
+   "Multan": {
+    "min": 1800.0,
+    "avg": 1808.24,
+    "max": 1850.0
+   },
+   "Bahawalpur": {
+    "min": 1600.0,
+    "avg": 1632.66,
+    "max": 1700.0
+   },
+   "Karachi": {
+    "min": 1300.0,
+    "avg": 1395.13,
+    "max": 1500.0
+   },
+   "Hyderabad": {
+    "min": 1450.0,
+    "avg": 1499.86,
+    "max": 1550.0
+   },
+   "Sukkur": {
+    "min": 1100.0,
+    "avg": 1165.7,
+    "max": 1200.0
+   },
+   "Larkana": {
+    "min": 1350.0,
+    "avg": 1383.13,
+    "max": 1400.0
+   },
+   "Peshawar": {
+    "min": 1050.0,
+    "avg": 1329.77,
+    "max": 1700.0
+   },
+   "Bannu": {
+    "min": 1100.0,
+    "avg": 1132.37,
+    "max": 1200.0
+   },
+   "Quetta": {
+    "min": 1450.0,
+    "avg": 1524.25,
+    "max": 1600.0
+   },
+   "Khuzdar": {
+    "min": 1200.0,
+    "avg": 1232.45,
+    "max": 1300.0
+   }
+  },
+  "national": 1564.47,
+  "prev_week": 1559.24,
+  "last_year": 1428.07,
+  "chg_week_pct": 0.34,
+  "chg_year_pct": 9.55
+ },
+ "44": {
+  "desc": "Energy Saver Philips 14 Watt",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 270.0,
+    "avg": 276.63,
+    "max": 280.0
+   },
+   "Rawalpindi": {
+    "min": 240.0,
+    "avg": 260.4,
+    "max": 280.0
+   },
+   "Gujranwala": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   },
+   "Sialkot": {
+    "min": 575.0,
+    "avg": 575.0,
+    "max": 575.0
+   },
+   "Lahore": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   },
+   "Faisalabad": {
+    "min": 400.0,
+    "avg": 400.0,
+    "max": 400.0
+   },
+   "Sargodha": {
+    "min": 550.0,
+    "avg": 550.0,
+    "max": 550.0
+   },
+   "Multan": {
+    "min": 575.0,
+    "avg": 575.0,
+    "max": 575.0
+   },
+   "Bahawalpur": {
+    "min": 260.0,
+    "avg": 272.7,
+    "max": 300.0
+   },
+   "Karachi": {
+    "min": 350.0,
+    "avg": 350.0,
+    "max": 350.0
+   },
+   "Hyderabad": {
+    "min": 450.0,
+    "avg": 450.0,
+    "max": 450.0
+   },
+   "Sukkur": {
+    "min": 350.0,
+    "avg": 350.0,
+    "max": 350.0
+   },
+   "Larkana": {
+    "min": 370.0,
+    "avg": 370.0,
+    "max": 370.0
+   },
+   "Peshawar": {
+    "min": 350.0,
+    "avg": 350.0,
+    "max": 350.0
+   },
+   "Bannu": {
+    "min": 300.0,
+    "avg": 300.0,
+    "max": 300.0
+   },
+   "Quetta": {
+    "min": 350.0,
+    "avg": 350.0,
+    "max": 350.0
+   },
+   "Khuzdar": {
+    "min": 580.0,
+    "avg": 580.0,
+    "max": 580.0
+   }
+  },
+  "national": 402.11,
+  "prev_week": 402.11,
+  "last_year": 397.24,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 1.23
+ },
+ "45": {
+  "desc": "Sufi Washing Soap 250 gm Cake",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 150.0,
+    "avg": 150.81,
+    "max": 160.0
+   },
+   "Rawalpindi": {
+    "min": 150.0,
+    "avg": 153.26,
+    "max": 160.0
+   },
+   "Gujranwala": {
+    "min": 140.0,
+    "avg": 143.26,
+    "max": 150.0
+   },
+   "Sialkot": {
+    "min": 140.0,
+    "avg": 143.26,
+    "max": 150.0
+   },
+   "Lahore": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Faisalabad": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Sargodha": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Multan": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Bahawalpur": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Karachi": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Hyderabad": {
+    "min": 140.0,
+    "avg": 140.0,
+    "max": 140.0
+   },
+   "Sukkur": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Larkana": {
+    "min": 138.0,
+    "avg": 140.98,
+    "max": 142.5
+   },
+   "Peshawar": {
+    "min": 145.0,
+    "avg": 148.31,
+    "max": 150.0
+   },
+   "Bannu": {
+    "min": 130.0,
+    "avg": 130.0,
+    "max": 130.0
+   },
+   "Quetta": {
+    "min": 150.0,
+    "avg": 150.0,
+    "max": 150.0
+   },
+   "Khuzdar": {
+    "min": 137.5,
+    "avg": 137.5,
+    "max": 137.5
+   }
+  },
+  "national": 144.42,
+  "prev_week": 144.42,
+  "last_year": 133.24,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 8.39
+ },
+ "46": {
+  "desc": "Match Box",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 6.0,
+    "avg": 6.0,
+    "max": 6.0
+   },
+   "Rawalpindi": {
+    "min": 6.0,
+    "avg": 6.06,
+    "max": 7.0
+   },
+   "Gujranwala": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Sialkot": {
+    "min": 6.0,
+    "avg": 6.0,
+    "max": 6.0
+   },
+   "Lahore": {
+    "min": 6.0,
+    "avg": 6.32,
+    "max": 7.0
+   },
+   "Faisalabad": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Sargodha": {
+    "min": 6.0,
+    "avg": 6.0,
+    "max": 6.0
+   },
+   "Multan": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Bahawalpur": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Karachi": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Hyderabad": {
+    "min": 6.0,
+    "avg": 6.65,
+    "max": 7.0
+   },
+   "Sukkur": {
+    "min": 6.0,
+    "avg": 6.0,
+    "max": 6.0
+   },
+   "Larkana": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Peshawar": {
+    "min": 7.0,
+    "avg": 7.0,
+    "max": 7.0
+   },
+   "Bannu": {
+    "min": 5.0,
+    "avg": 5.0,
+    "max": 5.0
+   },
+   "Quetta": {
+    "min": 5.0,
+    "avg": 5.97,
+    "max": 7.0
+   },
+   "Khuzdar": {
+    "min": 5.0,
+    "avg": 5.0,
+    "max": 5.0
+   }
+  },
+  "national": 6.32,
+  "prev_week": 6.32,
+  "last_year": 6.24,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 1.28
+ },
+ "47": {
+  "desc": "Petrol Super",
+  "unit": "Per Litre",
+  "cities": {
+   "Islamabad": {
+    "min": 323.54,
+    "avg": 323.54,
+    "max": 323.54
+   },
+   "Rawalpindi": {
+    "min": 323.42,
+    "avg": 323.44,
+    "max": 323.54
+   },
+   "Gujranwala": {
+    "min": 324.35,
+    "avg": 324.35,
+    "max": 324.35
+   },
+   "Sialkot": {
+    "min": 325.0,
+    "avg": 325.0,
+    "max": 325.0
+   },
+   "Lahore": {
+    "min": 322.0,
+    "avg": 322.0,
+    "max": 322.0
+   },
+   "Faisalabad": {
+    "min": 323.42,
+    "avg": 323.42,
+    "max": 323.42
+   },
+   "Sargodha": {
+    "min": 325.48,
+    "avg": 325.48,
+    "max": 325.48
+   },
+   "Multan": {
+    "min": 323.4,
+    "avg": 323.74,
+    "max": 324.37
+   },
+   "Bahawalpur": {
+    "min": 325.27,
+    "avg": 325.53,
+    "max": 325.7
+   },
+   "Karachi": {
+    "min": 323.42,
+    "avg": 323.42,
+    "max": 323.42
+   },
+   "Hyderabad": {
+    "min": 325.48,
+    "avg": 325.92,
+    "max": 326.62
+   },
+   "Sukkur": {
+    "min": 323.61,
+    "avg": 323.61,
+    "max": 323.61
+   },
+   "Larkana": {
+    "min": 324.81,
+    "avg": 324.81,
+    "max": 324.81
+   },
+   "Peshawar": {
+    "min": 323.4,
+    "avg": 323.4,
+    "max": 323.4
+   },
+   "Bannu": {
+    "min": 326.6,
+    "avg": 326.6,
+    "max": 326.6
+   },
+   "Quetta": {
+    "min": 323.43,
+    "avg": 323.43,
+    "max": 323.43
+   },
+   "Khuzdar": {
+    "min": 323.34,
+    "avg": 323.4,
+    "max": 323.43
+   }
+  },
+  "national": 324.18,
+  "prev_week": 337.22,
+  "last_year": 267.15,
+  "chg_week_pct": -3.87,
+  "chg_year_pct": 21.35
+ },
+ "48": {
+  "desc": "Hi-Speed Diesel",
+  "unit": "Per Litre",
+  "cities": {
+   "Islamabad": {
+    "min": 356.54,
+    "avg": 356.54,
+    "max": 356.54
+   },
+   "Rawalpindi": {
+    "min": 356.42,
+    "avg": 356.44,
+    "max": 356.54
+   },
+   "Gujranwala": {
+    "min": 357.35,
+    "avg": 357.35,
+    "max": 357.35
+   },
+   "Sialkot": {
+    "min": 358.0,
+    "avg": 358.33,
+    "max": 358.5
+   },
+   "Lahore": {
+    "min": 355.0,
+    "avg": 355.0,
+    "max": 355.0
+   },
+   "Faisalabad": {
+    "min": 356.42,
+    "avg": 356.42,
+    "max": 356.42
+   },
+   "Sargodha": {
+    "min": 358.48,
+    "avg": 358.48,
+    "max": 358.48
+   },
+   "Multan": {
+    "min": 356.35,
+    "avg": 356.7,
+    "max": 357.37
+   },
+   "Bahawalpur": {
+    "min": 358.27,
+    "avg": 358.71,
+    "max": 358.96
+   },
+   "Karachi": {
+    "min": 356.42,
+    "avg": 356.42,
+    "max": 356.42
+   },
+   "Hyderabad": {
+    "min": 358.48,
+    "avg": 358.81,
+    "max": 359.6
+   },
+   "Sukkur": {
+    "min": 356.61,
+    "avg": 356.61,
+    "max": 356.62
+   },
+   "Larkana": {
+    "min": 357.81,
+    "avg": 357.81,
+    "max": 357.81
+   },
+   "Peshawar": {
+    "min": 356.4,
+    "avg": 356.4,
+    "max": 356.4
+   },
+   "Bannu": {
+    "min": 360.0,
+    "avg": 360.0,
+    "max": 360.0
+   },
+   "Quetta": {
+    "min": 356.43,
+    "avg": 356.43,
+    "max": 356.43
+   },
+   "Khuzdar": {
+    "min": 357.73,
+    "avg": 357.73,
+    "max": 357.73
+   }
+  },
+  "national": 357.3,
+  "prev_week": 366.33,
+  "last_year": 286.2,
+  "chg_week_pct": -2.46,
+  "chg_year_pct": 24.84
+ },
+ "49": {
+  "desc": "LPG 11.67 kg Cylinder",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 6600.0,
+    "avg": 6693.54,
+    "max": 6750.0
+   },
+   "Rawalpindi": {
+    "min": 6500.0,
+    "avg": 6571.33,
+    "max": 6700.0
+   },
+   "Gujranwala": {
+    "min": 6418.5,
+    "avg": 6418.5,
+    "max": 6418.5
+   },
+   "Sialkot": {
+    "min": 7002.0,
+    "avg": 7002.0,
+    "max": 7002.0
+   },
+   "Lahore": {
+    "min": 6185.1,
+    "avg": 6257.09,
+    "max": 6301.8
+   },
+   "Faisalabad": {
+    "min": 6750.0,
+    "avg": 6750.0,
+    "max": 6750.0
+   },
+   "Sargodha": {
+    "min": 5900.0,
+    "avg": 5900.0,
+    "max": 5900.0
+   },
+   "Multan": {
+    "min": 6185.0,
+    "avg": 6223.1,
+    "max": 6300.0
+   },
+   "Bahawalpur": {
+    "min": 6000.0,
+    "avg": 6328.87,
+    "max": 6500.0
+   },
+   "Karachi": {
+    "min": 5135.0,
+    "avg": 5236.99,
+    "max": 5368.0
+   },
+   "Hyderabad": {
+    "min": 4901.4,
+    "avg": 5017.2,
+    "max": 5134.8
+   },
+   "Sukkur": {
+    "min": 5840.0,
+    "avg": 5840.0,
+    "max": 5840.0
+   },
+   "Larkana": {
+    "min": 5600.0,
+    "avg": 5600.0,
+    "max": 5600.0
+   },
+   "Peshawar": {
+    "min": 5835.0,
+    "avg": 6116.79,
+    "max": 6418.5
+   },
+   "Bannu": {
+    "min": 6000.0,
+    "avg": 6000.0,
+    "max": 6000.0
+   },
+   "Quetta": {
+    "min": 6400.0,
+    "avg": 6466.24,
+    "max": 6600.0
+   },
+   "Khuzdar": {
+    "min": 5601.6,
+    "avg": 5601.6,
+    "max": 5601.6
+   }
+  },
+  "national": 6095.87,
+  "prev_week": 6517.08,
+  "last_year": 3242.61,
+  "chg_week_pct": -6.46,
+  "chg_year_pct": 87.99
+ },
+ "50": {
+  "desc": "Telephone Call Charges",
+  "unit": "Per Minute",
+  "cities": {
+   "Islamabad": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Rawalpindi": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Gujranwala": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Sialkot": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Lahore": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Faisalabad": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Sargodha": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Multan": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Bahawalpur": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Karachi": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Hyderabad": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Sukkur": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Larkana": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Peshawar": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Bannu": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Quetta": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   },
+   "Khuzdar": {
+    "min": 1.79,
+    "avg": 1.79,
+    "max": 1.79
+   }
+  },
+  "national": 1.79,
+  "prev_week": 1.79,
+  "last_year": 1.79,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 0.0
+ },
+ "51": {
+  "desc": "Toilet Soap LIFEBUOY 115 gm",
+  "unit": "Each",
+  "cities": {
+   "Islamabad": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Rawalpindi": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Gujranwala": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Sialkot": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Lahore": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Faisalabad": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Sargodha": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Multan": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Bahawalpur": {
+    "min": 116.17,
+    "avg": 116.17,
+    "max": 116.17
+   },
+   "Karachi": {
+    "min": 136.0,
+    "avg": 136.0,
+    "max": 136.0
+   },
+   "Hyderabad": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Sukkur": {
+    "min": 136.0,
+    "avg": 136.0,
+    "max": 136.0
+   },
+   "Larkana": {
+    "min": 118.6,
+    "avg": 118.6,
+    "max": 118.6
+   },
+   "Peshawar": {
+    "min": 129.08,
+    "avg": 129.08,
+    "max": 129.08
+   },
+   "Bannu": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Quetta": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   },
+   "Khuzdar": {
+    "min": 136.02,
+    "avg": 136.02,
+    "max": 136.02
+   }
+  },
+  "national": 133.27,
+  "prev_week": 133.27,
+  "last_year": 115.66,
+  "chg_week_pct": 0.0,
+  "chg_year_pct": 15.23
+ }
+}

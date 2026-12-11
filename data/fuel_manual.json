@@ -1,0 +1,5 @@
+{
+  "_how": "Only needed if the automatic fuel check fails. Change the price and date, then Commit. The app picks it up within a day.",
+  "petrol": {"price": 315, "date": "2026-12-09", "source": "OGRA notification"},
+  "diesel": {"price": 337, "date": "2026-12-09", "source": "OGRA notification"}
+}
