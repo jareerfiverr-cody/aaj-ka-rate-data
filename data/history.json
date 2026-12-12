@@ -159,6 +159,26 @@
    "Bannu": 3633.26,
    "Quetta": 3564.99,
    "Khuzdar": 3265.32
+  },
+  "2026-12-10": {
+   "n": 3314.63,
+   "Islamabad": 3634.3,
+   "Rawalpindi": 3284.45,
+   "Gujranwala": 3169.15,
+   "Sialkot": 3209.09,
+   "Lahore": 2830.03,
+   "Faisalabad": 3125.34,
+   "Sargodha": 2842.77,
+   "Multan": 2730.7,
+   "Bahawalpur": 3473.28,
+   "Karachi": 3422.15,
+   "Hyderabad": 3819.82,
+   "Sukkur": 3400.0,
+   "Larkana": 3493.32,
+   "Peshawar": 3508.85,
+   "Bannu": 3833.05,
+   "Quetta": 3564.99,
+   "Khuzdar": 3265.32
   }
  },
  "Rice Basmati Broken (Average Quality)": {
@@ -321,6 +341,26 @@
    "Bannu": 160.0,
    "Quetta": 309.93,
    "Khuzdar": 246.62
+  },
+  "2026-12-10": {
+   "n": 216.13,
+   "Islamabad": 274.83,
+   "Rawalpindi": 271.87,
+   "Gujranwala": 160.0,
+   "Sialkot": 160.0,
+   "Lahore": 218.0,
+   "Faisalabad": 233.14,
+   "Sargodha": 160.0,
+   "Multan": 193.1,
+   "Bahawalpur": 210.0,
+   "Karachi": 283.54,
+   "Hyderabad": 213.12,
+   "Sukkur": 200.0,
+   "Larkana": 236.62,
+   "Peshawar": 222.18,
+   "Bannu": 160.0,
+   "Quetta": 309.93,
+   "Khuzdar": 246.62
   }
  },
  "Rice IRRI-6/9 (Sindh/Punjab)": {
@@ -444,6 +484,23 @@
    "Khuzdar": 150.0
   },
   "2026-12-03": {
+   "n": 154.4,
+   "Islamabad": 178.64,
+   "Rawalpindi": 164.27,
+   "Faisalabad": 160.0,
+   "Sargodha": 186.61,
+   "Multan": 140.92,
+   "Bahawalpur": 196.61,
+   "Karachi": 175.45,
+   "Hyderabad": 123.24,
+   "Sukkur": 133.25,
+   "Larkana": 116.57,
+   "Peshawar": 134.35,
+   "Bannu": 166.6,
+   "Quetta": 159.87,
+   "Khuzdar": 150.0
+  },
+  "2026-12-10": {
    "n": 154.4,
    "Islamabad": 178.64,
    "Rawalpindi": 164.27,
@@ -603,6 +660,26 @@
    "Khuzdar": 120.0
   },
   "2026-12-03": {
+   "n": 125.47,
+   "Islamabad": 130.0,
+   "Rawalpindi": 130.0,
+   "Gujranwala": 130.0,
+   "Sialkot": 130.0,
+   "Lahore": 130.0,
+   "Faisalabad": 130.0,
+   "Sargodha": 100.0,
+   "Multan": 130.0,
+   "Bahawalpur": 113.24,
+   "Karachi": 140.0,
+   "Hyderabad": 140.0,
+   "Sukkur": 134.91,
+   "Larkana": 116.57,
+   "Peshawar": 120.0,
+   "Bannu": 100.0,
+   "Quetta": 150.0,
+   "Khuzdar": 120.0
+  },
+  "2026-12-10": {
    "n": 125.47,
    "Islamabad": 130.0,
    "Rawalpindi": 130.0,
@@ -783,6 +860,26 @@
    "Bannu": 1032.28,
    "Quetta": 1274.1,
    "Khuzdar": 1300.0
+  },
+  "2026-12-10": {
+   "n": 1285.66,
+   "Islamabad": 1491.13,
+   "Rawalpindi": 1515.94,
+   "Gujranwala": 1200.0,
+   "Sialkot": 1300.0,
+   "Lahore": 1295.92,
+   "Faisalabad": 1432.57,
+   "Sargodha": 1200.0,
+   "Multan": 1299.79,
+   "Bahawalpur": 1116.42,
+   "Karachi": 1470.13,
+   "Hyderabad": 1291.53,
+   "Sukkur": 1200.0,
+   "Larkana": 1265.77,
+   "Peshawar": 1274.41,
+   "Bannu": 1032.28,
+   "Quetta": 1274.1,
+   "Khuzdar": 1300.0
   }
  },
  "Mutton (Average Quality)": {
@@ -927,6 +1024,26 @@
    "Khuzdar": 2395.71
   },
   "2026-12-03": {
+   "n": 2407.54,
+   "Islamabad": 2853.49,
+   "Rawalpindi": 2803.07,
+   "Gujranwala": 2600.0,
+   "Sialkot": 2500.0,
+   "Lahore": 2928.23,
+   "Faisalabad": 2464.9,
+   "Sargodha": 2233.21,
+   "Multan": 2555.29,
+   "Bahawalpur": 2266.17,
+   "Karachi": 2585.94,
+   "Hyderabad": 2412.23,
+   "Sukkur": 2000.0,
+   "Larkana": 2131.2,
+   "Peshawar": 2347.75,
+   "Bannu": 1800.0,
+   "Quetta": 2348.05,
+   "Khuzdar": 2395.71
+  },
+  "2026-12-10": {
    "n": 2407.54,
    "Islamabad": 2853.49,
    "Rawalpindi": 2803.07,
@@ -1107,6 +1224,26 @@
    "Bannu": 455.0,
    "Quetta": 501.62,
    "Khuzdar": 570.0
+  },
+  "2026-12-10": {
+   "n": 417.57,
+   "Islamabad": 435.32,
+   "Rawalpindi": 435.97,
+   "Gujranwala": 393.0,
+   "Sialkot": 393.0,
+   "Lahore": 383.0,
+   "Faisalabad": 410.0,
+   "Sargodha": 406.66,
+   "Multan": 398.0,
+   "Bahawalpur": 376.64,
+   "Karachi": 431.69,
+   "Hyderabad": 403.31,
+   "Sukkur": 420.0,
+   "Larkana": 408.33,
+   "Peshawar": 435.0,
+   "Bannu": 425.0,
+   "Quetta": 451.61,
+   "Khuzdar": 510.0
   }
  },
  "Milk fresh (Un-boiled)": {
@@ -1251,6 +1388,26 @@
    "Khuzdar": 226.47
   },
   "2026-12-03": {
+   "n": 221.11,
+   "Islamabad": 256.56,
+   "Rawalpindi": 244.34,
+   "Gujranwala": 220.0,
+   "Sialkot": 243.15,
+   "Lahore": 218.02,
+   "Faisalabad": 206.46,
+   "Sargodha": 176.6,
+   "Multan": 209.95,
+   "Bahawalpur": 186.43,
+   "Karachi": 240.0,
+   "Hyderabad": 230.0,
+   "Sukkur": 200.0,
+   "Larkana": 243.29,
+   "Peshawar": 267.58,
+   "Bannu": 193.1,
+   "Quetta": 220.0,
+   "Khuzdar": 226.47
+  },
+  "2026-12-10": {
    "n": 221.11,
    "Islamabad": 256.56,
    "Rawalpindi": 244.34,
@@ -1431,6 +1588,26 @@
    "Bannu": 213.12,
    "Quetta": 240.0,
    "Khuzdar": 240.0
+  },
+  "2026-12-10": {
+   "n": 259.84,
+   "Islamabad": 281.61,
+   "Rawalpindi": 271.7,
+   "Gujranwala": 240.0,
+   "Sialkot": 253.15,
+   "Lahore": 258.99,
+   "Faisalabad": 246.62,
+   "Sargodha": 236.62,
+   "Multan": 255.51,
+   "Bahawalpur": 220.0,
+   "Karachi": 364.06,
+   "Hyderabad": 326.53,
+   "Sukkur": 240.0,
+   "Larkana": 286.51,
+   "Peshawar": 283.18,
+   "Bannu": 213.12,
+   "Quetta": 240.0,
+   "Khuzdar": 240.0
   }
  },
  "Powdered Milk NIDO 390 gm Polybag": {
@@ -1575,6 +1752,26 @@
    "Khuzdar": 1170.0
   },
   "2026-12-03": {
+   "n": 1127.03,
+   "Islamabad": 1100.0,
+   "Rawalpindi": 1100.0,
+   "Gujranwala": 1100.0,
+   "Sialkot": 1100.0,
+   "Lahore": 1100.0,
+   "Faisalabad": 1100.0,
+   "Sargodha": 1153.32,
+   "Multan": 1144.0,
+   "Bahawalpur": 1130.0,
+   "Karachi": 1145.7,
+   "Hyderabad": 1196.66,
+   "Sukkur": 1150.0,
+   "Larkana": 1100.0,
+   "Peshawar": 1100.0,
+   "Bannu": 1100.0,
+   "Quetta": 1177.5,
+   "Khuzdar": 1170.0
+  },
+  "2026-12-10": {
    "n": 1127.03,
    "Islamabad": 1100.0,
    "Rawalpindi": 1100.0,
@@ -1755,6 +1952,26 @@
    "Bannu": 313.19,
    "Quetta": 334.86,
    "Khuzdar": 343.3
+  },
+  "2026-12-10": {
+   "n": 345.06,
+   "Islamabad": 341.65,
+   "Rawalpindi": 340.66,
+   "Gujranwala": 350.0,
+   "Sialkot": 340.0,
+   "Lahore": 334.0,
+   "Faisalabad": 334.0,
+   "Sargodha": 334.0,
+   "Multan": 344.41,
+   "Bahawalpur": 330.0,
+   "Karachi": 341.8,
+   "Hyderabad": 336.63,
+   "Sukkur": 350.0,
+   "Larkana": 360.0,
+   "Peshawar": 356.6,
+   "Bannu": 350.0,
+   "Quetta": 364.87,
+   "Khuzdar": 360.0
   }
  },
  "Mustard Oil (Average Quality)": {
@@ -1910,6 +2127,26 @@
    "Multan": 576.65,
    "Bahawalpur": 570.0,
    "Karachi": 577.25,
+   "Hyderabad": 508.24,
+   "Sukkur": 480.0,
+   "Larkana": 600.0,
+   "Peshawar": 638.65,
+   "Bannu": 500.0,
+   "Quetta": 604.9,
+   "Khuzdar": 600.0
+  },
+  "2026-12-10": {
+   "n": 572.55,
+   "Islamabad": 686.46,
+   "Rawalpindi": 678.6,
+   "Gujranwala": 543.31,
+   "Sialkot": 550.0,
+   "Lahore": 585.2,
+   "Faisalabad": 580.0,
+   "Sargodha": 500.0,
+   "Multan": 576.65,
+   "Bahawalpur": 570.0,
+   "Karachi": 579.69,
    "Hyderabad": 508.24,
    "Sukkur": 480.0,
    "Larkana": 600.0,
@@ -2079,6 +2316,26 @@
    "Bannu": 3150.0,
    "Quetta": 3140.0,
    "Khuzdar": 3090.0
+  },
+  "2026-12-10": {
+   "n": 3148.04,
+   "Islamabad": 3190.0,
+   "Rawalpindi": 3190.0,
+   "Gujranwala": 3140.0,
+   "Sialkot": 3140.0,
+   "Lahore": 3140.0,
+   "Faisalabad": 3140.0,
+   "Sargodha": 3140.0,
+   "Multan": 3115.0,
+   "Bahawalpur": 3165.0,
+   "Karachi": 3119.52,
+   "Hyderabad": 3190.0,
+   "Sukkur": 3090.0,
+   "Larkana": 3190.0,
+   "Peshawar": 3140.0,
+   "Bannu": 3150.0,
+   "Quetta": 3190.0,
+   "Khuzdar": 3090.0
   }
  },
  "Vegetable Ghee DALDA/HABIB 2.5 kg Tin": {
@@ -2240,6 +2497,26 @@
    "Peshawar": 1605.0,
    "Bannu": 1550.0,
    "Quetta": 1605.0,
+   "Khuzdar": 1580.0
+  },
+  "2026-12-10": {
+   "n": 1612.09,
+   "Islamabad": 1645.0,
+   "Rawalpindi": 1645.0,
+   "Gujranwala": 1620.0,
+   "Sialkot": 1620.0,
+   "Lahore": 1645.0,
+   "Faisalabad": 1620.0,
+   "Sargodha": 1620.0,
+   "Multan": 1620.0,
+   "Bahawalpur": 1620.0,
+   "Karachi": 1609.17,
+   "Hyderabad": 1605.0,
+   "Sukkur": 1580.0,
+   "Larkana": 1580.0,
+   "Peshawar": 1605.0,
+   "Bannu": 1550.0,
+   "Quetta": 1645.0,
    "Khuzdar": 1580.0
   }
  },
@@ -2403,6 +2680,26 @@
    "Bannu": 600.0,
    "Quetta": 630.0,
    "Khuzdar": 630.0
+  },
+  "2026-12-10": {
+   "n": 629.04,
+   "Islamabad": 640.0,
+   "Rawalpindi": 640.0,
+   "Gujranwala": 630.0,
+   "Sialkot": 630.0,
+   "Lahore": 630.0,
+   "Faisalabad": 630.0,
+   "Sargodha": 640.0,
+   "Multan": 640.0,
+   "Bahawalpur": 625.0,
+   "Karachi": 630.14,
+   "Hyderabad": 625.0,
+   "Sukkur": 610.0,
+   "Larkana": 625.0,
+   "Peshawar": 630.0,
+   "Bannu": 600.0,
+   "Quetta": 640.0,
+   "Khuzdar": 630.0
   }
  },
  "Bananas (Kela) Local": {
@@ -2563,6 +2860,26 @@
    "Larkana": 86.18,
    "Peshawar": 139.42,
    "Bannu": 106.27,
+   "Quetta": 87.89,
+   "Khuzdar": 150.0
+  },
+  "2026-12-10": {
+   "n": 127.76,
+   "Islamabad": 224.08,
+   "Rawalpindi": 193.21,
+   "Gujranwala": 130.0,
+   "Sialkot": 114.47,
+   "Lahore": 153.82,
+   "Faisalabad": 109.14,
+   "Sargodha": 120.0,
+   "Multan": 165.01,
+   "Bahawalpur": 121.64,
+   "Karachi": 113.05,
+   "Hyderabad": 106.18,
+   "Sukkur": 100.0,
+   "Larkana": 86.18,
+   "Peshawar": 139.42,
+   "Bannu": 130.0,
    "Quetta": 87.89,
    "Khuzdar": 150.0
   }
@@ -2727,6 +3044,26 @@
    "Bannu": 256.62,
    "Quetta": 299.93,
    "Khuzdar": 282.81
+  },
+  "2026-12-10": {
+   "n": 267.35,
+   "Islamabad": 313.78,
+   "Rawalpindi": 309.89,
+   "Gujranwala": 226.65,
+   "Sialkot": 260.0,
+   "Lahore": 245.19,
+   "Faisalabad": 249.1,
+   "Sargodha": 253.29,
+   "Multan": 295.51,
+   "Bahawalpur": 223.28,
+   "Karachi": 278.78,
+   "Hyderabad": 249.05,
+   "Sukkur": 260.0,
+   "Larkana": 280.0,
+   "Peshawar": 264.19,
+   "Bannu": 256.62,
+   "Quetta": 309.93,
+   "Khuzdar": 293.18
   }
  },
  "Pulse Moong (Washed)": {
@@ -2889,6 +3226,26 @@
    "Bannu": 300.0,
    "Quetta": 419.95,
    "Khuzdar": 393.22
+  },
+  "2026-12-10": {
+   "n": 349.25,
+   "Islamabad": 396.27,
+   "Rawalpindi": 359.58,
+   "Gujranwala": 280.0,
+   "Sialkot": 350.0,
+   "Lahore": 308.97,
+   "Faisalabad": 346.54,
+   "Sargodha": 340.0,
+   "Multan": 391.01,
+   "Bahawalpur": 269.88,
+   "Karachi": 357.02,
+   "Hyderabad": 308.18,
+   "Sukkur": 400.0,
+   "Larkana": 426.24,
+   "Peshawar": 335.32,
+   "Bannu": 300.0,
+   "Quetta": 429.95,
+   "Khuzdar": 393.22
   }
  },
  "Pulse Mash (Washed)": {
@@ -3046,6 +3403,26 @@
    "Karachi": 468.74,
    "Hyderabad": 440.81,
    "Sukkur": 420.0,
+   "Larkana": 480.0,
+   "Peshawar": 486.44,
+   "Bannu": 460.0,
+   "Quetta": 519.96,
+   "Khuzdar": 486.58
+  },
+  "2026-12-10": {
+   "n": 476.37,
+   "Islamabad": 514.68,
+   "Rawalpindi": 499.23,
+   "Gujranwala": 470.0,
+   "Sialkot": 480.0,
+   "Lahore": 505.18,
+   "Faisalabad": 459.71,
+   "Sargodha": 480.0,
+   "Multan": 508.79,
+   "Bahawalpur": 413.31,
+   "Karachi": 468.74,
+   "Hyderabad": 439.96,
+   "Sukkur": 440.0,
    "Larkana": 480.0,
    "Peshawar": 486.44,
    "Bannu": 460.0,
@@ -3213,6 +3590,26 @@
    "Bannu": 320.0,
    "Quetta": 329.94,
    "Khuzdar": 306.52
+  },
+  "2026-12-10": {
+   "n": 302.66,
+   "Islamabad": 331.27,
+   "Rawalpindi": 313.28,
+   "Gujranwala": 270.0,
+   "Sialkot": 310.0,
+   "Lahore": 273.25,
+   "Faisalabad": 253.29,
+   "Sargodha": 280.0,
+   "Multan": 323.3,
+   "Bahawalpur": 266.5,
+   "Karachi": 316.77,
+   "Hyderabad": 302.39,
+   "Sukkur": 320.0,
+   "Larkana": 300.0,
+   "Peshawar": 347.6,
+   "Bannu": 320.0,
+   "Quetta": 329.94,
+   "Khuzdar": 306.52
   }
  },
  "Potatoes": {
@@ -3375,6 +3772,26 @@
    "Bannu": 33.02,
    "Quetta": 67.16,
    "Khuzdar": 80.0
+  },
+  "2026-12-10": {
+   "n": 62.49,
+   "Islamabad": 78.23,
+   "Rawalpindi": 75.74,
+   "Gujranwala": 73.19,
+   "Sialkot": 70.0,
+   "Lahore": 72.96,
+   "Faisalabad": 53.13,
+   "Sargodha": 63.5,
+   "Multan": 76.93,
+   "Bahawalpur": 43.8,
+   "Karachi": 75.45,
+   "Hyderabad": 65.39,
+   "Sukkur": 79.37,
+   "Larkana": 47.62,
+   "Peshawar": 51.83,
+   "Bannu": 33.02,
+   "Quetta": 57.1,
+   "Khuzdar": 73.68
   }
  },
  "Onions": {
@@ -3536,6 +3953,26 @@
    "Peshawar": 133.0,
    "Bannu": 100.0,
    "Quetta": 124.63,
+   "Khuzdar": 150.0
+  },
+  "2026-12-10": {
+   "n": 111.44,
+   "Islamabad": 143.42,
+   "Rawalpindi": 136.96,
+   "Gujranwala": 120.0,
+   "Sialkot": 120.0,
+   "Lahore": 128.41,
+   "Faisalabad": 106.56,
+   "Sargodha": 83.2,
+   "Multan": 102.05,
+   "Bahawalpur": 92.83,
+   "Karachi": 109.27,
+   "Hyderabad": 86.36,
+   "Sukkur": 100.0,
+   "Larkana": 96.55,
+   "Peshawar": 131.98,
+   "Bannu": 100.0,
+   "Quetta": 114.6,
    "Khuzdar": 150.0
   }
  },
@@ -3699,6 +4136,26 @@
    "Bannu": 100.0,
    "Quetta": 106.41,
    "Khuzdar": 131.04
+  },
+  "2026-12-10": {
+   "n": 94.33,
+   "Islamabad": 148.6,
+   "Rawalpindi": 141.65,
+   "Gujranwala": 106.56,
+   "Sialkot": 120.0,
+   "Lahore": 116.0,
+   "Faisalabad": 96.55,
+   "Sargodha": 100.0,
+   "Multan": 92.83,
+   "Bahawalpur": 92.83,
+   "Karachi": 83.34,
+   "Hyderabad": 53.95,
+   "Sukkur": 60.0,
+   "Larkana": 63.16,
+   "Peshawar": 110.57,
+   "Bannu": 70.0,
+   "Quetta": 94.51,
+   "Khuzdar": 114.47
   }
  },
  "Sugar Refined": {
@@ -3861,6 +4318,26 @@
    "Bannu": 135.0,
    "Quetta": 139.49,
    "Khuzdar": 141.65
+  },
+  "2026-12-10": {
+   "n": 136.03,
+   "Islamabad": 140.0,
+   "Rawalpindi": 140.0,
+   "Gujranwala": 130.0,
+   "Sialkot": 130.0,
+   "Lahore": 142.12,
+   "Faisalabad": 135.0,
+   "Sargodha": 130.0,
+   "Multan": 140.0,
+   "Bahawalpur": 141.65,
+   "Karachi": 139.64,
+   "Hyderabad": 133.31,
+   "Sukkur": 125.0,
+   "Larkana": 135.0,
+   "Peshawar": 139.8,
+   "Bannu": 135.0,
+   "Quetta": 137.5,
+   "Khuzdar": 140.0
   }
  },
  "Gur (Average Quality)": {
@@ -4019,6 +4496,26 @@
    "Hyderabad": 237.42,
    "Sukkur": 180.0,
    "Larkana": 186.43,
+   "Peshawar": 255.34,
+   "Bannu": 230.0,
+   "Quetta": 254.82,
+   "Khuzdar": 246.62
+  },
+  "2026-12-10": {
+   "n": 224.85,
+   "Islamabad": 267.97,
+   "Rawalpindi": 255.93,
+   "Gujranwala": 220.0,
+   "Sialkot": 200.0,
+   "Lahore": 238.02,
+   "Faisalabad": 223.28,
+   "Sargodha": 200.0,
+   "Multan": 241.04,
+   "Bahawalpur": 169.8,
+   "Karachi": 261.31,
+   "Hyderabad": 234.04,
+   "Sukkur": 180.0,
+   "Larkana": 180.0,
    "Peshawar": 255.34,
    "Bannu": 230.0,
    "Quetta": 254.82,
@@ -4185,6 +4682,26 @@
    "Bannu": 60.0,
    "Quetta": 70.0,
    "Khuzdar": 70.0
+  },
+  "2026-12-10": {
+   "n": 63.58,
+   "Islamabad": 60.0,
+   "Rawalpindi": 60.0,
+   "Gujranwala": 60.0,
+   "Sialkot": 60.0,
+   "Lahore": 60.0,
+   "Faisalabad": 60.0,
+   "Sargodha": 70.0,
+   "Multan": 60.0,
+   "Bahawalpur": 63.16,
+   "Karachi": 67.01,
+   "Hyderabad": 63.16,
+   "Sukkur": 60.0,
+   "Larkana": 70.0,
+   "Peshawar": 60.0,
+   "Bannu": 70.0,
+   "Quetta": 70.0,
+   "Khuzdar": 70.0
   }
  },
  "Chilies Powder NATIONAL 200 gm Packet": {
@@ -4329,6 +4846,26 @@
    "Khuzdar": 320.0
   },
   "2026-12-03": {
+   "n": 372.39,
+   "Islamabad": 380.0,
+   "Rawalpindi": 380.0,
+   "Gujranwala": 380.0,
+   "Sialkot": 380.0,
+   "Lahore": 380.0,
+   "Faisalabad": 380.0,
+   "Sargodha": 380.0,
+   "Multan": 380.0,
+   "Bahawalpur": 380.0,
+   "Karachi": 380.0,
+   "Hyderabad": 380.0,
+   "Sukkur": 380.0,
+   "Larkana": 320.0,
+   "Peshawar": 380.0,
+   "Bannu": 380.0,
+   "Quetta": 380.0,
+   "Khuzdar": 320.0
+  },
+  "2026-12-10": {
    "n": 372.39,
    "Islamabad": 380.0,
    "Rawalpindi": 380.0,
@@ -4509,6 +5046,26 @@
    "Bannu": 450.0,
    "Quetta": 434.89,
    "Khuzdar": 600.0
+  },
+  "2026-12-10": {
+   "n": 434.34,
+   "Islamabad": 555.87,
+   "Rawalpindi": 506.72,
+   "Gujranwala": 532.8,
+   "Sialkot": 327.98,
+   "Lahore": 408.08,
+   "Faisalabad": 365.93,
+   "Sargodha": 500.0,
+   "Multan": 482.74,
+   "Bahawalpur": 337.37,
+   "Karachi": 405.36,
+   "Hyderabad": 342.35,
+   "Sukkur": 400.0,
+   "Larkana": 360.0,
+   "Peshawar": 474.31,
+   "Bannu": 450.0,
+   "Quetta": 454.9,
+   "Khuzdar": 600.0
   }
  },
  "Tea Lipton Yellow Label 190 gm Packet": {
@@ -4653,6 +5210,26 @@
    "Khuzdar": 447.05
   },
   "2026-12-03": {
+   "n": 465.35,
+   "Islamabad": 469.41,
+   "Rawalpindi": 469.41,
+   "Gujranwala": 469.41,
+   "Sialkot": 469.41,
+   "Lahore": 469.41,
+   "Faisalabad": 469.41,
+   "Sargodha": 469.41,
+   "Multan": 469.41,
+   "Bahawalpur": 447.0,
+   "Karachi": 469.42,
+   "Hyderabad": 469.41,
+   "Sukkur": 469.41,
+   "Larkana": 469.41,
+   "Peshawar": 469.41,
+   "Bannu": 447.0,
+   "Quetta": 469.0,
+   "Khuzdar": 447.05
+  },
+  "2026-12-10": {
    "n": 465.35,
    "Islamabad": 469.41,
    "Rawalpindi": 469.41,
@@ -4833,6 +5410,26 @@
    "Bannu": 300.0,
    "Quetta": 384.88,
    "Khuzdar": 343.2
+  },
+  "2026-12-10": {
+   "n": 325.93,
+   "Islamabad": 354.07,
+   "Rawalpindi": 339.27,
+   "Gujranwala": 450.0,
+   "Sialkot": 370.0,
+   "Lahore": 317.94,
+   "Faisalabad": 332.47,
+   "Sargodha": 300.0,
+   "Multan": 325.91,
+   "Bahawalpur": 309.68,
+   "Karachi": 373.12,
+   "Hyderabad": 329.7,
+   "Sukkur": 200.0,
+   "Larkana": 282.31,
+   "Peshawar": 300.0,
+   "Bannu": 300.0,
+   "Quetta": 384.88,
+   "Khuzdar": 343.2
   }
  },
  "Cooked Daal at Average Hotel": {
@@ -4977,6 +5574,26 @@
    "Khuzdar": 193.1
   },
   "2026-12-03": {
+   "n": 179.2,
+   "Islamabad": 241.4,
+   "Rawalpindi": 220.86,
+   "Gujranwala": 160.0,
+   "Sialkot": 226.62,
+   "Lahore": 194.6,
+   "Faisalabad": 193.1,
+   "Sargodha": 150.0,
+   "Multan": 157.72,
+   "Bahawalpur": 173.27,
+   "Karachi": 191.54,
+   "Hyderabad": 177.45,
+   "Sukkur": 160.0,
+   "Larkana": 169.39,
+   "Peshawar": 151.08,
+   "Bannu": 130.0,
+   "Quetta": 194.76,
+   "Khuzdar": 193.1
+  },
+  "2026-12-10": {
    "n": 179.2,
    "Islamabad": 241.4,
    "Rawalpindi": 220.86,
@@ -5157,6 +5774,26 @@
    "Bannu": 56.46,
    "Quetta": 90.0,
    "Khuzdar": 50.0
+  },
+  "2026-12-10": {
+   "n": 67.42,
+   "Islamabad": 74.74,
+   "Rawalpindi": 71.89,
+   "Gujranwala": 70.0,
+   "Sialkot": 60.0,
+   "Lahore": 75.49,
+   "Faisalabad": 66.49,
+   "Sargodha": 66.49,
+   "Multan": 80.0,
+   "Bahawalpur": 50.0,
+   "Karachi": 70.85,
+   "Hyderabad": 74.83,
+   "Sukkur": 70.0,
+   "Larkana": 76.52,
+   "Peshawar": 56.46,
+   "Bannu": 56.46,
+   "Quetta": 90.0,
+   "Khuzdar": 50.0
   }
  },
  "Cigarettes Capstan 20'S Packet": {
@@ -5301,6 +5938,26 @@
    "Khuzdar": 250.0
   },
   "2026-12-03": {
+   "n": 253.27,
+   "Islamabad": 250.0,
+   "Rawalpindi": 250.0,
+   "Gujranwala": 250.0,
+   "Sialkot": 260.0,
+   "Lahore": 270.0,
+   "Faisalabad": 250.0,
+   "Sargodha": 250.0,
+   "Multan": 250.0,
+   "Bahawalpur": 240.0,
+   "Karachi": 254.5,
+   "Hyderabad": 253.29,
+   "Sukkur": 260.0,
+   "Larkana": 240.0,
+   "Peshawar": 270.0,
+   "Bannu": 260.0,
+   "Quetta": 250.0,
+   "Khuzdar": 250.0
+  },
+  "2026-12-10": {
    "n": 253.27,
    "Islamabad": 250.0,
    "Rawalpindi": 250.0,
@@ -5481,6 +6138,26 @@
    "Bannu": 700.0,
    "Quetta": 773.52,
    "Khuzdar": 400.0
+  },
+  "2026-12-10": {
+   "n": 691.45,
+   "Islamabad": 773.97,
+   "Rawalpindi": 775.66,
+   "Gujranwala": 700.0,
+   "Sialkot": 700.0,
+   "Lahore": 850.0,
+   "Faisalabad": 659.85,
+   "Sargodha": 700.0,
+   "Multan": 800.0,
+   "Bahawalpur": 793.28,
+   "Karachi": 758.34,
+   "Hyderabad": 606.59,
+   "Sukkur": 500.0,
+   "Larkana": 646.33,
+   "Peshawar": 800.0,
+   "Bannu": 700.0,
+   "Quetta": 773.52,
+   "Khuzdar": 400.0
   }
  },
  "Shirting (Average Quality)": {
@@ -5625,6 +6302,26 @@
    "Khuzdar": 372.77
   },
   "2026-12-03": {
+   "n": 563.89,
+   "Islamabad": 766.02,
+   "Rawalpindi": 744.02,
+   "Gujranwala": 600.0,
+   "Sialkot": 550.0,
+   "Lahore": 464.01,
+   "Faisalabad": 866.35,
+   "Sargodha": 800.0,
+   "Multan": 520.7,
+   "Bahawalpur": 586.59,
+   "Karachi": 719.31,
+   "Hyderabad": 603.23,
+   "Sukkur": 350.0,
+   "Larkana": 482.74,
+   "Peshawar": 800.0,
+   "Bannu": 476.22,
+   "Quetta": 306.37,
+   "Khuzdar": 372.77
+  },
+  "2026-12-10": {
    "n": 563.89,
    "Islamabad": 766.02,
    "Rawalpindi": 744.02,
@@ -5805,6 +6502,26 @@
    "Bannu": 650.0,
    "Quetta": 773.52,
    "Khuzdar": 400.0
+  },
+  "2026-12-10": {
+   "n": 682.96,
+   "Islamabad": 662.12,
+   "Rawalpindi": 634.78,
+   "Gujranwala": 748.0,
+   "Sialkot": 700.0,
+   "Lahore": 830.51,
+   "Faisalabad": 666.26,
+   "Sargodha": 714.0,
+   "Multan": 793.93,
+   "Bahawalpur": 818.89,
+   "Karachi": 725.33,
+   "Hyderabad": 599.94,
+   "Sukkur": 550.0,
+   "Larkana": 632.89,
+   "Peshawar": 888.64,
+   "Bannu": 650.0,
+   "Quetta": 773.52,
+   "Khuzdar": 400.0
   }
  },
  "Georgette (Average Quality)": {
@@ -5949,6 +6666,26 @@
    "Khuzdar": 282.31
   },
   "2026-12-03": {
+   "n": 324.62,
+   "Islamabad": 478.06,
+   "Rawalpindi": 472.49,
+   "Gujranwala": 250.0,
+   "Sialkot": 300.0,
+   "Lahore": 424.98,
+   "Faisalabad": 350.0,
+   "Sargodha": 400.0,
+   "Multan": 327.54,
+   "Bahawalpur": 300.0,
+   "Karachi": 389.48,
+   "Hyderabad": 319.58,
+   "Sukkur": 206.46,
+   "Larkana": 382.59,
+   "Peshawar": 300.0,
+   "Bannu": 250.0,
+   "Quetta": 239.44,
+   "Khuzdar": 282.31
+  },
+  "2026-12-10": {
    "n": 324.62,
    "Islamabad": 478.06,
    "Rawalpindi": 472.49,
@@ -6129,6 +6866,26 @@
    "Bannu": 2499.0,
    "Quetta": 2499.0,
    "Khuzdar": 2499.0
+  },
+  "2026-12-10": {
+   "n": 2499.0,
+   "Islamabad": 2499.0,
+   "Rawalpindi": 2499.0,
+   "Gujranwala": 2499.0,
+   "Sialkot": 2499.0,
+   "Lahore": 2499.0,
+   "Faisalabad": 2499.0,
+   "Sargodha": 2499.0,
+   "Multan": 2499.0,
+   "Bahawalpur": 2499.0,
+   "Karachi": 2499.0,
+   "Hyderabad": 2499.0,
+   "Sukkur": 2499.0,
+   "Larkana": 2499.0,
+   "Peshawar": 2499.0,
+   "Bannu": 2499.0,
+   "Quetta": 2499.0,
+   "Khuzdar": 2499.0
   }
  },
  "Gents Sponge Chappal Bata": {
@@ -6273,6 +7030,26 @@
    "Khuzdar": 699.0
   },
   "2026-12-03": {
+   "n": 699.0,
+   "Islamabad": 699.0,
+   "Rawalpindi": 699.0,
+   "Gujranwala": 699.0,
+   "Sialkot": 699.0,
+   "Lahore": 699.0,
+   "Faisalabad": 699.0,
+   "Sargodha": 699.0,
+   "Multan": 699.0,
+   "Bahawalpur": 699.0,
+   "Karachi": 699.0,
+   "Hyderabad": 699.0,
+   "Sukkur": 699.0,
+   "Larkana": 699.0,
+   "Peshawar": 699.0,
+   "Bannu": 699.0,
+   "Quetta": 699.0,
+   "Khuzdar": 699.0
+  },
+  "2026-12-10": {
    "n": 699.0,
    "Islamabad": 699.0,
    "Rawalpindi": 699.0,
@@ -6453,6 +7230,26 @@
    "Bannu": 1499.0,
    "Quetta": 1499.0,
    "Khuzdar": 1499.0
+  },
+  "2026-12-10": {
+   "n": 1499.0,
+   "Islamabad": 1499.0,
+   "Rawalpindi": 1499.0,
+   "Gujranwala": 1499.0,
+   "Sialkot": 1499.0,
+   "Lahore": 1499.0,
+   "Faisalabad": 1499.0,
+   "Sargodha": 1499.0,
+   "Multan": 1499.0,
+   "Bahawalpur": 1499.0,
+   "Karachi": 1499.0,
+   "Hyderabad": 1499.0,
+   "Sukkur": 1499.0,
+   "Larkana": 1499.0,
+   "Peshawar": 1499.0,
+   "Bannu": 1499.0,
+   "Quetta": 1499.0,
+   "Khuzdar": 1499.0
   }
  },
  "Electricity Charges for Q1*": {
@@ -6597,6 +7394,26 @@
    "Khuzdar": 7.76
   },
   "2026-12-03": {
+   "n": 7.76,
+   "Islamabad": 7.76,
+   "Rawalpindi": 7.76,
+   "Gujranwala": 7.76,
+   "Sialkot": 7.76,
+   "Lahore": 7.76,
+   "Faisalabad": 7.76,
+   "Sargodha": 7.76,
+   "Multan": 7.76,
+   "Bahawalpur": 7.76,
+   "Karachi": 7.76,
+   "Hyderabad": 7.76,
+   "Sukkur": 7.76,
+   "Larkana": 7.76,
+   "Peshawar": 7.76,
+   "Bannu": 7.76,
+   "Quetta": 7.76,
+   "Khuzdar": 7.76
+  },
+  "2026-12-10": {
    "n": 7.76,
    "Islamabad": 7.76,
    "Rawalpindi": 7.76,
@@ -6939,6 +7756,26 @@
    "Bannu": 1132.37,
    "Quetta": 1524.25,
    "Khuzdar": 1232.45
+  },
+  "2026-12-10": {
+   "n": 1579.13,
+   "Islamabad": 2289.99,
+   "Rawalpindi": 1850.24,
+   "Gujranwala": 1932.77,
+   "Sialkot": 1600.0,
+   "Lahore": 1999.45,
+   "Faisalabad": 1864.34,
+   "Sargodha": 1583.16,
+   "Multan": 1808.24,
+   "Bahawalpur": 1632.66,
+   "Karachi": 1395.13,
+   "Hyderabad": 1499.86,
+   "Sukkur": 1200.0,
+   "Larkana": 1383.13,
+   "Peshawar": 1329.77,
+   "Bannu": 1132.37,
+   "Quetta": 1524.25,
+   "Khuzdar": 1297.43
   }
  },
  "Energy Saver Philips 14 Watt": {
@@ -7083,6 +7920,26 @@
    "Khuzdar": 580.0
   },
   "2026-12-03": {
+   "n": 402.11,
+   "Islamabad": 276.63,
+   "Rawalpindi": 260.4,
+   "Gujranwala": 550.0,
+   "Sialkot": 575.0,
+   "Lahore": 550.0,
+   "Faisalabad": 400.0,
+   "Sargodha": 550.0,
+   "Multan": 575.0,
+   "Bahawalpur": 272.7,
+   "Karachi": 350.0,
+   "Hyderabad": 450.0,
+   "Sukkur": 350.0,
+   "Larkana": 370.0,
+   "Peshawar": 350.0,
+   "Bannu": 300.0,
+   "Quetta": 350.0,
+   "Khuzdar": 580.0
+  },
+  "2026-12-10": {
    "n": 402.11,
    "Islamabad": 276.63,
    "Rawalpindi": 260.4,
@@ -7263,6 +8120,26 @@
    "Bannu": 140.0,
    "Quetta": 154.92,
    "Khuzdar": 137.5
+  },
+  "2026-12-10": {
+   "n": 145.33,
+   "Islamabad": 150.81,
+   "Rawalpindi": 153.26,
+   "Gujranwala": 143.26,
+   "Sialkot": 143.26,
+   "Lahore": 150.0,
+   "Faisalabad": 140.0,
+   "Sargodha": 150.0,
+   "Multan": 140.0,
+   "Bahawalpur": 140.0,
+   "Karachi": 150.0,
+   "Hyderabad": 140.0,
+   "Sukkur": 150.0,
+   "Larkana": 140.98,
+   "Peshawar": 148.31,
+   "Bannu": 140.0,
+   "Quetta": 154.92,
+   "Khuzdar": 137.5
   }
  },
  "Match Box": {
@@ -7419,6 +8296,26 @@
    "Bahawalpur": 7.0,
    "Karachi": 7.0,
    "Hyderabad": 6.65,
+   "Sukkur": 6.0,
+   "Larkana": 7.0,
+   "Peshawar": 7.0,
+   "Bannu": 5.0,
+   "Quetta": 5.97,
+   "Khuzdar": 5.0
+  },
+  "2026-12-10": {
+   "n": 6.64,
+   "Islamabad": 6.0,
+   "Rawalpindi": 6.06,
+   "Gujranwala": 7.0,
+   "Sialkot": 6.0,
+   "Lahore": 6.95,
+   "Faisalabad": 7.0,
+   "Sargodha": 6.0,
+   "Multan": 9.61,
+   "Bahawalpur": 7.0,
+   "Karachi": 9.07,
+   "Hyderabad": 7.88,
    "Sukkur": 6.0,
    "Larkana": 7.0,
    "Peshawar": 7.0,
@@ -7587,6 +8484,26 @@
    "Bannu": 316.6,
    "Quetta": 313.38,
    "Khuzdar": 313.4
+  },
+  "2026-12-10": {
+   "n": 317.1,
+   "Islamabad": 316.46,
+   "Rawalpindi": 316.35,
+   "Gujranwala": 317.2,
+   "Sialkot": 318.0,
+   "Lahore": 315.0,
+   "Faisalabad": 316.35,
+   "Sargodha": 318.29,
+   "Multan": 316.68,
+   "Bahawalpur": 318.4,
+   "Karachi": 316.35,
+   "Hyderabad": 318.71,
+   "Sukkur": 316.54,
+   "Larkana": 317.65,
+   "Peshawar": 316.3,
+   "Bannu": 319.6,
+   "Quetta": 316.35,
+   "Khuzdar": 316.43
   }
  },
  "Hi-Speed Diesel": {
@@ -7749,6 +8666,26 @@
    "Bannu": 345.0,
    "Quetta": 341.38,
    "Khuzdar": 342.73
+  },
+  "2026-12-10": {
+   "n": 337.2,
+   "Islamabad": 336.46,
+   "Rawalpindi": 336.35,
+   "Gujranwala": 337.2,
+   "Sialkot": 338.0,
+   "Lahore": 335.0,
+   "Faisalabad": 336.35,
+   "Sargodha": 338.29,
+   "Multan": 336.66,
+   "Bahawalpur": 338.53,
+   "Karachi": 336.35,
+   "Hyderabad": 338.69,
+   "Sukkur": 336.54,
+   "Larkana": 337.65,
+   "Peshawar": 336.3,
+   "Bannu": 340.0,
+   "Quetta": 336.35,
+   "Khuzdar": 337.73
   }
  },
  "LPG 11.67 kg Cylinder": {
@@ -7911,6 +8848,26 @@
    "Bannu": 5100.0,
    "Quetta": 5716.25,
    "Khuzdar": 4668.0
+  },
+  "2026-12-10": {
+   "n": 5619.54,
+   "Islamabad": 6293.68,
+   "Rawalpindi": 6202.94,
+   "Gujranwala": 5835.0,
+   "Sialkot": 5756.28,
+   "Lahore": 5556.85,
+   "Faisalabad": 5600.0,
+   "Sargodha": 5600.0,
+   "Multan": 5677.26,
+   "Bahawalpur": 5533.13,
+   "Karachi": 5197.86,
+   "Hyderabad": 5542.94,
+   "Sukkur": 5370.0,
+   "Larkana": 5616.62,
+   "Peshawar": 5682.9,
+   "Bannu": 5500.0,
+   "Quetta": 5816.26,
+   "Khuzdar": 4901.4
   }
  },
  "Telephone Call Charges": {
@@ -8055,6 +9012,26 @@
    "Khuzdar": 1.79
   },
   "2026-12-03": {
+   "n": 1.79,
+   "Islamabad": 1.79,
+   "Rawalpindi": 1.79,
+   "Gujranwala": 1.79,
+   "Sialkot": 1.79,
+   "Lahore": 1.79,
+   "Faisalabad": 1.79,
+   "Sargodha": 1.79,
+   "Multan": 1.79,
+   "Bahawalpur": 1.79,
+   "Karachi": 1.79,
+   "Hyderabad": 1.79,
+   "Sukkur": 1.79,
+   "Larkana": 1.79,
+   "Peshawar": 1.79,
+   "Bannu": 1.79,
+   "Quetta": 1.79,
+   "Khuzdar": 1.79
+  },
+  "2026-12-10": {
    "n": 1.79,
    "Islamabad": 1.79,
    "Rawalpindi": 1.79,
@@ -8235,6 +9212,48 @@
    "Bannu": 136.02,
    "Quetta": 136.02,
    "Khuzdar": 136.02
+  },
+  "2026-12-10": {
+   "n": 133.27,
+   "Islamabad": 136.02,
+   "Rawalpindi": 136.02,
+   "Gujranwala": 136.02,
+   "Sialkot": 136.02,
+   "Lahore": 136.02,
+   "Faisalabad": 136.02,
+   "Sargodha": 136.02,
+   "Multan": 136.02,
+   "Bahawalpur": 116.17,
+   "Karachi": 136.0,
+   "Hyderabad": 136.02,
+   "Sukkur": 136.0,
+   "Larkana": 118.6,
+   "Peshawar": 129.08,
+   "Bannu": 136.02,
+   "Quetta": 136.02,
+   "Khuzdar": 136.02
+  }
+ },
+ "Gas Charges upto 3.3719 MMBTU": {
+  "2026-12-10": {
+   "n": 2566.5,
+   "Islamabad": 2566.5,
+   "Rawalpindi": 2566.5,
+   "Gujranwala": 2566.5,
+   "Sialkot": 2566.5,
+   "Lahore": 2566.5,
+   "Faisalabad": 2566.5,
+   "Sargodha": 2566.5,
+   "Multan": 2566.5,
+   "Bahawalpur": 2566.5,
+   "Karachi": 2566.5,
+   "Hyderabad": 2566.5,
+   "Sukkur": 2566.5,
+   "Larkana": 2566.5,
+   "Peshawar": 2566.5,
+   "Bannu": 2566.5,
+   "Quetta": 2566.5,
+   "Khuzdar": 2566.5
   }
  }
 }

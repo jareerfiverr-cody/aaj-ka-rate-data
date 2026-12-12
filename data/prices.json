@@ -1,8 +1,8 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-11T13:37+05:00",
- "spi_week": "2026-12-03",
+ "generated_at": "2026-12-12T11:11+05:00",
+ "spi_week": "2026-12-10",
  "cities": [
   "Bahawalpur",
   "Bannu",
@@ -37,33 +37,33 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "20 Kg",
-    "national": 3271.33,
-    "prev_week": 3277.56,
-    "last_year": 2140.73,
-    "chg_week_pct": -0.19,
-    "chg_year_pct": 52.81,
+    "national": 3314.63,
+    "prev_week": 3271.33,
+    "last_year": 2202.31,
+    "chg_week_pct": 1.32,
+    "chg_year_pct": 50.51,
     "cities": {
      "Islamabad": {
-      "min": 3560.0,
-      "avg": 3603.2,
+      "min": 3573.33,
+      "avg": 3634.3,
       "max": 3666.67
      },
      "Rawalpindi": {
       "min": 2550.0,
-      "avg": 3264.08,
+      "avg": 3284.45,
       "max": 3666.67
      },
      "Gujranwala": {
       "min": 2550.0,
-      "avg": 3089.11,
-      "max": 3400.0
+      "avg": 3169.15,
+      "max": 3533.0
      },
      "Sialkot": {
       "min": 2550.0,
-      "avg": 3169.15,
-      "max": 3533.0
+      "avg": 3209.09,
+      "max": 3600.0
      },
      "Lahore": {
       "min": 2550.0,
@@ -72,13 +72,13 @@
      },
      "Faisalabad": {
       "min": 2550.0,
-      "avg": 3119.32,
-      "max": 3450.0
+      "avg": 3125.34,
+      "max": 3460.0
      },
      "Sargodha": {
       "min": 2550.0,
-      "avg": 2824.95,
-      "max": 3467.0
+      "avg": 2842.77,
+      "max": 3533.0
      },
      "Multan": {
       "min": 2550.0,
@@ -86,9 +86,9 @@
       "max": 3266.66
      },
      "Bahawalpur": {
-      "min": 3380.0,
-      "avg": 3380.0,
-      "max": 3380.0
+      "min": 3460.0,
+      "avg": 3473.28,
+      "max": 3500.0
      },
      "Karachi": {
       "min": 3300.0,
@@ -96,14 +96,14 @@
       "max": 3600.0
      },
      "Hyderabad": {
-      "min": 3660.0,
-      "avg": 3729.75,
-      "max": 3800.0
+      "min": 3800.0,
+      "avg": 3819.82,
+      "max": 3900.0
      },
      "Sukkur": {
-      "min": 3340.0,
-      "avg": 3340.0,
-      "max": 3340.0
+      "min": 3400.0,
+      "avg": 3400.0,
+      "max": 3400.0
      },
      "Larkana": {
       "min": 3480.0,
@@ -112,13 +112,13 @@
      },
      "Peshawar": {
       "min": 2520.0,
-      "avg": 3371.3,
-      "max": 3750.0
+      "avg": 3508.85,
+      "max": 3900.0
      },
      "Bannu": {
-      "min": 3600.0,
-      "avg": 3633.26,
-      "max": 3650.0
+      "min": 3800.0,
+      "avg": 3833.05,
+      "max": 3900.0
      },
      "Quetta": {
       "min": 3550.0,
@@ -300,6 +300,27 @@
      "Bannu": 3633.26,
      "Quetta": 3564.99,
      "Khuzdar": 3265.32
+    },
+    {
+     "date": "2026-12-10",
+     "n": 3314.63,
+     "Islamabad": 3634.3,
+     "Rawalpindi": 3284.45,
+     "Gujranwala": 3169.15,
+     "Sialkot": 3209.09,
+     "Lahore": 2830.03,
+     "Faisalabad": 3125.34,
+     "Sargodha": 2842.77,
+     "Multan": 2730.7,
+     "Bahawalpur": 3473.28,
+     "Karachi": 3422.15,
+     "Hyderabad": 3819.82,
+     "Sukkur": 3400.0,
+     "Larkana": 3493.32,
+     "Peshawar": 3508.85,
+     "Bannu": 3833.05,
+     "Quetta": 3564.99,
+     "Khuzdar": 3265.32
     }
    ],
    "stores": [
@@ -395,13 +416,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 217.64,
-    "prev_week": 218.24,
+    "national": 216.13,
+    "prev_week": 217.64,
     "last_year": 214.81,
-    "chg_week_pct": -0.27,
-    "chg_year_pct": 1.32,
+    "chg_week_pct": -0.69,
+    "chg_year_pct": 0.61,
     "cities": {
      "Islamabad": {
       "min": 260.0,
@@ -414,9 +435,9 @@
       "max": 290.0
      },
      "Gujranwala": {
-      "min": 180.0,
-      "avg": 180.0,
-      "max": 180.0
+      "min": 160.0,
+      "avg": 160.0,
+      "max": 160.0
      },
      "Sialkot": {
       "min": 160.0,
@@ -658,6 +679,27 @@
      "Bannu": 160.0,
      "Quetta": 309.93,
      "Khuzdar": 246.62
+    },
+    {
+     "date": "2026-12-10",
+     "n": 216.13,
+     "Islamabad": 274.83,
+     "Rawalpindi": 271.87,
+     "Gujranwala": 160.0,
+     "Sialkot": 160.0,
+     "Lahore": 218.0,
+     "Faisalabad": 233.14,
+     "Sargodha": 160.0,
+     "Multan": 193.1,
+     "Bahawalpur": 210.0,
+     "Karachi": 283.54,
+     "Hyderabad": 213.12,
+     "Sukkur": 200.0,
+     "Larkana": 236.62,
+     "Peshawar": 222.18,
+     "Bannu": 160.0,
+     "Quetta": 309.93,
+     "Khuzdar": 246.62
     }
    ]
   },
@@ -674,7 +716,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
     "national": 154.4,
     "prev_week": 154.4,
@@ -898,6 +940,24 @@
      "Bannu": 166.6,
      "Quetta": 159.87,
      "Khuzdar": 150.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 154.4,
+     "Islamabad": 178.64,
+     "Rawalpindi": 164.27,
+     "Faisalabad": 160.0,
+     "Sargodha": 186.61,
+     "Multan": 140.92,
+     "Bahawalpur": 196.61,
+     "Karachi": 175.45,
+     "Hyderabad": 123.24,
+     "Sukkur": 133.25,
+     "Larkana": 116.57,
+     "Peshawar": 134.35,
+     "Bannu": 166.6,
+     "Quetta": 159.87,
+     "Khuzdar": 150.0
     }
    ]
   },
@@ -913,12 +973,12 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
     "national": 125.47,
-    "prev_week": 124.96,
+    "prev_week": 125.47,
     "last_year": 111.36,
-    "chg_week_pct": 0.41,
+    "chg_week_pct": 0.0,
     "chg_year_pct": 12.67,
     "cities": {
      "Islamabad": {
@@ -1176,6 +1236,27 @@
      "Bannu": 100.0,
      "Quetta": 150.0,
      "Khuzdar": 120.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 125.47,
+     "Islamabad": 130.0,
+     "Rawalpindi": 130.0,
+     "Gujranwala": 130.0,
+     "Sialkot": 130.0,
+     "Lahore": 130.0,
+     "Faisalabad": 130.0,
+     "Sargodha": 100.0,
+     "Multan": 130.0,
+     "Bahawalpur": 113.24,
+     "Karachi": 140.0,
+     "Hyderabad": 140.0,
+     "Sukkur": 134.91,
+     "Larkana": 116.57,
+     "Peshawar": 120.0,
+     "Bannu": 100.0,
+     "Quetta": 150.0,
+     "Khuzdar": 120.0
     }
    ]
   },
@@ -1192,7 +1273,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
     "national": 1285.66,
     "prev_week": 1285.66,
@@ -1455,6 +1536,27 @@
      "Bannu": 1032.28,
      "Quetta": 1274.1,
      "Khuzdar": 1300.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 1285.66,
+     "Islamabad": 1491.13,
+     "Rawalpindi": 1515.94,
+     "Gujranwala": 1200.0,
+     "Sialkot": 1300.0,
+     "Lahore": 1295.92,
+     "Faisalabad": 1432.57,
+     "Sargodha": 1200.0,
+     "Multan": 1299.79,
+     "Bahawalpur": 1116.42,
+     "Karachi": 1470.13,
+     "Hyderabad": 1291.53,
+     "Sukkur": 1200.0,
+     "Larkana": 1265.77,
+     "Peshawar": 1274.41,
+     "Bannu": 1032.28,
+     "Quetta": 1274.1,
+     "Khuzdar": 1300.0
     }
    ]
   },
@@ -1471,7 +1573,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
     "national": 2407.54,
     "prev_week": 2407.54,
@@ -1734,6 +1836,27 @@
      "Bannu": 1800.0,
      "Quetta": 2348.05,
      "Khuzdar": 2395.71
+    },
+    {
+     "date": "2026-12-10",
+     "n": 2407.54,
+     "Islamabad": 2853.49,
+     "Rawalpindi": 2803.07,
+     "Gujranwala": 2600.0,
+     "Sialkot": 2500.0,
+     "Lahore": 2928.23,
+     "Faisalabad": 2464.9,
+     "Sargodha": 2233.21,
+     "Multan": 2555.29,
+     "Bahawalpur": 2266.17,
+     "Karachi": 2585.94,
+     "Hyderabad": 2412.23,
+     "Sukkur": 2000.0,
+     "Larkana": 2131.2,
+     "Peshawar": 2347.75,
+     "Bannu": 1800.0,
+     "Quetta": 2348.05,
+     "Khuzdar": 2395.71
     }
    ],
    "stores": [
@@ -1917,98 +2040,98 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 454.07,
-    "prev_week": 465.73,
-    "last_year": 342.04,
-    "chg_week_pct": -2.5,
-    "chg_year_pct": 32.75,
+    "national": 417.57,
+    "prev_week": 454.07,
+    "last_year": 363.21,
+    "chg_week_pct": -8.04,
+    "chg_year_pct": 14.97,
     "cities": {
      "Islamabad": {
-      "min": 435.0,
-      "avg": 453.06,
-      "max": 480.0
+      "min": 415.0,
+      "avg": 435.32,
+      "max": 470.0
      },
      "Rawalpindi": {
-      "min": 445.0,
-      "avg": 453.3,
-      "max": 460.0
-     },
-     "Gujranwala": {
-      "min": 423.0,
-      "avg": 423.0,
-      "max": 423.0
-     },
-     "Sialkot": {
-      "min": 423.0,
-      "avg": 423.0,
-      "max": 423.0
-     },
-     "Lahore": {
-      "min": 413.0,
-      "avg": 413.0,
-      "max": 413.0
-     },
-     "Faisalabad": {
-      "min": 450.0,
-      "avg": 450.0,
+      "min": 430.0,
+      "avg": 435.97,
       "max": 450.0
      },
+     "Gujranwala": {
+      "min": 393.0,
+      "avg": 393.0,
+      "max": 393.0
+     },
+     "Sialkot": {
+      "min": 393.0,
+      "avg": 393.0,
+      "max": 393.0
+     },
+     "Lahore": {
+      "min": 383.0,
+      "avg": 383.0,
+      "max": 383.0
+     },
+     "Faisalabad": {
+      "min": 410.0,
+      "avg": 410.0,
+      "max": 410.0
+     },
      "Sargodha": {
-      "min": 435.0,
-      "avg": 436.66,
-      "max": 440.0
+      "min": 405.0,
+      "avg": 406.66,
+      "max": 410.0
      },
      "Multan": {
+      "min": 398.0,
+      "avg": 398.0,
+      "max": 398.0
+     },
+     "Bahawalpur": {
+      "min": 370.0,
+      "avg": 376.64,
+      "max": 380.0
+     },
+     "Karachi": {
+      "min": 410.0,
+      "avg": 431.69,
+      "max": 450.0
+     },
+     "Hyderabad": {
+      "min": 400.0,
+      "avg": 403.31,
+      "max": 410.0
+     },
+     "Sukkur": {
+      "min": 420.0,
+      "avg": 420.0,
+      "max": 420.0
+     },
+     "Larkana": {
+      "min": 405.0,
+      "avg": 408.33,
+      "max": 410.0
+     },
+     "Peshawar": {
+      "min": 435.0,
+      "avg": 435.0,
+      "max": 435.0
+     },
+     "Bannu": {
       "min": 425.0,
       "avg": 425.0,
       "max": 425.0
      },
-     "Bahawalpur": {
-      "min": 400.0,
-      "avg": 400.0,
-      "max": 400.0
-     },
-     "Karachi": {
-      "min": 470.0,
-      "avg": 484.17,
-      "max": 500.0
-     },
-     "Hyderabad": {
-      "min": 470.0,
-      "avg": 475.4,
-      "max": 480.0
-     },
-     "Sukkur": {
-      "min": 460.0,
-      "avg": 460.0,
+     "Quetta": {
+      "min": 440.0,
+      "avg": 451.61,
       "max": 460.0
      },
-     "Larkana": {
-      "min": 460.0,
-      "avg": 466.64,
-      "max": 470.0
-     },
-     "Peshawar": {
-      "min": 455.0,
-      "avg": 455.0,
-      "max": 455.0
-     },
-     "Bannu": {
-      "min": 455.0,
-      "avg": 455.0,
-      "max": 455.0
-     },
-     "Quetta": {
-      "min": 490.0,
-      "avg": 501.62,
-      "max": 510.0
-     },
      "Khuzdar": {
-      "min": 570.0,
-      "avg": 570.0,
-      "max": 570.0
+      "min": 510.0,
+      "avg": 510.0,
+      "max": 510.0
      }
     }
    },
@@ -2180,6 +2303,27 @@
      "Bannu": 455.0,
      "Quetta": 501.62,
      "Khuzdar": 570.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 417.57,
+     "Islamabad": 435.32,
+     "Rawalpindi": 435.97,
+     "Gujranwala": 393.0,
+     "Sialkot": 393.0,
+     "Lahore": 383.0,
+     "Faisalabad": 410.0,
+     "Sargodha": 406.66,
+     "Multan": 398.0,
+     "Bahawalpur": 376.64,
+     "Karachi": 431.69,
+     "Hyderabad": 403.31,
+     "Sukkur": 420.0,
+     "Larkana": 408.33,
+     "Peshawar": 435.0,
+     "Bannu": 425.0,
+     "Quetta": 451.61,
+     "Khuzdar": 510.0
     }
    ],
    "stores": [
@@ -2329,7 +2473,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Ltr",
     "national": 221.11,
     "prev_week": 221.11,
@@ -2592,6 +2736,27 @@
      "Bannu": 193.1,
      "Quetta": 220.0,
      "Khuzdar": 226.47
+    },
+    {
+     "date": "2026-12-10",
+     "n": 221.11,
+     "Islamabad": 256.56,
+     "Rawalpindi": 244.34,
+     "Gujranwala": 220.0,
+     "Sialkot": 243.15,
+     "Lahore": 218.02,
+     "Faisalabad": 206.46,
+     "Sargodha": 176.6,
+     "Multan": 209.95,
+     "Bahawalpur": 186.43,
+     "Karachi": 240.0,
+     "Hyderabad": 230.0,
+     "Sukkur": 200.0,
+     "Larkana": 243.29,
+     "Peshawar": 267.58,
+     "Bannu": 193.1,
+     "Quetta": 220.0,
+     "Khuzdar": 226.47
     }
    ]
   },
@@ -2608,13 +2773,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 259.63,
+    "national": 259.84,
     "prev_week": 259.63,
     "last_year": 238.55,
-    "chg_week_pct": 0.0,
-    "chg_year_pct": 8.84,
+    "chg_week_pct": 0.08,
+    "chg_year_pct": 8.92,
     "cities": {
      "Islamabad": {
       "min": 280.0,
@@ -2643,7 +2808,7 @@
      },
      "Faisalabad": {
       "min": 240.0,
-      "avg": 243.29,
+      "avg": 246.62,
       "max": 250.0
      },
      "Sargodha": {
@@ -2871,6 +3036,27 @@
      "Bannu": 213.12,
      "Quetta": 240.0,
      "Khuzdar": 240.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 259.84,
+     "Islamabad": 281.61,
+     "Rawalpindi": 271.7,
+     "Gujranwala": 240.0,
+     "Sialkot": 253.15,
+     "Lahore": 258.99,
+     "Faisalabad": 246.62,
+     "Sargodha": 236.62,
+     "Multan": 255.51,
+     "Bahawalpur": 220.0,
+     "Karachi": 364.06,
+     "Hyderabad": 326.53,
+     "Sukkur": 240.0,
+     "Larkana": 286.51,
+     "Peshawar": 283.18,
+     "Bannu": 213.12,
+     "Quetta": 240.0,
+     "Khuzdar": 240.0
     }
    ]
   },
@@ -2886,13 +3072,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
     "national": 1127.03,
-    "prev_week": 1131.69,
-    "last_year": 1128.41,
-    "chg_week_pct": -0.41,
-    "chg_year_pct": -0.12,
+    "prev_week": 1127.03,
+    "last_year": 1132.84,
+    "chg_week_pct": 0.0,
+    "chg_year_pct": -0.51,
     "cities": {
      "Islamabad": {
       "min": 1100.0,
@@ -3149,6 +3335,27 @@
      "Bannu": 1100.0,
      "Quetta": 1177.5,
      "Khuzdar": 1170.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 1127.03,
+     "Islamabad": 1100.0,
+     "Rawalpindi": 1100.0,
+     "Gujranwala": 1100.0,
+     "Sialkot": 1100.0,
+     "Lahore": 1100.0,
+     "Faisalabad": 1100.0,
+     "Sargodha": 1153.32,
+     "Multan": 1144.0,
+     "Bahawalpur": 1130.0,
+     "Karachi": 1145.7,
+     "Hyderabad": 1196.66,
+     "Sukkur": 1150.0,
+     "Larkana": 1100.0,
+     "Peshawar": 1100.0,
+     "Bannu": 1100.0,
+     "Quetta": 1177.5,
+     "Khuzdar": 1170.0
     }
    ]
   },
@@ -3166,28 +3373,28 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Dozen",
-    "national": 329.33,
-    "prev_week": 309.96,
-    "last_year": 354.22,
-    "chg_week_pct": 6.25,
-    "chg_year_pct": -7.03,
+    "national": 345.06,
+    "prev_week": 329.33,
+    "last_year": 357.51,
+    "chg_week_pct": 4.78,
+    "chg_year_pct": -3.48,
     "cities": {
      "Islamabad": {
-      "min": 325.0,
-      "avg": 327.07,
-      "max": 330.0
+      "min": 340.0,
+      "avg": 341.65,
+      "max": 350.0
      },
      "Rawalpindi": {
-      "min": 321.0,
-      "avg": 326.72,
-      "max": 330.0
+      "min": 340.0,
+      "avg": 340.66,
+      "max": 350.0
      },
      "Gujranwala": {
-      "min": 330.0,
-      "avg": 330.0,
-      "max": 330.0
+      "min": 350.0,
+      "avg": 350.0,
+      "max": 350.0
      },
      "Sialkot": {
       "min": 340.0,
@@ -3195,69 +3402,69 @@
       "max": 340.0
      },
      "Lahore": {
-      "min": 320.0,
-      "avg": 320.0,
-      "max": 320.0
+      "min": 334.0,
+      "avg": 334.0,
+      "max": 334.0
      },
      "Faisalabad": {
-      "min": 320.0,
-      "avg": 320.0,
-      "max": 320.0
+      "min": 334.0,
+      "avg": 334.0,
+      "max": 334.0
      },
      "Sargodha": {
-      "min": 320.0,
-      "avg": 320.0,
-      "max": 320.0
+      "min": 334.0,
+      "avg": 334.0,
+      "max": 334.0
      },
      "Multan": {
-      "min": 315.0,
-      "avg": 319.97,
-      "max": 330.0
-     },
-     "Bahawalpur": {
-      "min": 313.0,
-      "avg": 314.33,
-      "max": 315.0
-     },
-     "Karachi": {
-      "min": 325.0,
-      "avg": 330.72,
-      "max": 340.0
-     },
-     "Hyderabad": {
       "min": 340.0,
-      "avg": 344.13,
+      "avg": 344.41,
       "max": 350.0
      },
-     "Sukkur": {
-      "min": 320.0,
-      "avg": 329.85,
+     "Bahawalpur": {
+      "min": 330.0,
+      "avg": 330.0,
+      "max": 330.0
+     },
+     "Karachi": {
+      "min": 340.0,
+      "avg": 341.8,
+      "max": 350.0
+     },
+     "Hyderabad": {
+      "min": 330.0,
+      "avg": 336.63,
       "max": 340.0
      },
+     "Sukkur": {
+      "min": 350.0,
+      "avg": 350.0,
+      "max": 350.0
+     },
      "Larkana": {
-      "min": 320.0,
-      "avg": 333.2,
-      "max": 340.0
+      "min": 360.0,
+      "avg": 360.0,
+      "max": 360.0
      },
      "Peshawar": {
       "min": 340.0,
-      "avg": 354.38,
+      "avg": 356.6,
       "max": 360.0
      },
      "Bannu": {
-      "min": 300.0,
-      "avg": 313.19,
-      "max": 320.0
+      "min": 350.0,
+      "avg": 350.0,
+      "max": 350.0
      },
      "Quetta": {
-      "min": 320.0,
-      "avg": 334.86,
-      "max": 350.0
+      "min": 350.0,
+      "avg": 364.87,
+      "max": 380.0
      },
      "Khuzdar": {
-      "min": 340.0,
-      "avg": 343.3,
-      "max": 350.0
+      "min": 360.0,
+      "avg": 360.0,
+      "max": 360.0
      }
     }
    },
@@ -3429,6 +3636,27 @@
      "Bannu": 313.19,
      "Quetta": 334.86,
      "Khuzdar": 343.3
+    },
+    {
+     "date": "2026-12-10",
+     "n": 345.06,
+     "Islamabad": 341.65,
+     "Rawalpindi": 340.66,
+     "Gujranwala": 350.0,
+     "Sialkot": 340.0,
+     "Lahore": 334.0,
+     "Faisalabad": 334.0,
+     "Sargodha": 334.0,
+     "Multan": 344.41,
+     "Bahawalpur": 330.0,
+     "Karachi": 341.8,
+     "Hyderabad": 336.63,
+     "Sukkur": 350.0,
+     "Larkana": 360.0,
+     "Peshawar": 356.6,
+     "Bannu": 350.0,
+     "Quetta": 364.87,
+     "Khuzdar": 360.0
     }
    ],
    "stores": [
@@ -3457,13 +3685,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 572.41,
+    "national": 572.55,
     "prev_week": 572.41,
     "last_year": 539.95,
-    "chg_week_pct": 0.0,
-    "chg_year_pct": 6.01,
+    "chg_week_pct": 0.02,
+    "chg_year_pct": 6.04,
     "cities": {
      "Islamabad": {
       "min": 660.0,
@@ -3512,7 +3740,7 @@
      },
      "Karachi": {
       "min": 520.0,
-      "avg": 577.25,
+      "avg": 579.69,
       "max": 660.0
      },
      "Hyderabad": {
@@ -3720,6 +3948,27 @@
      "Bannu": 500.0,
      "Quetta": 604.9,
      "Khuzdar": 600.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 572.55,
+     "Islamabad": 686.46,
+     "Rawalpindi": 678.6,
+     "Gujranwala": 543.31,
+     "Sialkot": 550.0,
+     "Lahore": 585.2,
+     "Faisalabad": 580.0,
+     "Sargodha": 500.0,
+     "Multan": 576.65,
+     "Bahawalpur": 570.0,
+     "Karachi": 579.69,
+     "Hyderabad": 508.24,
+     "Sukkur": 480.0,
+     "Larkana": 600.0,
+     "Peshawar": 638.65,
+     "Bannu": 500.0,
+     "Quetta": 604.9,
+     "Khuzdar": 600.0
     }
    ]
   },
@@ -3736,23 +3985,23 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
-    "national": 3131.41,
-    "prev_week": 3111.04,
-    "last_year": 2996.25,
-    "chg_week_pct": 0.65,
-    "chg_year_pct": 4.51,
+    "national": 3148.04,
+    "prev_week": 3131.41,
+    "last_year": 3017.85,
+    "chg_week_pct": 0.53,
+    "chg_year_pct": 4.31,
     "cities": {
      "Islamabad": {
-      "min": 3140.0,
-      "avg": 3140.0,
-      "max": 3140.0
+      "min": 3190.0,
+      "avg": 3190.0,
+      "max": 3190.0
      },
      "Rawalpindi": {
-      "min": 3140.0,
-      "avg": 3140.0,
-      "max": 3140.0
+      "min": 3190.0,
+      "avg": 3190.0,
+      "max": 3190.0
      },
      "Gujranwala": {
       "min": 3140.0,
@@ -3791,13 +4040,13 @@
      },
      "Karachi": {
       "min": 3115.0,
-      "avg": 3115.0,
-      "max": 3115.0
+      "avg": 3119.52,
+      "max": 3165.0
      },
      "Hyderabad": {
-      "min": 3140.0,
-      "avg": 3140.0,
-      "max": 3140.0
+      "min": 3190.0,
+      "avg": 3190.0,
+      "max": 3190.0
      },
      "Sukkur": {
       "min": 3090.0,
@@ -3805,9 +4054,9 @@
       "max": 3090.0
      },
      "Larkana": {
-      "min": 3110.0,
-      "avg": 3110.0,
-      "max": 3110.0
+      "min": 3190.0,
+      "avg": 3190.0,
+      "max": 3190.0
      },
      "Peshawar": {
       "min": 3140.0,
@@ -3820,9 +4069,9 @@
       "max": 3150.0
      },
      "Quetta": {
-      "min": 3140.0,
-      "avg": 3140.0,
-      "max": 3140.0
+      "min": 3190.0,
+      "avg": 3190.0,
+      "max": 3190.0
      },
      "Khuzdar": {
       "min": 3090.0,
@@ -3999,6 +4248,27 @@
      "Bannu": 3150.0,
      "Quetta": 3140.0,
      "Khuzdar": 3090.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 3148.04,
+     "Islamabad": 3190.0,
+     "Rawalpindi": 3190.0,
+     "Gujranwala": 3140.0,
+     "Sialkot": 3140.0,
+     "Lahore": 3140.0,
+     "Faisalabad": 3140.0,
+     "Sargodha": 3140.0,
+     "Multan": 3115.0,
+     "Bahawalpur": 3165.0,
+     "Karachi": 3119.52,
+     "Hyderabad": 3190.0,
+     "Sukkur": 3090.0,
+     "Larkana": 3190.0,
+     "Peshawar": 3140.0,
+     "Bannu": 3150.0,
+     "Quetta": 3190.0,
+     "Khuzdar": 3090.0
     }
    ],
    "stores": [
@@ -4060,23 +4330,23 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
-    "national": 1602.98,
-    "prev_week": 1597.39,
-    "last_year": 1513.03,
-    "chg_week_pct": 0.35,
-    "chg_year_pct": 5.95,
+    "national": 1612.09,
+    "prev_week": 1602.98,
+    "last_year": 1523.63,
+    "chg_week_pct": 0.57,
+    "chg_year_pct": 5.81,
     "cities": {
      "Islamabad": {
-      "min": 1620.0,
-      "avg": 1620.0,
-      "max": 1620.0
+      "min": 1645.0,
+      "avg": 1645.0,
+      "max": 1645.0
      },
      "Rawalpindi": {
-      "min": 1620.0,
-      "avg": 1620.0,
-      "max": 1620.0
+      "min": 1645.0,
+      "avg": 1645.0,
+      "max": 1645.0
      },
      "Gujranwala": {
       "min": 1620.0,
@@ -4084,14 +4354,14 @@
       "max": 1620.0
      },
      "Sialkot": {
-      "min": 1599.16,
-      "avg": 1599.16,
-      "max": 1599.16
+      "min": 1620.0,
+      "avg": 1620.0,
+      "max": 1620.0
      },
      "Lahore": {
-      "min": 1605.0,
-      "avg": 1605.0,
-      "max": 1605.0
+      "min": 1645.0,
+      "avg": 1645.0,
+      "max": 1645.0
      },
      "Faisalabad": {
       "min": 1620.0,
@@ -4115,8 +4385,8 @@
      },
      "Karachi": {
       "min": 1580.0,
-      "avg": 1603.47,
-      "max": 1605.0
+      "avg": 1609.17,
+      "max": 1645.0
      },
      "Hyderabad": {
       "min": 1605.0,
@@ -4144,9 +4414,9 @@
       "max": 1550.0
      },
      "Quetta": {
-      "min": 1605.0,
-      "avg": 1605.0,
-      "max": 1605.0
+      "min": 1645.0,
+      "avg": 1645.0,
+      "max": 1645.0
      },
      "Khuzdar": {
       "min": 1580.0,
@@ -4323,6 +4593,27 @@
      "Bannu": 1550.0,
      "Quetta": 1605.0,
      "Khuzdar": 1580.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 1612.09,
+     "Islamabad": 1645.0,
+     "Rawalpindi": 1645.0,
+     "Gujranwala": 1620.0,
+     "Sialkot": 1620.0,
+     "Lahore": 1645.0,
+     "Faisalabad": 1620.0,
+     "Sargodha": 1620.0,
+     "Multan": 1620.0,
+     "Bahawalpur": 1620.0,
+     "Karachi": 1609.17,
+     "Hyderabad": 1605.0,
+     "Sukkur": 1580.0,
+     "Larkana": 1580.0,
+     "Peshawar": 1605.0,
+     "Bannu": 1550.0,
+     "Quetta": 1645.0,
+     "Khuzdar": 1580.0
     }
    ],
    "stores": [
@@ -4362,23 +4653,23 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
-    "national": 625.77,
-    "prev_week": 625.18,
-    "last_year": 588.12,
-    "chg_week_pct": 0.09,
-    "chg_year_pct": 6.4,
+    "national": 629.04,
+    "prev_week": 625.77,
+    "last_year": 588.66,
+    "chg_week_pct": 0.52,
+    "chg_year_pct": 6.86,
     "cities": {
      "Islamabad": {
-      "min": 630.0,
-      "avg": 630.0,
-      "max": 630.0
+      "min": 640.0,
+      "avg": 640.0,
+      "max": 640.0
      },
      "Rawalpindi": {
-      "min": 630.0,
-      "avg": 630.0,
-      "max": 630.0
+      "min": 640.0,
+      "avg": 640.0,
+      "max": 640.0
      },
      "Gujranwala": {
       "min": 630.0,
@@ -4386,9 +4677,9 @@
       "max": 630.0
      },
      "Sialkot": {
-      "min": 625.0,
-      "avg": 625.0,
-      "max": 625.0
+      "min": 630.0,
+      "avg": 630.0,
+      "max": 630.0
      },
      "Lahore": {
       "min": 630.0,
@@ -4401,14 +4692,14 @@
       "max": 630.0
      },
      "Sargodha": {
-      "min": 630.0,
-      "avg": 630.0,
-      "max": 630.0
+      "min": 640.0,
+      "avg": 640.0,
+      "max": 640.0
      },
      "Multan": {
-      "min": 630.0,
-      "avg": 630.0,
-      "max": 630.0
+      "min": 640.0,
+      "avg": 640.0,
+      "max": 640.0
      },
      "Bahawalpur": {
       "min": 625.0,
@@ -4417,8 +4708,8 @@
      },
      "Karachi": {
       "min": 625.0,
-      "avg": 628.94,
-      "max": 630.0
+      "avg": 630.14,
+      "max": 640.0
      },
      "Hyderabad": {
       "min": 625.0,
@@ -4446,9 +4737,9 @@
       "max": 600.0
      },
      "Quetta": {
-      "min": 630.0,
-      "avg": 630.0,
-      "max": 630.0
+      "min": 640.0,
+      "avg": 640.0,
+      "max": 640.0
      },
      "Khuzdar": {
       "min": 630.0,
@@ -4625,6 +4916,27 @@
      "Bannu": 600.0,
      "Quetta": 630.0,
      "Khuzdar": 630.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 629.04,
+     "Islamabad": 640.0,
+     "Rawalpindi": 640.0,
+     "Gujranwala": 630.0,
+     "Sialkot": 630.0,
+     "Lahore": 630.0,
+     "Faisalabad": 630.0,
+     "Sargodha": 640.0,
+     "Multan": 640.0,
+     "Bahawalpur": 625.0,
+     "Karachi": 630.14,
+     "Hyderabad": 625.0,
+     "Sukkur": 610.0,
+     "Larkana": 625.0,
+     "Peshawar": 630.0,
+     "Bannu": 600.0,
+     "Quetta": 640.0,
+     "Khuzdar": 630.0
     }
    ],
    "stores": [
@@ -4664,13 +4976,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Dozen",
-    "national": 126.07,
-    "prev_week": 126.82,
-    "last_year": 131.27,
-    "chg_week_pct": -0.59,
-    "chg_year_pct": -3.96,
+    "national": 127.76,
+    "prev_week": 126.07,
+    "last_year": 129.94,
+    "chg_week_pct": 1.34,
+    "chg_year_pct": -1.68,
     "cities": {
      "Islamabad": {
       "min": 200.0,
@@ -4719,12 +5031,12 @@
      },
      "Karachi": {
       "min": 80.0,
-      "avg": 113.82,
+      "avg": 113.05,
       "max": 150.0
      },
      "Hyderabad": {
       "min": 90.0,
-      "avg": 102.84,
+      "avg": 106.18,
       "max": 120.0
      },
      "Sukkur": {
@@ -4743,9 +5055,9 @@
       "max": 150.0
      },
      "Bannu": {
-      "min": 100.0,
-      "avg": 106.27,
-      "max": 120.0
+      "min": 130.0,
+      "avg": 130.0,
+      "max": 130.0
      },
      "Quetta": {
       "min": 80.0,
@@ -4927,6 +5239,27 @@
      "Bannu": 106.27,
      "Quetta": 87.89,
      "Khuzdar": 150.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 127.76,
+     "Islamabad": 224.08,
+     "Rawalpindi": 193.21,
+     "Gujranwala": 130.0,
+     "Sialkot": 114.47,
+     "Lahore": 153.82,
+     "Faisalabad": 109.14,
+     "Sargodha": 120.0,
+     "Multan": 165.01,
+     "Bahawalpur": 121.64,
+     "Karachi": 113.05,
+     "Hyderabad": 106.18,
+     "Sukkur": 100.0,
+     "Larkana": 86.18,
+     "Peshawar": 139.42,
+     "Bannu": 130.0,
+     "Quetta": 87.89,
+     "Khuzdar": 150.0
     }
    ],
    "stores": [
@@ -5033,12 +5366,12 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 267.62,
-    "prev_week": 268.42,
-    "last_year": 285.67,
-    "chg_week_pct": -0.3,
+    "national": 267.35,
+    "prev_week": 267.62,
+    "last_year": 285.38,
+    "chg_week_pct": -0.1,
     "chg_year_pct": -6.32,
     "cities": {
      "Islamabad": {
@@ -5082,9 +5415,9 @@
       "max": 300.0
      },
      "Bahawalpur": {
-      "min": 240.0,
-      "avg": 243.29,
-      "max": 250.0
+      "min": 220.0,
+      "avg": 223.28,
+      "max": 230.0
      },
      "Karachi": {
       "min": 260.0,
@@ -5117,13 +5450,13 @@
       "max": 260.0
      },
      "Quetta": {
-      "min": 290.0,
-      "avg": 299.93,
-      "max": 310.0
+      "min": 300.0,
+      "avg": 309.93,
+      "max": 320.0
      },
      "Khuzdar": {
-      "min": 260.0,
-      "avg": 282.81,
+      "min": 280.0,
+      "avg": 293.18,
       "max": 300.0
      }
     }
@@ -5296,6 +5629,27 @@
      "Bannu": 256.62,
      "Quetta": 299.93,
      "Khuzdar": 282.81
+    },
+    {
+     "date": "2026-12-10",
+     "n": 267.35,
+     "Islamabad": 313.78,
+     "Rawalpindi": 309.89,
+     "Gujranwala": 226.65,
+     "Sialkot": 260.0,
+     "Lahore": 245.19,
+     "Faisalabad": 249.1,
+     "Sargodha": 253.29,
+     "Multan": 295.51,
+     "Bahawalpur": 223.28,
+     "Karachi": 278.78,
+     "Hyderabad": 249.05,
+     "Sukkur": 260.0,
+     "Larkana": 280.0,
+     "Peshawar": 264.19,
+     "Bannu": 256.62,
+     "Quetta": 309.93,
+     "Khuzdar": 293.18
     }
    ]
   },
@@ -5312,13 +5666,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 350.07,
-    "prev_week": 351.2,
-    "last_year": 379.39,
-    "chg_week_pct": -0.32,
-    "chg_year_pct": -7.73,
+    "national": 349.25,
+    "prev_week": 350.07,
+    "last_year": 380.8,
+    "chg_week_pct": -0.23,
+    "chg_year_pct": -8.29,
     "cities": {
      "Islamabad": {
       "min": 370.0,
@@ -5361,9 +5715,9 @@
       "max": 400.0
      },
      "Bahawalpur": {
-      "min": 290.0,
-      "avg": 296.63,
-      "max": 300.0
+      "min": 260.0,
+      "avg": 269.88,
+      "max": 280.0
      },
      "Karachi": {
       "min": 320.0,
@@ -5382,8 +5736,8 @@
      },
      "Larkana": {
       "min": 400.0,
-      "avg": 413.22,
-      "max": 420.0
+      "avg": 426.24,
+      "max": 440.0
      },
      "Peshawar": {
       "min": 320.0,
@@ -5396,9 +5750,9 @@
       "max": 300.0
      },
      "Quetta": {
-      "min": 410.0,
-      "avg": 419.95,
-      "max": 430.0
+      "min": 420.0,
+      "avg": 429.95,
+      "max": 440.0
      },
      "Khuzdar": {
       "min": 380.0,
@@ -5575,6 +5929,27 @@
      "Bannu": 300.0,
      "Quetta": 419.95,
      "Khuzdar": 393.22
+    },
+    {
+     "date": "2026-12-10",
+     "n": 349.25,
+     "Islamabad": 396.27,
+     "Rawalpindi": 359.58,
+     "Gujranwala": 280.0,
+     "Sialkot": 350.0,
+     "Lahore": 308.97,
+     "Faisalabad": 346.54,
+     "Sargodha": 340.0,
+     "Multan": 391.01,
+     "Bahawalpur": 269.88,
+     "Karachi": 357.02,
+     "Hyderabad": 308.18,
+     "Sukkur": 400.0,
+     "Larkana": 426.24,
+     "Peshawar": 335.32,
+     "Bannu": 300.0,
+     "Quetta": 429.95,
+     "Khuzdar": 393.22
     }
    ]
   },
@@ -5592,13 +5967,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 473.97,
-    "prev_week": 473.03,
-    "last_year": 440.46,
-    "chg_week_pct": 0.2,
-    "chg_year_pct": 7.61,
+    "national": 476.37,
+    "prev_week": 473.97,
+    "last_year": 440.3,
+    "chg_week_pct": 0.51,
+    "chg_year_pct": 8.19,
     "cities": {
      "Islamabad": {
       "min": 480.0,
@@ -5641,9 +6016,9 @@
       "max": 520.0
      },
      "Bahawalpur": {
-      "min": 390.0,
-      "avg": 396.56,
-      "max": 410.0
+      "min": 410.0,
+      "avg": 413.31,
+      "max": 420.0
      },
      "Karachi": {
       "min": 440.0,
@@ -5652,13 +6027,13 @@
      },
      "Hyderabad": {
       "min": 430.0,
-      "avg": 440.81,
+      "avg": 439.96,
       "max": 450.0
      },
      "Sukkur": {
-      "min": 420.0,
-      "avg": 420.0,
-      "max": 420.0
+      "min": 440.0,
+      "avg": 440.0,
+      "max": 440.0
      },
      "Larkana": {
       "min": 480.0,
@@ -5855,6 +6230,27 @@
      "Bannu": 460.0,
      "Quetta": 519.96,
      "Khuzdar": 486.58
+    },
+    {
+     "date": "2026-12-10",
+     "n": 476.37,
+     "Islamabad": 514.68,
+     "Rawalpindi": 499.23,
+     "Gujranwala": 470.0,
+     "Sialkot": 480.0,
+     "Lahore": 505.18,
+     "Faisalabad": 459.71,
+     "Sargodha": 480.0,
+     "Multan": 508.79,
+     "Bahawalpur": 413.31,
+     "Karachi": 468.74,
+     "Hyderabad": 439.96,
+     "Sukkur": 440.0,
+     "Larkana": 480.0,
+     "Peshawar": 486.44,
+     "Bannu": 460.0,
+     "Quetta": 519.96,
+     "Khuzdar": 486.58
     }
    ]
   },
@@ -5872,13 +6268,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 302.79,
-    "prev_week": 302.06,
-    "last_year": 271.3,
-    "chg_week_pct": 0.24,
-    "chg_year_pct": 11.61,
+    "national": 302.66,
+    "prev_week": 302.79,
+    "last_year": 270.32,
+    "chg_week_pct": -0.04,
+    "chg_year_pct": 11.96,
     "cities": {
      "Islamabad": {
       "min": 300.0,
@@ -5896,9 +6292,9 @@
       "max": 270.0
      },
      "Sialkot": {
-      "min": 290.0,
-      "avg": 290.0,
-      "max": 290.0
+      "min": 310.0,
+      "avg": 310.0,
+      "max": 310.0
      },
      "Lahore": {
       "min": 260.0,
@@ -5941,13 +6337,13 @@
       "max": 320.0
      },
      "Larkana": {
-      "min": 320.0,
-      "avg": 320.0,
-      "max": 320.0
+      "min": 300.0,
+      "avg": 300.0,
+      "max": 300.0
      },
      "Peshawar": {
       "min": 340.0,
-      "avg": 350.97,
+      "avg": 347.6,
       "max": 370.0
      },
      "Bannu": {
@@ -6135,6 +6531,27 @@
      "Bannu": 320.0,
      "Quetta": 329.94,
      "Khuzdar": 306.52
+    },
+    {
+     "date": "2026-12-10",
+     "n": 302.66,
+     "Islamabad": 331.27,
+     "Rawalpindi": 313.28,
+     "Gujranwala": 270.0,
+     "Sialkot": 310.0,
+     "Lahore": 273.25,
+     "Faisalabad": 253.29,
+     "Sargodha": 280.0,
+     "Multan": 323.3,
+     "Bahawalpur": 266.5,
+     "Karachi": 316.77,
+     "Hyderabad": 302.39,
+     "Sukkur": 320.0,
+     "Larkana": 300.0,
+     "Peshawar": 347.6,
+     "Bannu": 320.0,
+     "Quetta": 329.94,
+     "Khuzdar": 306.52
     }
    ]
   },
@@ -6151,13 +6568,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 63.25,
-    "prev_week": 58.17,
-    "last_year": 70.35,
-    "chg_week_pct": 8.73,
-    "chg_year_pct": -10.09,
+    "national": 62.49,
+    "prev_week": 63.25,
+    "last_year": 69.15,
+    "chg_week_pct": -1.2,
+    "chg_year_pct": -9.63,
     "cities": {
      "Islamabad": {
       "min": 60.0,
@@ -6171,8 +6588,8 @@
      },
      "Gujranwala": {
       "min": 70.0,
-      "avg": 70.0,
-      "max": 70.0
+      "avg": 73.19,
+      "max": 80.0
      },
      "Sialkot": {
       "min": 70.0,
@@ -6181,8 +6598,8 @@
      },
      "Lahore": {
       "min": 50.0,
-      "avg": 83.53,
-      "max": 120.0
+      "avg": 72.96,
+      "max": 100.0
      },
      "Faisalabad": {
       "min": 50.0,
@@ -6191,27 +6608,27 @@
      },
      "Sargodha": {
       "min": 40.0,
-      "avg": 52.41,
-      "max": 90.0
+      "avg": 63.5,
+      "max": 80.0
      },
      "Multan": {
       "min": 60.0,
-      "avg": 75.6,
-      "max": 120.0
+      "avg": 76.93,
+      "max": 100.0
      },
      "Bahawalpur": {
       "min": 30.0,
-      "avg": 52.41,
-      "max": 120.0
+      "avg": 43.8,
+      "max": 70.0
      },
      "Karachi": {
       "min": 50.0,
-      "avg": 70.38,
+      "avg": 75.45,
       "max": 100.0
      },
      "Hyderabad": {
       "min": 40.0,
-      "avg": 52.41,
+      "avg": 65.39,
       "max": 90.0
      },
      "Sukkur": {
@@ -6221,8 +6638,8 @@
      },
      "Larkana": {
       "min": 30.0,
-      "avg": 57.69,
-      "max": 80.0
+      "avg": 47.62,
+      "max": 60.0
      },
      "Peshawar": {
       "min": 40.0,
@@ -6235,14 +6652,14 @@
       "max": 40.0
      },
      "Quetta": {
-      "min": 60.0,
-      "avg": 67.16,
-      "max": 80.0
+      "min": 50.0,
+      "avg": 57.1,
+      "max": 70.0
      },
      "Khuzdar": {
-      "min": 80.0,
-      "avg": 80.0,
-      "max": 80.0
+      "min": 50.0,
+      "avg": 73.68,
+      "max": 100.0
      }
     }
    },
@@ -6414,6 +6831,27 @@
      "Bannu": 33.02,
      "Quetta": 67.16,
      "Khuzdar": 80.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 62.49,
+     "Islamabad": 78.23,
+     "Rawalpindi": 75.74,
+     "Gujranwala": 73.19,
+     "Sialkot": 70.0,
+     "Lahore": 72.96,
+     "Faisalabad": 53.13,
+     "Sargodha": 63.5,
+     "Multan": 76.93,
+     "Bahawalpur": 43.8,
+     "Karachi": 75.45,
+     "Hyderabad": 65.39,
+     "Sukkur": 79.37,
+     "Larkana": 47.62,
+     "Peshawar": 51.83,
+     "Bannu": 33.02,
+     "Quetta": 57.1,
+     "Khuzdar": 73.68
     }
    ],
    "stores": [
@@ -6476,67 +6914,67 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 119.61,
-    "prev_week": 132.28,
-    "last_year": 106.67,
-    "chg_week_pct": -9.58,
-    "chg_year_pct": 12.13,
+    "national": 111.44,
+    "prev_week": 119.61,
+    "last_year": 102.32,
+    "chg_week_pct": -6.83,
+    "chg_year_pct": 8.91,
     "cities": {
      "Islamabad": {
       "min": 120.0,
-      "avg": 150.74,
+      "avg": 143.42,
       "max": 180.0
      },
      "Rawalpindi": {
-      "min": 140.0,
-      "avg": 151.77,
-      "max": 160.0
-     },
-     "Gujranwala": {
-      "min": 130.0,
-      "avg": 136.58,
-      "max": 140.0
-     },
-     "Sialkot": {
-      "min": 150.0,
-      "avg": 150.0,
+      "min": 120.0,
+      "avg": 136.96,
       "max": 150.0
      },
-     "Lahore": {
-      "min": 100.0,
-      "avg": 112.6,
-      "max": 130.0
-     },
-     "Faisalabad": {
+     "Gujranwala": {
       "min": 120.0,
       "avg": 120.0,
       "max": 120.0
      },
-     "Sargodha": {
-      "min": 100.0,
-      "avg": 103.23,
-      "max": 110.0
+     "Sialkot": {
+      "min": 120.0,
+      "avg": 120.0,
+      "max": 120.0
      },
-     "Multan": {
-      "min": 110.0,
-      "avg": 125.11,
+     "Lahore": {
+      "min": 120.0,
+      "avg": 128.41,
       "max": 140.0
      },
-     "Bahawalpur": {
+     "Faisalabad": {
       "min": 100.0,
-      "avg": 100.0,
+      "avg": 106.56,
+      "max": 110.0
+     },
+     "Sargodha": {
+      "min": 80.0,
+      "avg": 83.2,
+      "max": 90.0
+     },
+     "Multan": {
+      "min": 100.0,
+      "avg": 102.05,
+      "max": 120.0
+     },
+     "Bahawalpur": {
+      "min": 80.0,
+      "avg": 92.83,
       "max": 100.0
      },
      "Karachi": {
       "min": 100.0,
-      "avg": 113.99,
-      "max": 150.0
+      "avg": 109.27,
+      "max": 140.0
      },
      "Hyderabad": {
-      "min": 70.0,
-      "avg": 87.77,
+      "min": 80.0,
+      "avg": 86.36,
       "max": 100.0
      },
      "Sukkur": {
@@ -6545,14 +6983,14 @@
       "max": 100.0
      },
      "Larkana": {
-      "min": 100.0,
-      "avg": 103.23,
-      "max": 110.0
+      "min": 90.0,
+      "avg": 96.55,
+      "max": 100.0
      },
      "Peshawar": {
       "min": 120.0,
-      "avg": 133.0,
-      "max": 150.0
+      "avg": 131.98,
+      "max": 140.0
      },
      "Bannu": {
       "min": 100.0,
@@ -6560,9 +6998,9 @@
       "max": 100.0
      },
      "Quetta": {
-      "min": 110.0,
-      "avg": 124.63,
-      "max": 140.0
+      "min": 100.0,
+      "avg": 114.6,
+      "max": 130.0
      },
      "Khuzdar": {
       "min": 150.0,
@@ -6739,6 +7177,27 @@
      "Bannu": 100.0,
      "Quetta": 124.63,
      "Khuzdar": 150.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 111.44,
+     "Islamabad": 143.42,
+     "Rawalpindi": 136.96,
+     "Gujranwala": 120.0,
+     "Sialkot": 120.0,
+     "Lahore": 128.41,
+     "Faisalabad": 106.56,
+     "Sargodha": 83.2,
+     "Multan": 102.05,
+     "Bahawalpur": 92.83,
+     "Karachi": 109.27,
+     "Hyderabad": 86.36,
+     "Sukkur": 100.0,
+     "Larkana": 96.55,
+     "Peshawar": 131.98,
+     "Bannu": 100.0,
+     "Quetta": 114.6,
+     "Khuzdar": 150.0
     }
    ],
    "stores": [
@@ -6768,32 +7227,32 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 110.31,
-    "prev_week": 114.76,
-    "last_year": 95.38,
-    "chg_week_pct": -3.88,
-    "chg_year_pct": 15.65,
+    "national": 94.33,
+    "prev_week": 110.31,
+    "last_year": 79.95,
+    "chg_week_pct": -14.49,
+    "chg_year_pct": 17.99,
     "cities": {
      "Islamabad": {
       "min": 130.0,
-      "avg": 153.5,
+      "avg": 148.6,
       "max": 180.0
      },
      "Rawalpindi": {
-      "min": 125.0,
-      "avg": 150.41,
-      "max": 170.0
+      "min": 120.0,
+      "avg": 141.65,
+      "max": 160.0
      },
      "Gujranwala": {
-      "min": 130.0,
-      "avg": 136.58,
-      "max": 140.0
+      "min": 100.0,
+      "avg": 106.56,
+      "max": 110.0
      },
      "Sialkot": {
-      "min": 100.0,
-      "avg": 112.92,
+      "min": 120.0,
+      "avg": 120.0,
       "max": 120.0
      },
      "Lahore": {
@@ -6802,19 +7261,19 @@
       "max": 130.0
      },
      "Faisalabad": {
-      "min": 120.0,
-      "avg": 120.0,
-      "max": 120.0
+      "min": 90.0,
+      "avg": 96.55,
+      "max": 100.0
      },
      "Sargodha": {
-      "min": 110.0,
-      "avg": 113.24,
-      "max": 120.0
+      "min": 100.0,
+      "avg": 100.0,
+      "max": 100.0
      },
      "Multan": {
-      "min": 100.0,
-      "avg": 113.93,
-      "max": 130.0
+      "min": 80.0,
+      "avg": 92.83,
+      "max": 100.0
      },
      "Bahawalpur": {
       "min": 80.0,
@@ -6822,24 +7281,24 @@
       "max": 100.0
      },
      "Karachi": {
-      "min": 70.0,
-      "avg": 95.83,
-      "max": 120.0
+      "min": 60.0,
+      "avg": 83.34,
+      "max": 100.0
      },
      "Hyderabad": {
-      "min": 60.0,
-      "avg": 75.54,
-      "max": 80.0
+      "min": 50.0,
+      "avg": 53.95,
+      "max": 60.0
      },
      "Sukkur": {
-      "min": 80.0,
-      "avg": 80.0,
-      "max": 80.0
+      "min": 60.0,
+      "avg": 60.0,
+      "max": 60.0
      },
      "Larkana": {
-      "min": 100.0,
-      "avg": 100.0,
-      "max": 100.0
+      "min": 60.0,
+      "avg": 63.16,
+      "max": 70.0
      },
      "Peshawar": {
       "min": 100.0,
@@ -6847,18 +7306,18 @@
       "max": 130.0
      },
      "Bannu": {
-      "min": 100.0,
-      "avg": 100.0,
-      "max": 100.0
+      "min": 70.0,
+      "avg": 70.0,
+      "max": 70.0
      },
      "Quetta": {
-      "min": 100.0,
-      "avg": 106.41,
-      "max": 120.0
+      "min": 80.0,
+      "avg": 94.51,
+      "max": 110.0
      },
      "Khuzdar": {
       "min": 100.0,
-      "avg": 131.04,
+      "avg": 114.47,
       "max": 150.0
      }
     }
@@ -7031,6 +7490,27 @@
      "Bannu": 100.0,
      "Quetta": 106.41,
      "Khuzdar": 131.04
+    },
+    {
+     "date": "2026-12-10",
+     "n": 94.33,
+     "Islamabad": 148.6,
+     "Rawalpindi": 141.65,
+     "Gujranwala": 106.56,
+     "Sialkot": 120.0,
+     "Lahore": 116.0,
+     "Faisalabad": 96.55,
+     "Sargodha": 100.0,
+     "Multan": 92.83,
+     "Bahawalpur": 92.83,
+     "Karachi": 83.34,
+     "Hyderabad": 53.95,
+     "Sukkur": 60.0,
+     "Larkana": 63.16,
+     "Peshawar": 110.57,
+     "Bannu": 70.0,
+     "Quetta": 94.51,
+     "Khuzdar": 114.47
     }
    ],
    "stores": [
@@ -7082,13 +7562,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 138.85,
-    "prev_week": 139.52,
-    "last_year": 183.7,
-    "chg_week_pct": -0.48,
-    "chg_year_pct": -24.41,
+    "national": 136.03,
+    "prev_week": 138.85,
+    "last_year": 174.68,
+    "chg_week_pct": -2.03,
+    "chg_year_pct": -22.13,
     "cities": {
      "Islamabad": {
       "min": 140.0,
@@ -7101,14 +7581,14 @@
       "max": 140.0
      },
      "Gujranwala": {
-      "min": 135.0,
-      "avg": 135.0,
-      "max": 135.0
+      "min": 130.0,
+      "avg": 130.0,
+      "max": 130.0
      },
      "Sialkot": {
-      "min": 140.0,
-      "avg": 140.0,
-      "max": 140.0
+      "min": 130.0,
+      "avg": 130.0,
+      "max": 130.0
      },
      "Lahore": {
       "min": 140.0,
@@ -7116,14 +7596,14 @@
       "max": 145.0
      },
      "Faisalabad": {
-      "min": 140.0,
-      "avg": 140.0,
-      "max": 140.0
+      "min": 135.0,
+      "avg": 135.0,
+      "max": 135.0
      },
      "Sargodha": {
-      "min": 140.0,
-      "avg": 140.0,
-      "max": 140.0
+      "min": 130.0,
+      "avg": 130.0,
+      "max": 130.0
      },
      "Multan": {
       "min": 140.0,
@@ -7136,28 +7616,28 @@
       "max": 145.0
      },
      "Karachi": {
-      "min": 135.0,
-      "avg": 140.25,
+      "min": 130.0,
+      "avg": 139.64,
       "max": 150.0
      },
      "Hyderabad": {
-      "min": 135.0,
-      "avg": 136.9,
-      "max": 140.0
+      "min": 130.0,
+      "avg": 133.31,
+      "max": 135.0
      },
      "Sukkur": {
-      "min": 130.0,
-      "avg": 130.0,
-      "max": 130.0
+      "min": 125.0,
+      "avg": 125.0,
+      "max": 125.0
      },
      "Larkana": {
       "min": 135.0,
-      "avg": 136.65,
-      "max": 140.0
+      "avg": 135.0,
+      "max": 135.0
      },
      "Peshawar": {
-      "min": 136.0,
-      "avg": 142.34,
+      "min": 130.0,
+      "avg": 139.8,
       "max": 150.0
      },
      "Bannu": {
@@ -7166,14 +7646,14 @@
       "max": 135.0
      },
      "Quetta": {
-      "min": 138.0,
-      "avg": 139.49,
-      "max": 142.0
+      "min": 136.0,
+      "avg": 137.5,
+      "max": 139.0
      },
      "Khuzdar": {
       "min": 140.0,
-      "avg": 141.65,
-      "max": 145.0
+      "avg": 140.0,
+      "max": 140.0
      }
     }
    },
@@ -7345,6 +7825,27 @@
      "Bannu": 135.0,
      "Quetta": 139.49,
      "Khuzdar": 141.65
+    },
+    {
+     "date": "2026-12-10",
+     "n": 136.03,
+     "Islamabad": 140.0,
+     "Rawalpindi": 140.0,
+     "Gujranwala": 130.0,
+     "Sialkot": 130.0,
+     "Lahore": 142.12,
+     "Faisalabad": 135.0,
+     "Sargodha": 130.0,
+     "Multan": 140.0,
+     "Bahawalpur": 141.65,
+     "Karachi": 139.64,
+     "Hyderabad": 133.31,
+     "Sukkur": 125.0,
+     "Larkana": 135.0,
+     "Peshawar": 139.8,
+     "Bannu": 135.0,
+     "Quetta": 137.5,
+     "Khuzdar": 140.0
     }
    ],
    "stores": [
@@ -7384,13 +7885,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 225.97,
-    "prev_week": 226.61,
-    "last_year": 237.92,
-    "chg_week_pct": -0.28,
-    "chg_year_pct": -5.02,
+    "national": 224.85,
+    "prev_week": 225.97,
+    "last_year": 237.74,
+    "chg_week_pct": -0.5,
+    "chg_year_pct": -5.42,
     "cities": {
      "Islamabad": {
       "min": 250.0,
@@ -7409,8 +7910,8 @@
      },
      "Sialkot": {
       "min": 200.0,
-      "avg": 203.28,
-      "max": 210.0
+      "avg": 200.0,
+      "max": 200.0
      },
      "Lahore": {
       "min": 230.0,
@@ -7419,8 +7920,8 @@
      },
      "Faisalabad": {
       "min": 220.0,
-      "avg": 226.47,
-      "max": 240.0
+      "avg": 223.28,
+      "max": 230.0
      },
      "Sargodha": {
       "min": 200.0,
@@ -7439,12 +7940,12 @@
      },
      "Karachi": {
       "min": 240.0,
-      "avg": 262.53,
+      "avg": 261.31,
       "max": 280.0
      },
      "Hyderabad": {
       "min": 220.0,
-      "avg": 237.42,
+      "avg": 234.04,
       "max": 240.0
      },
      "Sukkur": {
@@ -7454,8 +7955,8 @@
      },
      "Larkana": {
       "min": 180.0,
-      "avg": 186.43,
-      "max": 200.0
+      "avg": 180.0,
+      "max": 180.0
      },
      "Peshawar": {
       "min": 240.0,
@@ -7647,6 +8148,27 @@
      "Bannu": 230.0,
      "Quetta": 254.82,
      "Khuzdar": 246.62
+    },
+    {
+     "date": "2026-12-10",
+     "n": 224.85,
+     "Islamabad": 267.97,
+     "Rawalpindi": 255.93,
+     "Gujranwala": 220.0,
+     "Sialkot": 200.0,
+     "Lahore": 238.02,
+     "Faisalabad": 223.28,
+     "Sargodha": 200.0,
+     "Multan": 241.04,
+     "Bahawalpur": 169.8,
+     "Karachi": 261.31,
+     "Hyderabad": 234.04,
+     "Sukkur": 180.0,
+     "Larkana": 180.0,
+     "Peshawar": 255.34,
+     "Bannu": 230.0,
+     "Quetta": 254.82,
+     "Khuzdar": 246.62
     }
    ],
    "stores": [
@@ -7685,13 +8207,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
-    "national": 62.43,
+    "national": 63.58,
     "prev_week": 62.43,
     "last_year": 67.83,
-    "chg_week_pct": 0.0,
-    "chg_year_pct": -7.96,
+    "chg_week_pct": 1.84,
+    "chg_year_pct": -6.27,
     "cities": {
      "Islamabad": {
       "min": 60.0,
@@ -7724,9 +8246,9 @@
       "max": 60.0
      },
      "Sargodha": {
-      "min": 60.0,
-      "avg": 60.0,
-      "max": 60.0
+      "min": 70.0,
+      "avg": 70.0,
+      "max": 70.0
      },
      "Multan": {
       "min": 60.0,
@@ -7764,9 +8286,9 @@
       "max": 60.0
      },
      "Bannu": {
-      "min": 60.0,
-      "avg": 60.0,
-      "max": 60.0
+      "min": 70.0,
+      "avg": 70.0,
+      "max": 70.0
      },
      "Quetta": {
       "min": 70.0,
@@ -7948,6 +8470,27 @@
      "Bannu": 60.0,
      "Quetta": 70.0,
      "Khuzdar": 70.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 63.58,
+     "Islamabad": 60.0,
+     "Rawalpindi": 60.0,
+     "Gujranwala": 60.0,
+     "Sialkot": 60.0,
+     "Lahore": 60.0,
+     "Faisalabad": 60.0,
+     "Sargodha": 70.0,
+     "Multan": 60.0,
+     "Bahawalpur": 63.16,
+     "Karachi": 67.01,
+     "Hyderabad": 63.16,
+     "Sukkur": 60.0,
+     "Larkana": 70.0,
+     "Peshawar": 60.0,
+     "Bannu": 70.0,
+     "Quetta": 70.0,
+     "Khuzdar": 70.0
     }
    ],
    "stores": [
@@ -7988,7 +8531,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
     "national": 372.39,
     "prev_week": 372.39,
@@ -8251,6 +8794,27 @@
      "Bannu": 380.0,
      "Quetta": 380.0,
      "Khuzdar": 320.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 372.39,
+     "Islamabad": 380.0,
+     "Rawalpindi": 380.0,
+     "Gujranwala": 380.0,
+     "Sialkot": 380.0,
+     "Lahore": 380.0,
+     "Faisalabad": 380.0,
+     "Sargodha": 380.0,
+     "Multan": 380.0,
+     "Bahawalpur": 380.0,
+     "Karachi": 380.0,
+     "Hyderabad": 380.0,
+     "Sukkur": 380.0,
+     "Larkana": 320.0,
+     "Peshawar": 380.0,
+     "Bannu": 380.0,
+     "Quetta": 380.0,
+     "Khuzdar": 320.0
     }
    ]
   },
@@ -8267,23 +8831,23 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "1 Kg",
-    "national": 429.42,
-    "prev_week": 424.51,
-    "last_year": 424.4,
-    "chg_week_pct": 1.16,
-    "chg_year_pct": 1.18,
+    "national": 434.34,
+    "prev_week": 429.42,
+    "last_year": 424.87,
+    "chg_week_pct": 1.15,
+    "chg_year_pct": 2.23,
     "cities": {
      "Islamabad": {
-      "min": 380.0,
-      "avg": 538.67,
+      "min": 400.0,
+      "avg": 555.87,
       "max": 700.0
      },
      "Rawalpindi": {
-      "min": 370.0,
-      "avg": 488.1,
-      "max": 570.0
+      "min": 380.0,
+      "avg": 506.72,
+      "max": 620.0
      },
      "Gujranwala": {
       "min": 500.0,
@@ -8322,13 +8886,13 @@
      },
      "Karachi": {
       "min": 320.0,
-      "avg": 404.81,
+      "avg": 405.36,
       "max": 480.0
      },
      "Hyderabad": {
-      "min": 300.0,
-      "avg": 316.58,
-      "max": 320.0
+      "min": 320.0,
+      "avg": 342.35,
+      "max": 360.0
      },
      "Sukkur": {
       "min": 400.0,
@@ -8351,9 +8915,9 @@
       "max": 450.0
      },
      "Quetta": {
-      "min": 420.0,
-      "avg": 434.89,
-      "max": 450.0
+      "min": 440.0,
+      "avg": 454.9,
+      "max": 470.0
      },
      "Khuzdar": {
       "min": 600.0,
@@ -8530,6 +9094,27 @@
      "Bannu": 450.0,
      "Quetta": 434.89,
      "Khuzdar": 600.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 434.34,
+     "Islamabad": 555.87,
+     "Rawalpindi": 506.72,
+     "Gujranwala": 532.8,
+     "Sialkot": 327.98,
+     "Lahore": 408.08,
+     "Faisalabad": 365.93,
+     "Sargodha": 500.0,
+     "Multan": 482.74,
+     "Bahawalpur": 337.37,
+     "Karachi": 405.36,
+     "Hyderabad": 342.35,
+     "Sukkur": 400.0,
+     "Larkana": 360.0,
+     "Peshawar": 474.31,
+     "Bannu": 450.0,
+     "Quetta": 454.9,
+     "Khuzdar": 600.0
     }
    ],
    "stores": [
@@ -8603,7 +9188,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
     "national": 465.35,
     "prev_week": 465.35,
@@ -8866,6 +9451,27 @@
      "Bannu": 447.0,
      "Quetta": 469.0,
      "Khuzdar": 447.05
+    },
+    {
+     "date": "2026-12-10",
+     "n": 465.35,
+     "Islamabad": 469.41,
+     "Rawalpindi": 469.41,
+     "Gujranwala": 469.41,
+     "Sialkot": 469.41,
+     "Lahore": 469.41,
+     "Faisalabad": 469.41,
+     "Sargodha": 469.41,
+     "Multan": 469.41,
+     "Bahawalpur": 447.0,
+     "Karachi": 469.42,
+     "Hyderabad": 469.41,
+     "Sukkur": 469.41,
+     "Larkana": 469.41,
+     "Peshawar": 469.41,
+     "Bannu": 447.0,
+     "Quetta": 469.0,
+     "Khuzdar": 447.05
     }
    ]
   },
@@ -8881,7 +9487,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Per Plate",
     "national": 325.93,
     "prev_week": 325.93,
@@ -9144,6 +9750,27 @@
      "Bannu": 300.0,
      "Quetta": 384.88,
      "Khuzdar": 343.2
+    },
+    {
+     "date": "2026-12-10",
+     "n": 325.93,
+     "Islamabad": 354.07,
+     "Rawalpindi": 339.27,
+     "Gujranwala": 450.0,
+     "Sialkot": 370.0,
+     "Lahore": 317.94,
+     "Faisalabad": 332.47,
+     "Sargodha": 300.0,
+     "Multan": 325.91,
+     "Bahawalpur": 309.68,
+     "Karachi": 373.12,
+     "Hyderabad": 329.7,
+     "Sukkur": 200.0,
+     "Larkana": 282.31,
+     "Peshawar": 300.0,
+     "Bannu": 300.0,
+     "Quetta": 384.88,
+     "Khuzdar": 343.2
     }
    ]
   },
@@ -9159,12 +9786,12 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Per Plate",
     "national": 179.2,
-    "prev_week": 179.16,
+    "prev_week": 179.2,
     "last_year": 167.79,
-    "chg_week_pct": 0.02,
+    "chg_week_pct": 0.0,
     "chg_year_pct": 6.8,
     "cities": {
      "Islamabad": {
@@ -9422,6 +10049,27 @@
      "Bannu": 130.0,
      "Quetta": 194.76,
      "Khuzdar": 193.1
+    },
+    {
+     "date": "2026-12-10",
+     "n": 179.2,
+     "Islamabad": 241.4,
+     "Rawalpindi": 220.86,
+     "Gujranwala": 160.0,
+     "Sialkot": 226.62,
+     "Lahore": 194.6,
+     "Faisalabad": 193.1,
+     "Sargodha": 150.0,
+     "Multan": 157.72,
+     "Bahawalpur": 173.27,
+     "Karachi": 191.54,
+     "Hyderabad": 177.45,
+     "Sukkur": 160.0,
+     "Larkana": 169.39,
+     "Peshawar": 151.08,
+     "Bannu": 130.0,
+     "Quetta": 194.76,
+     "Khuzdar": 193.1
     }
    ]
   },
@@ -9437,18 +10085,18 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Per Cup",
-    "national": 67.33,
+    "national": 67.42,
     "prev_week": 67.33,
-    "last_year": 62.65,
-    "chg_week_pct": 0.0,
-    "chg_year_pct": 7.47,
+    "last_year": 63.0,
+    "chg_week_pct": 0.13,
+    "chg_year_pct": 7.02,
     "cities": {
      "Islamabad": {
       "min": 70.0,
-      "avg": 73.19,
-      "max": 80.0
+      "avg": 74.74,
+      "max": 90.0
      },
      "Rawalpindi": {
       "min": 70.0,
@@ -9700,6 +10348,27 @@
      "Bannu": 56.46,
      "Quetta": 90.0,
      "Khuzdar": 50.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 67.42,
+     "Islamabad": 74.74,
+     "Rawalpindi": 71.89,
+     "Gujranwala": 70.0,
+     "Sialkot": 60.0,
+     "Lahore": 75.49,
+     "Faisalabad": 66.49,
+     "Sargodha": 66.49,
+     "Multan": 80.0,
+     "Bahawalpur": 50.0,
+     "Karachi": 70.85,
+     "Hyderabad": 74.83,
+     "Sukkur": 70.0,
+     "Larkana": 76.52,
+     "Peshawar": 56.46,
+     "Bannu": 56.46,
+     "Quetta": 90.0,
+     "Khuzdar": 50.0
     }
    ]
   },
@@ -9715,13 +10384,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
     "national": 145.33,
-    "prev_week": 144.69,
-    "last_year": 133.24,
-    "chg_week_pct": 0.44,
-    "chg_year_pct": 9.07,
+    "prev_week": 145.33,
+    "last_year": 133.51,
+    "chg_week_pct": 0.0,
+    "chg_year_pct": 8.85,
     "cities": {
      "Islamabad": {
       "min": 150.0,
@@ -9978,6 +10647,27 @@
      "Bannu": 140.0,
      "Quetta": 154.92,
      "Khuzdar": 137.5
+    },
+    {
+     "date": "2026-12-10",
+     "n": 145.33,
+     "Islamabad": 150.81,
+     "Rawalpindi": 153.26,
+     "Gujranwala": 143.26,
+     "Sialkot": 143.26,
+     "Lahore": 150.0,
+     "Faisalabad": 140.0,
+     "Sargodha": 150.0,
+     "Multan": 140.0,
+     "Bahawalpur": 140.0,
+     "Karachi": 150.0,
+     "Hyderabad": 140.0,
+     "Sukkur": 150.0,
+     "Larkana": 140.98,
+     "Peshawar": 148.31,
+     "Bannu": 140.0,
+     "Quetta": 154.92,
+     "Khuzdar": 137.5
     }
    ]
   },
@@ -9993,7 +10683,7 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
     "national": 133.27,
     "prev_week": 133.27,
@@ -10256,6 +10946,27 @@
      "Bannu": 136.02,
      "Quetta": 136.02,
      "Khuzdar": 136.02
+    },
+    {
+     "date": "2026-12-10",
+     "n": 133.27,
+     "Islamabad": 136.02,
+     "Rawalpindi": 136.02,
+     "Gujranwala": 136.02,
+     "Sialkot": 136.02,
+     "Lahore": 136.02,
+     "Faisalabad": 136.02,
+     "Sargodha": 136.02,
+     "Multan": 136.02,
+     "Bahawalpur": 116.17,
+     "Karachi": 136.0,
+     "Hyderabad": 136.02,
+     "Sukkur": 136.0,
+     "Larkana": 118.6,
+     "Peshawar": 129.08,
+     "Bannu": 136.02,
+     "Quetta": 136.02,
+     "Khuzdar": 136.02
     }
    ]
   },
@@ -10272,13 +10983,13 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "40 Kg",
-    "national": 1573.38,
-    "prev_week": 1568.15,
-    "last_year": 1430.97,
-    "chg_week_pct": 0.33,
-    "chg_year_pct": 9.95,
+    "national": 1579.13,
+    "prev_week": 1573.38,
+    "last_year": 1432.18,
+    "chg_week_pct": 0.37,
+    "chg_year_pct": 10.26,
     "cities": {
      "Islamabad": {
       "min": 2000.0,
@@ -10312,7 +11023,7 @@
      },
      "Sargodha": {
       "min": 1550.0,
-      "avg": 1566.49,
+      "avg": 1583.16,
       "max": 1600.0
      },
      "Multan": {
@@ -10362,8 +11073,8 @@
      },
      "Khuzdar": {
       "min": 1200.0,
-      "avg": 1232.45,
-      "max": 1300.0
+      "avg": 1297.43,
+      "max": 1400.0
      }
     }
    },
@@ -10535,6 +11246,27 @@
      "Bannu": 1132.37,
      "Quetta": 1524.25,
      "Khuzdar": 1232.45
+    },
+    {
+     "date": "2026-12-10",
+     "n": 1579.13,
+     "Islamabad": 2289.99,
+     "Rawalpindi": 1850.24,
+     "Gujranwala": 1932.77,
+     "Sialkot": 1600.0,
+     "Lahore": 1999.45,
+     "Faisalabad": 1864.34,
+     "Sargodha": 1583.16,
+     "Multan": 1808.24,
+     "Bahawalpur": 1632.66,
+     "Karachi": 1395.13,
+     "Hyderabad": 1499.86,
+     "Sukkur": 1200.0,
+     "Larkana": 1383.13,
+     "Peshawar": 1329.77,
+     "Bannu": 1132.37,
+     "Quetta": 1524.25,
+     "Khuzdar": 1297.43
     }
    ]
   },
@@ -10551,23 +11283,23 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Each",
-    "national": 5511.36,
-    "prev_week": 5621.58,
-    "last_year": 3473.94,
-    "chg_week_pct": -1.96,
-    "chg_year_pct": 58.65,
+    "national": 5619.54,
+    "prev_week": 5511.36,
+    "last_year": 3471.28,
+    "chg_week_pct": 1.96,
+    "chg_year_pct": 61.89,
     "cities": {
      "Islamabad": {
-      "min": 6350.0,
-      "avg": 6393.68,
-      "max": 6450.0
+      "min": 6250.0,
+      "avg": 6293.68,
+      "max": 6350.0
      },
      "Rawalpindi": {
-      "min": 6200.0,
-      "avg": 6366.32,
-      "max": 6450.0
+      "min": 6000.0,
+      "avg": 6202.94,
+      "max": 6300.0
      },
      "Gujranwala": {
       "min": 5835.0,
@@ -10575,14 +11307,14 @@
       "max": 5835.0
      },
      "Sialkot": {
-      "min": 5601.6,
-      "avg": 5756.14,
+      "min": 5602.0,
+      "avg": 5756.28,
       "max": 5835.0
      },
      "Lahore": {
-      "min": 5368.2,
-      "avg": 5406.82,
-      "max": 5484.9
+      "min": 5484.9,
+      "avg": 5556.85,
+      "max": 5601.6
      },
      "Faisalabad": {
       "min": 5600.0,
@@ -10590,59 +11322,59 @@
       "max": 5600.0
      },
      "Sargodha": {
+      "min": 5600.0,
+      "avg": 5600.0,
+      "max": 5600.0
+     },
+     "Multan": {
+      "min": 5600.0,
+      "avg": 5677.26,
+      "max": 5835.0
+     },
+     "Bahawalpur": {
+      "min": 5500.0,
+      "avg": 5533.13,
+      "max": 5600.0
+     },
+     "Karachi": {
+      "min": 5134.0,
+      "avg": 5197.86,
+      "max": 5252.0
+     },
+     "Hyderabad": {
+      "min": 5484.9,
+      "avg": 5542.94,
+      "max": 5601.6
+     },
+     "Sukkur": {
+      "min": 5370.0,
+      "avg": 5370.0,
+      "max": 5370.0
+     },
+     "Larkana": {
+      "min": 5600.0,
+      "avg": 5616.62,
+      "max": 5650.0
+     },
+     "Peshawar": {
+      "min": 5531.58,
+      "avg": 5682.9,
+      "max": 5951.7
+     },
+     "Bannu": {
       "min": 5500.0,
       "avg": 5500.0,
       "max": 5500.0
      },
-     "Multan": {
-      "min": 5480.0,
-      "avg": 5480.56,
-      "max": 5485.0
-     },
-     "Bahawalpur": {
-      "min": 6000.0,
-      "avg": 6000.0,
-      "max": 6000.0
-     },
-     "Karachi": {
-      "min": 4901.0,
-      "avg": 5014.19,
-      "max": 5134.0
-     },
-     "Hyderabad": {
-      "min": 5134.8,
-      "avg": 5212.31,
-      "max": 5251.5
-     },
-     "Sukkur": {
-      "min": 5250.0,
-      "avg": 5250.0,
-      "max": 5250.0
-     },
-     "Larkana": {
-      "min": 5050.0,
-      "avg": 5083.28,
-      "max": 5100.0
-     },
-     "Peshawar": {
-      "min": 5436.46,
-      "avg": 5620.45,
-      "max": 5835.0
-     },
-     "Bannu": {
-      "min": 5100.0,
-      "avg": 5100.0,
-      "max": 5100.0
-     },
      "Quetta": {
-      "min": 5600.0,
-      "avg": 5716.25,
-      "max": 5800.0
+      "min": 5700.0,
+      "avg": 5816.26,
+      "max": 5900.0
      },
      "Khuzdar": {
-      "min": 4668.0,
-      "avg": 4668.0,
-      "max": 4668.0
+      "min": 4901.4,
+      "avg": 4901.4,
+      "max": 4901.4
      }
     }
    },
@@ -10814,6 +11546,27 @@
      "Bannu": 5100.0,
      "Quetta": 5716.25,
      "Khuzdar": 4668.0
+    },
+    {
+     "date": "2026-12-10",
+     "n": 5619.54,
+     "Islamabad": 6293.68,
+     "Rawalpindi": 6202.94,
+     "Gujranwala": 5835.0,
+     "Sialkot": 5756.28,
+     "Lahore": 5556.85,
+     "Faisalabad": 5600.0,
+     "Sargodha": 5600.0,
+     "Multan": 5677.26,
+     "Bahawalpur": 5533.13,
+     "Karachi": 5197.86,
+     "Hyderabad": 5542.94,
+     "Sukkur": 5370.0,
+     "Larkana": 5616.62,
+     "Peshawar": 5682.9,
+     "Bannu": 5500.0,
+     "Quetta": 5816.26,
+     "Khuzdar": 4901.4
     }
    ]
   },
@@ -10829,98 +11582,98 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Per Litre",
-    "national": 314.11,
-    "prev_week": 316.14,
+    "national": 317.1,
+    "prev_week": 314.11,
     "last_year": 265.19,
-    "chg_week_pct": -0.64,
-    "chg_year_pct": 18.45,
+    "chg_week_pct": 0.95,
+    "chg_year_pct": 19.57,
     "cities": {
      "Islamabad": {
-      "min": 313.47,
-      "avg": 313.47,
-      "max": 313.47
+      "min": 316.46,
+      "avg": 316.46,
+      "max": 316.46
      },
      "Rawalpindi": {
-      "min": 313.2,
-      "avg": 313.36,
-      "max": 313.47
+      "min": 316.2,
+      "avg": 316.35,
+      "max": 316.46
      },
      "Gujranwala": {
-      "min": 314.22,
-      "avg": 314.22,
-      "max": 314.22
+      "min": 317.2,
+      "avg": 317.2,
+      "max": 317.2
      },
      "Sialkot": {
+      "min": 318.0,
+      "avg": 318.0,
+      "max": 318.0
+     },
+     "Lahore": {
       "min": 315.0,
       "avg": 315.0,
       "max": 315.0
      },
-     "Lahore": {
-      "min": 312.0,
-      "avg": 312.0,
-      "max": 312.0
-     },
      "Faisalabad": {
-      "min": 313.35,
-      "avg": 313.35,
-      "max": 313.35
+      "min": 316.35,
+      "avg": 316.35,
+      "max": 316.35
      },
      "Sargodha": {
-      "min": 315.31,
-      "avg": 315.31,
-      "max": 315.31
+      "min": 318.29,
+      "avg": 318.29,
+      "max": 318.29
      },
      "Multan": {
-      "min": 313.3,
-      "avg": 313.66,
-      "max": 314.41
+      "min": 316.34,
+      "avg": 316.68,
+      "max": 317.37
      },
      "Bahawalpur": {
-      "min": 315.12,
-      "avg": 315.5,
-      "max": 315.78
+      "min": 318.1,
+      "avg": 318.4,
+      "max": 318.69
      },
      "Karachi": {
-      "min": 313.35,
-      "avg": 313.35,
-      "max": 313.35
+      "min": 316.34,
+      "avg": 316.35,
+      "max": 316.35
      },
      "Hyderabad": {
-      "min": 315.31,
-      "avg": 315.73,
-      "max": 316.4
+      "min": 318.29,
+      "avg": 318.71,
+      "max": 319.37
      },
      "Sukkur": {
-      "min": 313.53,
-      "avg": 313.53,
-      "max": 313.53
+      "min": 316.52,
+      "avg": 316.54,
+      "max": 316.56
      },
      "Larkana": {
-      "min": 314.72,
-      "avg": 314.72,
-      "max": 314.72
+      "min": 317.65,
+      "avg": 317.65,
+      "max": 317.65
      },
      "Peshawar": {
-      "min": 313.4,
-      "avg": 313.4,
-      "max": 313.4
+      "min": 316.3,
+      "avg": 316.3,
+      "max": 316.3
      },
      "Bannu": {
-      "min": 316.6,
-      "avg": 316.6,
-      "max": 316.6
+      "min": 319.6,
+      "avg": 319.6,
+      "max": 319.6
      },
      "Quetta": {
-      "min": 313.38,
-      "avg": 313.38,
-      "max": 313.38
+      "min": 316.35,
+      "avg": 316.35,
+      "max": 316.35
      },
      "Khuzdar": {
-      "min": 313.34,
-      "avg": 313.4,
-      "max": 313.43
+      "min": 316.43,
+      "avg": 316.43,
+      "max": 316.43
      }
     }
    },
@@ -11092,14 +11845,35 @@
      "Bannu": 316.6,
      "Quetta": 313.38,
      "Khuzdar": 313.4
+    },
+    {
+     "date": "2026-12-10",
+     "n": 317.1,
+     "Islamabad": 316.46,
+     "Rawalpindi": 316.35,
+     "Gujranwala": 317.2,
+     "Sialkot": 318.0,
+     "Lahore": 315.0,
+     "Faisalabad": 316.35,
+     "Sargodha": 318.29,
+     "Multan": 316.68,
+     "Bahawalpur": 318.4,
+     "Karachi": 316.35,
+     "Hyderabad": 318.71,
+     "Sukkur": 316.54,
+     "Larkana": 317.65,
+     "Peshawar": 316.3,
+     "Bannu": 319.6,
+     "Quetta": 316.35,
+     "Khuzdar": 316.43
     }
    ],
    "daily": {
-    "price": 315.0,
+    "price": 313.0,
     "unit": "litre",
     "source": "OGRA rate via gari.pk",
-    "checked": "2026-12-11",
-    "since": "2026-12-11"
+    "checked": "2026-12-12",
+    "since": "2026-12-12"
    }
   },
   {
@@ -11114,98 +11888,98 @@
    ],
    "official": {
     "source": "Pakistan Bureau of Statistics (weekly SPI)",
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "unit": "Per Litre",
-    "national": 342.23,
-    "prev_week": 350.2,
+    "national": 337.2,
+    "prev_week": 342.23,
     "last_year": 281.42,
-    "chg_week_pct": -2.28,
-    "chg_year_pct": 21.61,
+    "chg_week_pct": -1.47,
+    "chg_year_pct": 19.82,
     "cities": {
      "Islamabad": {
-      "min": 341.47,
-      "avg": 341.47,
-      "max": 341.47
+      "min": 336.46,
+      "avg": 336.46,
+      "max": 336.46
      },
      "Rawalpindi": {
-      "min": 341.2,
-      "avg": 341.36,
-      "max": 341.47
+      "min": 336.2,
+      "avg": 336.35,
+      "max": 336.46
      },
      "Gujranwala": {
-      "min": 342.22,
-      "avg": 342.22,
-      "max": 342.22
+      "min": 337.2,
+      "avg": 337.2,
+      "max": 337.2
      },
      "Sialkot": {
-      "min": 343.0,
-      "avg": 343.0,
-      "max": 343.0
+      "min": 338.0,
+      "avg": 338.0,
+      "max": 338.0
      },
      "Lahore": {
+      "min": 335.0,
+      "avg": 335.0,
+      "max": 335.0
+     },
+     "Faisalabad": {
+      "min": 336.35,
+      "avg": 336.35,
+      "max": 336.35
+     },
+     "Sargodha": {
+      "min": 338.29,
+      "avg": 338.29,
+      "max": 338.29
+     },
+     "Multan": {
+      "min": 336.3,
+      "avg": 336.66,
+      "max": 337.39
+     },
+     "Bahawalpur": {
+      "min": 338.1,
+      "avg": 338.53,
+      "max": 338.88
+     },
+     "Karachi": {
+      "min": 336.34,
+      "avg": 336.35,
+      "max": 336.35
+     },
+     "Hyderabad": {
+      "min": 338.29,
+      "avg": 338.69,
+      "max": 339.3
+     },
+     "Sukkur": {
+      "min": 336.52,
+      "avg": 336.54,
+      "max": 336.56
+     },
+     "Larkana": {
+      "min": 337.65,
+      "avg": 337.65,
+      "max": 337.65
+     },
+     "Peshawar": {
+      "min": 336.3,
+      "avg": 336.3,
+      "max": 336.3
+     },
+     "Bannu": {
       "min": 340.0,
       "avg": 340.0,
       "max": 340.0
      },
-     "Faisalabad": {
-      "min": 341.35,
-      "avg": 341.35,
-      "max": 341.35
-     },
-     "Sargodha": {
-      "min": 343.31,
-      "avg": 343.31,
-      "max": 343.31
-     },
-     "Multan": {
-      "min": 341.3,
-      "avg": 341.67,
-      "max": 342.34
-     },
-     "Bahawalpur": {
-      "min": 343.12,
-      "avg": 343.65,
-      "max": 343.95
-     },
-     "Karachi": {
-      "min": 341.35,
-      "avg": 341.35,
-      "max": 341.38
-     },
-     "Hyderabad": {
-      "min": 343.31,
-      "avg": 343.73,
-      "max": 344.4
-     },
-     "Sukkur": {
-      "min": 341.53,
-      "avg": 341.53,
-      "max": 341.53
-     },
-     "Larkana": {
-      "min": 342.72,
-      "avg": 342.72,
-      "max": 342.72
-     },
-     "Peshawar": {
-      "min": 341.4,
-      "avg": 341.4,
-      "max": 341.4
-     },
-     "Bannu": {
-      "min": 345.0,
-      "avg": 345.0,
-      "max": 345.0
-     },
      "Quetta": {
-      "min": 341.38,
-      "avg": 341.38,
-      "max": 341.38
+      "min": 336.35,
+      "avg": 336.35,
+      "max": 336.35
      },
      "Khuzdar": {
-      "min": 342.73,
-      "avg": 342.73,
-      "max": 342.73
+      "min": 337.73,
+      "avg": 337.73,
+      "max": 337.73
      }
     }
    },
@@ -11377,31 +12151,52 @@
      "Bannu": 345.0,
      "Quetta": 341.38,
      "Khuzdar": 342.73
+    },
+    {
+     "date": "2026-12-10",
+     "n": 337.2,
+     "Islamabad": 336.46,
+     "Rawalpindi": 336.35,
+     "Gujranwala": 337.2,
+     "Sialkot": 338.0,
+     "Lahore": 335.0,
+     "Faisalabad": 336.35,
+     "Sargodha": 338.29,
+     "Multan": 336.66,
+     "Bahawalpur": 338.53,
+     "Karachi": 336.35,
+     "Hyderabad": 338.69,
+     "Sukkur": 336.54,
+     "Larkana": 337.65,
+     "Peshawar": 336.3,
+     "Bannu": 340.0,
+     "Quetta": 336.35,
+     "Khuzdar": 337.73
     }
    ],
    "daily": {
-    "price": 332.0,
+    "price": 328.0,
     "unit": "litre",
     "source": "OGRA rate via gari.pk",
-    "checked": "2026-12-11",
-    "since": "2026-12-11"
+    "checked": "2026-12-12",
+    "since": "2026-12-12"
    }
   }
  ],
  "fuel": {
   "petrol": {
-   "price": 315.0,
+   "price": 313.0,
    "unit": "litre",
    "source": "OGRA rate via gari.pk",
-   "checked": "2026-12-11",
-   "since": "2026-12-11"
+   "checked": "2026-12-12",
+   "since": "2026-12-12"
   },
   "diesel": {
-   "price": 332.0,
+   "price": 328.0,
    "unit": "litre",
    "source": "OGRA rate via gari.pk",
-   "checked": "2026-12-11",
-   "since": "2026-12-11"
+   "checked": "2026-12-12",
+   "since": "2026-12-12"
   }
  },
  "store_products": [
