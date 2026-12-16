@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-16T04:17+05:00",
+ "generated_at": "2026-12-16T11:10+05:00",
  "spi_week": "2026-12-10",
  "cities": [
   "Bahawalpur",
@@ -12191,6 +12191,17 @@
  "store_products": [
   {
    "store": "Al-Fatah",
+   "city": "Sialkot",
+   "title": "SAAG (1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 129.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/saag-1-kg-to-250-gm-5421-808",
+   "date": "2026-12-16"
+  },
+  {
+   "store": "Al-Fatah",
    "city": "Lahore",
    "title": "TURNIP(Shaljam)(1 KG TO 250 GM)",
    "variant": "1 KG",
@@ -13921,7 +13932,7 @@
    "city": "Sialkot",
    "title": "BEET ROOT(Chuqandar)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 149.0,
+   "price": 139.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/beet-root-1-kg-to-250-gm-5107-808",
@@ -14912,7 +14923,7 @@
    "title": "CANDY LAND FRUIT SNACKS 116 GM",
    "variant": "",
    "price": 200.0,
-   "available": false,
+   "available": true,
    "category": "Grocery",
    "url": "https://alfatah.pk/products/candy-land-fruit-snacks-116-gm",
    "date": "2026-12-16"
@@ -15550,7 +15561,7 @@
    "title": "KITKAT CHOCOLATE BAR CHUNKY HAZELNUT ROASTED 38 GM",
    "variant": "",
    "price": 395.0,
-   "available": true,
+   "available": false,
    "category": "Grocery",
    "url": "https://alfatah.pk/products/kitkat-chocolate-bar-chunky-hazelnut-roasted-38-gm",
    "date": "2026-12-16"
@@ -19894,7 +19905,7 @@
    "city": "Sialkot",
    "title": "CAPSICUM(Shimla mirch)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 249.0,
+   "price": 239.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/capsicum-1-kg-to-250-gm-5039-808",
@@ -19905,7 +19916,7 @@
    "city": "Sialkot",
    "title": "SHIMLA MIRCH IMP (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 249.0,
+   "price": 239.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/shimla-mirch-imp-1-kg-to-250-gm-5342-808",
@@ -20082,7 +20093,7 @@
    "title": "ECO PAKORA MIX 500GM",
    "variant": "",
    "price": 345.0,
-   "available": true,
+   "available": false,
    "category": "Grocery",
    "url": "https://alfatah.pk/products/eco-pakora-mix-500gm",
    "date": "2026-12-16"
@@ -20697,7 +20708,7 @@
    "city": "Sialkot",
    "title": "FARMI CUCUMBER(Kheera)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 129.0,
+   "price": 149.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/farmi-cucumber-1-kg-to-250-gm-5047-808",
@@ -20709,7 +20720,7 @@
    "title": "FRESHMATE PERI PERI SPRINKLER 80 GM",
    "variant": "",
    "price": 349.0,
-   "available": false,
+   "available": true,
    "category": "Grocery",
    "url": "https://alfatah.pk/products/freshmate-peri-peri-sprinkler-80-gm",
    "date": "2026-12-16"
