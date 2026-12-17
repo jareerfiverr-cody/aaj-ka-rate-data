@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-17T02:27+05:00",
+ "generated_at": "2026-12-17T14:58+05:00",
  "spi_week": "2026-12-10",
  "cities": [
   "Bahawalpur",
@@ -2332,7 +2332,7 @@
      "city": "Lahore",
      "title": "Chicken Qorma Cut (16X16) (Lahore Only)",
      "variant": "1 KG",
-     "price": 710.1,
+     "price": 700.65,
      "available": true,
      "category": "Meat",
      "url": "https://alfatah.pk/products/chicken-qorma-cut-16x16-lahore-only",
