@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-18T14:45+05:00",
+ "generated_at": "2026-12-18T22:56+05:00",
  "spi_week": "2026-12-17",
  "cities": [
   "Bahawalpur",
@@ -5983,6 +5983,85 @@
      "Quetta": 309.93,
      "Khuzdar": 293.18
     }
+   ],
+   "stores": [
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASOOR MOTI (ZB) 500 GM",
+     "variant": "",
+     "price": 160.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-masoor-moti-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASOOR BAREEK (ZB) 500 GM",
+     "variant": "",
+     "price": 260.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-masoor-bareek-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "MASOOR SABIT BLACK (ZB) (F) 1 KG",
+     "variant": "",
+     "price": 315.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/masoor-sabit-black-zb-f-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASOOR MOTI (ZB) 1 KG",
+     "variant": "",
+     "price": 320.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-masoor-moti-zb-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MALKA MASOOR (ZB) 1 KG",
+     "variant": "",
+     "price": 500.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-malka-masoor-zb-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASOOR BAREEK (ZB) 1 KG",
+     "variant": "",
+     "price": 515.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-masoor-bareek-zb-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "MASOOR SABAT (ZB) ( D ) 1 KG BASIC",
+     "variant": "",
+     "price": 525.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/masoor-sabat-zb-d-1-kg-basic",
+     "date": "2026-12-18"
+    }
    ]
   },
   {
@@ -6303,6 +6382,52 @@
      "Bannu": 300.0,
      "Quetta": 429.95,
      "Khuzdar": 393.22
+    }
+   ],
+   "stores": [
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MOONG WASH (ZB) 500 GM",
+     "variant": "",
+     "price": 195.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-moong-wash-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "MOONG SABAT (ZB) 500 GM",
+     "variant": "",
+     "price": 200.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/moong-sabat-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MOONG WASH (ZB) 1 KG",
+     "variant": "",
+     "price": 390.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-moong-wash-zb-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MOONG CHILKA (ZB) 1 KG",
+     "variant": "",
+     "price": 410.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-moong-chilka-zb-1-kg",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -6626,6 +6751,74 @@
      "Quetta": 519.96,
      "Khuzdar": 486.58
     }
+   ],
+   "stores": [
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASH CHILKA TURKEY (ZB) 500 GM",
+     "variant": "",
+     "price": 295.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-mash-chilka-turkey-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "MASH SABAT 500 GM",
+     "variant": "",
+     "price": 320.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/mash-sabat-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASH WASH TURKEY (ZB) 500 GM",
+     "variant": "",
+     "price": 330.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-mash-wash-turkey-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASH CHILKA TURKEY (ZB) 1 KG",
+     "variant": "",
+     "price": 580.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-mash-chilka-turkey-zb-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "MASH SABAT 1 KG",
+     "variant": "",
+     "price": 640.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/mash-sabat-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL MASH WASH TURKEY (ZB) 1 KG",
+     "variant": "",
+     "price": 650.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-mash-wash-turkey-zb-1-kg",
+     "date": "2026-12-18"
+    }
    ]
   },
   {
@@ -6947,6 +7140,63 @@
      "Bannu": 320.0,
      "Quetta": 329.94,
      "Khuzdar": 306.52
+    }
+   ],
+   "stores": [
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "BLACK CHANA MOTTA (ZB) 500 GM",
+     "variant": "",
+     "price": 170.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/black-chana-motta-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL CHANA BAREEK (ZB) 500 GM",
+     "variant": "",
+     "price": 170.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-chana-bareek-zb-500-gm",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DC LHR DAAL CHANA MOTTI 1 KG",
+     "variant": "",
+     "price": 255.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/dc-lhr-daal-chana-motti-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "BLACK CHANA MOTTA (ZB) 1 KG",
+     "variant": "",
+     "price": 335.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/black-chana-motta-zb-1-kg",
+     "date": "2026-12-18"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "DAAL CHANA BAREEK (ZB) 1 KG",
+     "variant": "",
+     "price": 335.0,
+     "available": false,
+     "category": "Grocery",
+     "url": "https://alfatah.pk/products/daal-chana-bareek-zb-1-kg",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -12986,6 +13236,83 @@
  "store_products": [
   {
    "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "RED BEANS 500 GM",
+   "variant": "",
+   "price": 295.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/red-beans-500-gm",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "RED BEANS 1 KG",
+   "variant": "",
+   "price": 585.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/red-beans-1-kg",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "WHITE BEANS 500 GM",
+   "variant": "",
+   "price": 255.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/white-beans-500-gm",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "WHITE BEANS 1 KG",
+   "variant": "",
+   "price": 510.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/white-beans-1-kg",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "WHITE CHANA BAREEK 500 GM",
+   "variant": "",
+   "price": 160.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/white-chana-bareek-500-gm",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "WHITE CHANA BAREEK 1 KG",
+   "variant": "",
+   "price": 320.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/white-chana-bareek-1-kg",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "WHITE CHANA MOTA VIP 1 KG",
+   "variant": "",
+   "price": 455.0,
+   "available": false,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/white-chana-mota-vip-1-kg",
+   "date": "2026-12-18"
+  },
+  {
+   "store": "Al-Fatah",
    "city": "Lahore",
    "title": "PLUM DRY 1 Piece",
    "variant": "",
@@ -13279,17 +13606,6 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/sweet-corn-1-kg-to-250-gm-3163",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "Mushroom 150GM",
-   "variant": "",
-   "price": 295.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/mushroom-150g",
    "date": "2026-12-18"
   },
   {
@@ -14153,17 +14469,6 @@
   {
    "store": "Al-Fatah",
    "city": "Faisalabad",
-   "title": "KIWI FRUIT (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 2099.0,
-   "available": true,
-   "category": "Fruits",
-   "url": "https://alfatah.pk/products/kiwi-fruit-1-kg-to-250-gm-4210",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Faisalabad",
    "title": "BOTTLE GOURD(Lauki) (1 KG TO 500 GM)",
    "variant": "1 KG",
    "price": 199.0,
@@ -14456,17 +14761,6 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/broccoli-1-kg-to-250-gm-5059",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "SAAG (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 79.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/saag-1-kg-to-250-gm",
    "date": "2026-12-18"
   },
   {
@@ -19619,17 +19913,6 @@
   },
   {
    "store": "Al-Fatah",
-   "city": "Faisalabad",
-   "title": "GUAVA(Amrood)(1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 299.0,
-   "available": true,
-   "category": "Fruits",
-   "url": "https://alfatah.pk/products/guava-1-kg-to-250-gm-4232",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
    "city": "Lahore",
    "title": "PEAR(Nashpati)CHINA (1 KG TO 250 GM)",
    "variant": "1 KG",
@@ -22101,61 +22384,6 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/mint-bunch",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore (online store)",
-   "title": "NATIONAL MIXED PICKLE POUCH 1KG",
-   "variant": "",
-   "price": 465.0,
-   "available": true,
-   "category": "Grocery",
-   "url": "https://alfatah.pk/products/national-mixed-pickle-pouch-1kg",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore (online store)",
-   "title": "DEW DROP OLIVES BLACK PITTED 430 GM",
-   "variant": "",
-   "price": 945.0,
-   "available": true,
-   "category": "Grocery",
-   "url": "https://alfatah.pk/products/dew-drop-olives-black-pitted-430-gm",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "GREEN CHILLI(Sabz mirch) (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 159.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/green-chilli-1-kg-to-250-gm",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore (online store)",
-   "title": "KOLSON SLANTY SALTED FLAVOUR 63 GM",
-   "variant": "",
-   "price": 50.0,
-   "available": true,
-   "category": "Grocery",
-   "url": "https://alfatah.pk/products/kolson-slanty-salted-flavour-63-gm",
-   "date": "2026-12-18"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Faisalabad",
-   "title": "FARMI CUCUMBER(Kheera)(1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 99.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/farmi-cucumber-1-kg-to-250-gm-4047",
    "date": "2026-12-18"
   }
  ]
