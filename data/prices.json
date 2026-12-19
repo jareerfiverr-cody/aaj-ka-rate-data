@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-19T14:20+05:00",
+ "generated_at": "2026-12-19T22:20+05:00",
  "spi_week": "2026-12-17",
  "cities": [
   "Bahawalpur",
@@ -13237,7 +13237,7 @@
   {
    "store": "Al-Fatah",
    "city": "Lahore",
-   "title": "SEEDLESS ORANGE (Dozen)",
+   "title": "SEEDLESS ORANGE (1 Kg)",
    "variant": "",
    "price": 349.0,
    "available": true,
