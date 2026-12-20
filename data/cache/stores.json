@@ -1,6 +1,39 @@
 [
  {
   "store": "Al-Fatah",
+  "city": "Lahore (online store)",
+  "title": "KOLSON SLANTY VEGETABLE FLAVOUR 35 GM",
+  "variant": "",
+  "price": 30.0,
+  "available": true,
+  "category": "Grocery",
+  "url": "https://alfatah.pk/products/kolson-slanty-vegetable-flavour-35-gm",
+  "date": "2026-12-20"
+ },
+ {
+  "store": "Al-Fatah",
+  "city": "Lahore (online store)",
+  "title": "KOLSON SLANTY SALTED FLAVOUR 35 GM",
+  "variant": "",
+  "price": 30.0,
+  "available": true,
+  "category": "Grocery",
+  "url": "https://alfatah.pk/products/kolson-slanty-salted-flavour-35-gm",
+  "date": "2026-12-20"
+ },
+ {
+  "store": "Al-Fatah",
+  "city": "Rawalpindi",
+  "title": "Skin On Chicken (Rawalpindi Only)",
+  "variant": "1 KG",
+  "price": 850.0,
+  "available": true,
+  "category": "Meat",
+  "url": "https://alfatah.pk/products/skin-on-chicken-lahore-only-323",
+  "date": "2026-12-20"
+ },
+ {
+  "store": "Al-Fatah",
   "city": "Lahore",
   "title": "SAAG (1 KG TO 250 GM)",
   "variant": "1 KG",

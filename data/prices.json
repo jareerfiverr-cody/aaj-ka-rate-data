@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-20T14:29+05:00",
+ "generated_at": "2026-12-20T22:33+05:00",
  "spi_week": "2026-12-17",
  "cities": [
   "Bahawalpur",
@@ -2535,6 +2535,17 @@
      "available": true,
      "category": "Meat",
      "url": "https://alfatah.pk/products/chicken-full-leg-lahore-only-1-kg-333",
+     "date": "2026-12-20"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Rawalpindi",
+     "title": "Skin On Chicken (Rawalpindi Only)",
+     "variant": "1 KG",
+     "price": 850.0,
+     "available": true,
+     "category": "Meat",
+     "url": "https://alfatah.pk/products/skin-on-chicken-lahore-only-323",
      "date": "2026-12-20"
     },
     {
@@ -13223,6 +13234,28 @@
   }
  },
  "store_products": [
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "KOLSON SLANTY VEGETABLE FLAVOUR 35 GM",
+   "variant": "",
+   "price": 30.0,
+   "available": true,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/kolson-slanty-vegetable-flavour-35-gm",
+   "date": "2026-12-20"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore (online store)",
+   "title": "KOLSON SLANTY SALTED FLAVOUR 35 GM",
+   "variant": "",
+   "price": 30.0,
+   "available": true,
+   "category": "Grocery",
+   "url": "https://alfatah.pk/products/kolson-slanty-salted-flavour-35-gm",
+   "date": "2026-12-20"
+  },
   {
    "store": "Al-Fatah",
    "city": "Lahore",
