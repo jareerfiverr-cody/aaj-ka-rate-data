@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-24T00:22+05:00",
+ "generated_at": "2026-12-24T15:30+05:00",
  "spi_week": "2026-12-17",
  "cities": [
   "Bahawalpur",
@@ -351,7 +351,7 @@
      "title": "MENU CHAKKI ATTA 5 KG",
      "variant": "",
      "price": 945.0,
-     "available": true,
+     "available": false,
      "category": "Grocery",
      "url": "https://alfatah.pk/products/menu-chakki-atta-5-kg",
      "date": "2026-12-24"
@@ -2484,6 +2484,17 @@
     },
     {
      "store": "Al-Fatah",
+     "city": "Lahore (online store)",
+     "title": "ALF CHICKEN FULL LEGS",
+     "variant": "1KG",
+     "price": 693.0,
+     "available": true,
+     "category": "Meat",
+     "url": "https://alfatah.pk/products/alf-chicken-full-legs",
+     "date": "2026-12-24"
+    },
+    {
+     "store": "Al-Fatah",
      "city": "Faisalabad",
      "title": "Whole Chicken (Meat) (Faisalabad Only)",
      "variant": "1 KG",
@@ -2502,17 +2513,6 @@
      "available": true,
      "category": "Meat",
      "url": "https://alfatah.pk/products/chicken-qorma-cut-16x16-lahore-only-333",
-     "date": "2026-12-24"
-    },
-    {
-     "store": "Al-Fatah",
-     "city": "Lahore (online store)",
-     "title": "ALF CHICKEN FULL LEGS",
-     "variant": "1KG",
-     "price": 730.0,
-     "available": true,
-     "category": "Meat",
-     "url": "https://alfatah.pk/products/alf-chicken-full-legs",
      "date": "2026-12-24"
     },
     {
@@ -3894,7 +3894,7 @@
      "title": "FF HAPPY HEN JUMBO CLASSIC EGGS 12 PCS",
      "variant": "",
      "price": 470.0,
-     "available": false,
+     "available": true,
      "category": "Dairy",
      "url": "https://alfatah.pk/products/ff-happy-hen-jumbo-classic-eggs-12-pcs",
      "date": "2026-12-24"
@@ -5601,6 +5601,17 @@
      "city": "Sialkot",
      "title": "BANANA(kela) PK Dozen",
      "variant": "",
+     "price": 192.0,
+     "available": true,
+     "category": "Fruits",
+     "url": "https://alfatah.pk/products/banana-pk-dozen-5091",
+     "date": "2026-12-24"
+    },
+    {
+     "store": "Al-Fatah",
+     "city": "Sialkot",
+     "title": "BANANA(kela) PK Dozen",
+     "variant": "",
      "price": 204.0,
      "available": true,
      "category": "Fruits",
@@ -5642,17 +5653,6 @@
     },
     {
      "store": "Al-Fatah",
-     "city": "Sialkot",
-     "title": "BANANA(kela) PK Dozen",
-     "variant": "",
-     "price": 252.0,
-     "available": true,
-     "category": "Fruits",
-     "url": "https://alfatah.pk/products/banana-pk-dozen-5091",
-     "date": "2026-12-24"
-    },
-    {
-     "store": "Al-Fatah",
      "city": "Lahore",
      "title": "BANANA(kela) PK Dozen",
      "variant": "",
@@ -5667,7 +5667,7 @@
      "city": "Sialkot",
      "title": "BANANA(kela)IMP Dozen",
      "variant": "1 Dozen",
-     "price": 312.0,
+     "price": 264.0,
      "available": true,
      "category": "Fruits",
      "url": "https://alfatah.pk/products/banana-imp-dozen-5092",
@@ -7570,7 +7570,7 @@
      "city": "Lahore (online store)",
      "title": "POTATO NEW 1 KG To 250 GM",
      "variant": "1 KG",
-     "price": 88.0,
+     "price": 89.0,
      "available": true,
      "category": "Vegetables",
      "url": "https://alfatah.pk/products/potatoaloo-new-1-kg-to-250-gm-6021-222",
@@ -8271,7 +8271,7 @@
      "city": "Lahore",
      "title": "TOMATO(Tamatar)(1 KG TO 250 GM)",
      "variant": "1 KG",
-     "price": 129.0,
+     "price": 139.0,
      "available": true,
      "category": "Vegetables",
      "url": "https://alfatah.pk/products/tomato-1-kg-to-250-gm-3025",
@@ -12893,11 +12893,11 @@
     }
    ],
    "daily": {
-    "price": 302.0,
+    "price": 303.0,
     "unit": "litre",
     "source": "OGRA rate via gari.pk",
     "checked": "2026-12-24",
-    "since": "2026-12-23"
+    "since": "2026-12-24"
    }
   },
   {
@@ -13220,31 +13220,185 @@
     }
    ],
    "daily": {
-    "price": 313.0,
+    "price": 314.0,
     "unit": "litre",
     "source": "OGRA rate via gari.pk",
     "checked": "2026-12-24",
-    "since": "2026-12-22"
+    "since": "2026-12-24"
    }
   }
  ],
  "fuel": {
   "petrol": {
-   "price": 302.0,
+   "price": 303.0,
    "unit": "litre",
    "source": "OGRA rate via gari.pk",
    "checked": "2026-12-24",
-   "since": "2026-12-23"
+   "since": "2026-12-24"
   },
   "diesel": {
-   "price": 313.0,
+   "price": 314.0,
    "unit": "litre",
    "source": "OGRA rate via gari.pk",
    "checked": "2026-12-24",
-   "since": "2026-12-22"
+   "since": "2026-12-24"
   }
  },
  "store_products": [
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "STRAWBERRY DRY 1 Piece",
+   "variant": "",
+   "price": 799.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/strawberry-dry-1-piece",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "PLUM DRY 1 Piece",
+   "variant": "",
+   "price": 799.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/plum-dry-1-piece",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "MANGO DRY 1 Piece",
+   "variant": "",
+   "price": 799.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/mango-dry-1-piece",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "GUAVA DRY 1 Piece",
+   "variant": "",
+   "price": 799.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/guava-dry-1-piece",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "FALSA DRY 1 Piece",
+   "variant": "",
+   "price": 799.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/falsa-dry-1-piece",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Sialkot",
+   "title": "OKRA(Bhindi)(1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 429.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/okra-1-kg-to-250-gm-5071",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Sialkot",
+   "title": "MELON 1 KG",
+   "variant": "",
+   "price": 399.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/melon-1-kg-to-250-gm-5270",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "RADDISH WHITE(Safed Mooli)(1 KG TO 500 GM)",
+   "variant": "1 KG",
+   "price": 69.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/raddish-white-1-kg-to-250-gm-3043",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "SUGAR CANE (1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 119.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/sugar-cane-1-kg-to-250-gm-3240",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "TURNIP(Shaljam)(1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 99.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/turnip-1-kg-to-250-gm",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "CAULIFLOWER(Gobhi)(1 KG)",
+   "variant": "",
+   "price": 89.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/cauliflower-1-kg-to-250-gm",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "GUAVA(Amrood)(1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 279.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/guava-1-kg-to-250-gm",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "OKRA(Bhindi)(1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 419.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/okra-1-kg-to-250-gm",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "SPINACH (Paalak) 1 kg",
+   "variant": "",
+   "price": 89.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/spinach-1-kg-to-250-gm",
+   "date": "2026-12-24"
+  },
   {
    "store": "Al-Fatah",
    "city": "Lahore (online store)",
@@ -13272,32 +13426,10 @@
    "city": "Sialkot",
    "title": "SANGARY (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 139.0,
+   "price": 149.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/sangary-1-kg-to-250-gm-5117",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "CAULIFLOWER(Gobhi)(1 KG)",
-   "variant": "",
-   "price": 89.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/cauliflower-1-kg-to-250-gm-3061",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "BOTTLE GOURD(Lauki) (1 KG TO 500 GM)",
-   "variant": "1 KG",
-   "price": 179.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/bottle-gourd-1-kg-to-250-gm",
    "date": "2026-12-24"
   },
   {
@@ -13371,7 +13503,7 @@
    "city": "Sialkot",
    "title": "KINOW POLISH (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 219.0,
+   "price": 239.0,
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/kinow-polish-1-kg-to-250-gm-5224",
@@ -13456,21 +13588,10 @@
   },
   {
    "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "SUGAR CANE (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 119.0,
-   "available": true,
-   "category": "Fruits",
-   "url": "https://alfatah.pk/products/sugar-cane-1-kg-to-250-gm",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
    "city": "Lahore (online store)",
    "title": "ALF CHICKEN DRUMSTICKS",
    "variant": "1KG",
-   "price": 730.0,
+   "price": 693.0,
    "available": true,
    "category": "Meat",
    "url": "https://alfatah.pk/products/alf-chicken-drumsticks",
@@ -13723,7 +13844,7 @@
    "city": "Lahore",
    "title": "CARROT(Gajar)CHINA (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 299.0,
+   "price": 289.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/carrot-china-1-kg-to-250-gm",
@@ -13782,17 +13903,6 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/carrot-china-1-kg-to-250-gm-5051-808",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Sialkot",
-   "title": "PUMPKIN (Kadu) 2 KG",
-   "variant": "",
-   "price": 149.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/pumpkin-1-kg-to-250-gm-5123-808",
    "date": "2026-12-24"
   },
   {
@@ -13881,17 +13991,6 @@
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/dragon-fruit-1-kg-to-250-gm-4167",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "AAMLA (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 659.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/aamla-1-kg-to-250-gm-3336",
    "date": "2026-12-24"
   },
   {
@@ -13987,7 +14086,7 @@
    "city": "Sialkot",
    "title": "PEAS(Matar)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 289.0,
+   "price": 269.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/peas-1-kg-to-250-gm-5081-808",
@@ -14218,7 +14317,7 @@
    "city": "Faisalabad",
    "title": "CAPSICUM(Shimla mirch)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 219.0,
+   "price": 239.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/capsicum-1-kg-to-250-gm-4039",
@@ -14700,17 +14799,6 @@
   {
    "store": "Al-Fatah",
    "city": "Lahore",
-   "title": "RADDISH WHITE(Safed Mooli)(1 KG TO 500 GM)",
-   "variant": "1 KG",
-   "price": 69.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/raddish-white-1-kg-to-250-gm",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
    "title": "LEMON DESI (1 KG TO 250 GM)",
    "variant": "1 KG",
    "price": 499.0,
@@ -14875,17 +14963,6 @@
   },
   {
    "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "SUNDERKHANI GRAPES (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 1199.0,
-   "available": true,
-   "category": "Fruits",
-   "url": "https://alfatah.pk/products/sunderkhani-grapes-1-kg-to-250-gm-3103",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
    "city": "Sialkot",
    "title": "MUSAMI (Dozen)",
    "variant": "",
@@ -14944,7 +15021,7 @@
    "city": "Sialkot",
    "title": "PAPAYA(Papita)(1 KG)",
    "variant": "",
-   "price": 299.0,
+   "price": 289.0,
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/papaya-1-kg-to-250-gm-5253",
@@ -15063,6 +15140,17 @@
   {
    "store": "Al-Fatah",
    "city": "Lahore",
+   "title": "CARROT(Gajar)CHINA (1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 279.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/carrot-china-1-kg-to-250-gm-3051",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
    "title": "FUJI APPLE(Saib)(1 KG TO 250 GM)",
    "variant": "1 KG",
    "price": 929.0,
@@ -15098,7 +15186,7 @@
    "city": "Sialkot",
    "title": "BEET ROOT(Chuqandar)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 149.0,
+   "price": 129.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/beet-root-1-kg-to-250-gm-5107-808",
@@ -15124,17 +15212,6 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/potatoaloo-chips-wala-1-kg-to-250-gm-4282",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "POTATO(Aloo) CHIPS WALA (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 99.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/potatoaloo-chips-wala-1-kg-to-250-gm",
    "date": "2026-12-24"
   },
   {
@@ -15329,7 +15406,7 @@
    "city": "Lahore (online store)",
    "title": "BITTER GOURD(Karela)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 338.0,
+   "price": 398.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/bitter-gourd-1-kg-to-250-gm-6073-222",
@@ -15758,7 +15835,7 @@
    "city": "Sialkot",
    "title": "TURNIP(Shaljam)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 129.0,
+   "price": 109.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/turnip-1-kg-to-250-gm-5067-808",
@@ -15905,17 +15982,6 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/sweet-corn-1-kg-to-250-gm",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "Sweet Tamarind(Imli)/pck 250g",
-   "variant": "",
-   "price": 649.0,
-   "available": true,
-   "category": "Fruits",
-   "url": "https://alfatah.pk/products/sweet-tamarind-pck-250g",
    "date": "2026-12-24"
   },
   {
@@ -17034,7 +17100,7 @@
    "city": "Sialkot",
    "title": "CARROT(Gajar)DESI (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 89.0,
+   "price": 99.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/carrot-desi-1-kg-to-250-gm-5049",
@@ -17423,6 +17489,17 @@
    "available": true,
    "category": "Meat",
    "url": "https://alfatah.pk/products/veal-undercut",
+   "date": "2026-12-24"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "BOTTLE GOURD(Lauki) (1 KG TO 500 GM)",
+   "variant": "1 KG",
+   "price": 179.0,
+   "available": true,
+   "category": "Vegetables",
+   "url": "https://alfatah.pk/products/bottle-gourd-1-kg-to-250-gm-3151",
    "date": "2026-12-24"
   },
   {
@@ -18550,17 +18627,6 @@
   {
    "store": "Al-Fatah",
    "city": "Lahore",
-   "title": "TURNIP(Shaljam)(1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 99.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/turnip-1-kg-to-250-gm-3067",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
    "title": "LEMON CHINA (1 KG TO 250 GM)",
    "variant": "1 KG",
    "price": 119.0,
@@ -19572,21 +19638,10 @@
   },
   {
    "store": "Al-Fatah",
-   "city": "Sialkot",
-   "title": "BEET ROOT(Chuqandar)(1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 129.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/beet-root-1-kg-to-250-gm-5107",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
    "city": "Faisalabad",
    "title": "METHI (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 149.0,
+   "price": 129.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/methi-1-kg-to-250-gm-4083",
@@ -19597,7 +19652,7 @@
    "city": "Faisalabad",
    "title": "MUSAMI (Dozen)",
    "variant": "",
-   "price": 168.0,
+   "price": 180.0,
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/musami-1-kg-to-250-gm-4234",
@@ -19663,7 +19718,7 @@
    "city": "Lahore (online store)",
    "title": "ALF BREAST BONELESS STEAKS",
    "variant": "1KG",
-   "price": 1060.0,
+   "price": 1006.0,
    "available": true,
    "category": "Meat",
    "url": "https://alfatah.pk/products/alf-breast-boneless-steaks",
@@ -19674,7 +19729,7 @@
    "city": "Lahore (online store)",
    "title": "ALF BREAST BONELESS CUBES",
    "variant": "1KG",
-   "price": 1060.0,
+   "price": 1006.0,
    "available": true,
    "category": "Meat",
    "url": "https://alfatah.pk/products/alf-breast-boneless-cubes",
@@ -19740,7 +19795,7 @@
    "city": "Lahore (online store)",
    "title": "ALF CHICKEN BONELESS BREAST",
    "variant": "1KG",
-   "price": 1060.0,
+   "price": 1006.0,
    "available": true,
    "category": "Meat",
    "url": "https://alfatah.pk/products/alf-chicken-boneless-breast",
@@ -19777,17 +19832,6 @@
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/pear-china-1-kg-to-250-gm-3244",
-   "date": "2026-12-24"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Sialkot",
-   "title": "CABBAGE(Band gobhi)(1 KG TO 500 GM)",
-   "variant": "1 KG",
-   "price": 99.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/cabbage-1-kg-to-250-gm-5053-808",
    "date": "2026-12-24"
   },
   {
@@ -20191,7 +20235,7 @@
    "city": "Sialkot",
    "title": "SWEET POTATO(Shakarkandi)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 139.0,
+   "price": 129.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/sweet-potato-1-kg-to-250-gm-5111",
@@ -21621,7 +21665,7 @@
    "city": "Faisalabad",
    "title": "TURNIP(Shaljam)(1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 149.0,
+   "price": 129.0,
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/turnip-1-kg-to-250-gm-4067",
@@ -21863,7 +21907,7 @@
    "city": "Sialkot",
    "title": "SUNDERKHANI GRAPES (1 KG TO 250 GM)",
    "variant": "1 KG",
-   "price": 999.0,
+   "price": 949.0,
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/sunderkhani-grapes-1-kg-to-250-gm-5103",
