@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-27T15:25+05:00",
+ "generated_at": "2026-12-27T23:17+05:00",
  "spi_week": "2026-12-24",
  "cities": [
   "Bahawalpur",
@@ -14087,17 +14087,6 @@
   {
    "store": "Al-Fatah",
    "city": "Sialkot",
-   "title": "SANGARY (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 169.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/sangary-1-kg-to-250-gm-5117",
-   "date": "2026-12-27"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Sialkot",
    "title": "GACHA APPLE(Saib)(1 KG TO 250 GM)",
    "variant": "1 KG",
    "price": 699.0,
@@ -14505,17 +14494,6 @@
   {
    "store": "Al-Fatah",
    "city": "Lahore",
-   "title": "SUGAR CANE (1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 119.0,
-   "available": true,
-   "category": "Fruits",
-   "url": "https://alfatah.pk/products/sugar-cane-1-kg-to-250-gm-3240",
-   "date": "2026-12-27"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
    "title": "TURNIP(Shaljam)(1 KG TO 250 GM)",
    "variant": "1 KG",
    "price": 99.0,
@@ -14720,6 +14698,17 @@
    "available": true,
    "category": "Vegetables",
    "url": "https://alfatah.pk/products/aamla-1-kg-to-250-gm",
+   "date": "2026-12-27"
+  },
+  {
+   "store": "Al-Fatah",
+   "city": "Lahore",
+   "title": "SUGAR CANE (1 KG TO 250 GM)",
+   "variant": "1 KG",
+   "price": 119.0,
+   "available": true,
+   "category": "Fruits",
+   "url": "https://alfatah.pk/products/sugar-cane-1-kg-to-250-gm",
    "date": "2026-12-27"
   },
   {
@@ -16722,17 +16711,6 @@
    "available": true,
    "category": "Fruits",
    "url": "https://alfatah.pk/products/pear-china-1-kg-to-250-gm-5244",
-   "date": "2026-12-27"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Lahore",
-   "title": "TURMERIC(Haldi)(1 KG TO 250 GM)",
-   "variant": "1 KG",
-   "price": 179.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/turmeric-1-kg-to-250-gm-3388",
    "date": "2026-12-27"
   },
   {
@@ -22167,17 +22145,6 @@
    "available": false,
    "category": "Grocery",
    "url": "https://alfatah.pk/products/eco-pakora-mix-500gm",
-   "date": "2026-12-27"
-  },
-  {
-   "store": "Al-Fatah",
-   "city": "Sialkot",
-   "title": "ICE BERG(salad pata)(1 KG TO 500 GM)",
-   "variant": "1 KG",
-   "price": 399.0,
-   "available": true,
-   "category": "Vegetables",
-   "url": "https://alfatah.pk/products/ice-berg-1-kg-to-250-gm-5057",
    "date": "2026-12-27"
   },
   {
