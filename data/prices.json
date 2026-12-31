@@ -1,7 +1,7 @@
 {
  "app": "Aaj Ka Rate",
  "version": 1,
- "generated_at": "2026-12-31T00:57+05:00",
+ "generated_at": "2026-12-31T16:04+05:00",
  "spi_week": "2026-12-24",
  "cities": [
   "Bahawalpur",
@@ -14015,11 +14015,11 @@
     }
    ],
    "daily": {
-    "price": 313.0,
+    "price": 311.0,
     "unit": "litre",
     "source": "OGRA rate via gari.pk",
     "checked": "2026-12-31",
-    "since": "2026-12-30"
+    "since": "2026-12-31"
    }
   }
  ],
@@ -14032,11 +14032,11 @@
    "since": "2026-12-30"
   },
   "diesel": {
-   "price": 313.0,
+   "price": 311.0,
    "unit": "litre",
    "source": "OGRA rate via gari.pk",
    "checked": "2026-12-31",
-   "since": "2026-12-30"
+   "since": "2026-12-31"
   }
  },
  "store_products": [
